@@ -1,57 +1,34 @@
 # 3D-Lab
 
-面向三项研究工作的可维护、可复现研究空间。每个项目统一保留 `README.md`、`data/`、`code/`、`onepage/`、`papers/`。
+三维重建与攻击方向的论文、代码和实验管理仓库。
 
-| 研究工作 | 当前状态 | One-page |
-|---|---|---|
-| 基于生成模型的稀疏视角三维重建综述 | 研究骨架；文献库、检索记录和结论待补 | [打开](3d-reconstruction-survey/onepage/index.html) |
-| 基于生成式引导的单视图场景级三维重建 | 已整理 release 证据、代码、论文和六条实验记录 | [打开](3d-reconstruction/onepage/index.html) |
-| 三维重建安全 | 已整理 DPC 攻击、初步防御评估、结果和六条实验记录 | [打开](3d-reconstruction-security/onepage/index.html) |
-
-## 目录
+## 项目结构
 
 ```text
 3d-lab/
-├── 3d-reconstruction-survey/
-│   ├── README.md
-│   ├── data/
-│   ├── code/
-│   ├── onepage/
-│   └── papers/
-├── 3d-reconstruction/
-│   ├── README.md
-│   ├── data/
-│   ├── code/
-│   ├── onepage/
-│   └── papers/
-└── 3d-reconstruction-security/
-    ├── README.md
-    ├── data/
-    ├── code/
-    ├── onepage/
-    └── papers/
+├── paper/                     # 西电学术型硕士论文（XDUTS / xdupgthesis）
+│   ├── main.tex
+│   ├── chapters/
+│   ├── figures/
+│   ├── tables/
+│   └── references/
+└── experiments/
+    ├── reconstruction-1/      # 重建方法一
+    ├── reconstruction-2/      # 重建方法二
+    └── attack/                # 攻击实验
+        ├── code/              # 每个实验均有独立代码目录
+        ├── configs/
+        ├── data/               # 原始/处理数据说明与本机数据目录
+        ├── checkpoints/        # 模型权重，本机保存，不进 Git
+        └── results/            # 指标、图表和实验结论
 ```
 
-## 证据原则
+每项实验目录各自包含 `code/`、`configs/`、`data/`、`checkpoints/` 和 `results/`。
 
-- 结果结论链接到具体 JSON、manifest、checkpoint、脚本或实验记录。
-- 缺少原始产物的方向明确标记“待补”或“原始产物待恢复”。
-- 不跨 split、视角数量、分辨率、crop 或 LPIPS backbone 直接比较。
-- 原始数据和大型第三方权重不进入 Git；各项目的 `data/README.md` 记录外部依赖与缺口。
-- 保留负结果、失败案例和不可复现边界。
+## 写作与实验约定
 
-## 本地预览
-
-在仓库根目录运行：
-
-```bash
-python3 -m http.server 8770 --bind 127.0.0.1 --directory .
-```
-
-打开：
-
-- `http://127.0.0.1:8770/3d-reconstruction-survey/onepage/`
-- `http://127.0.0.1:8770/3d-reconstruction/onepage/`
-- `http://127.0.0.1:8770/3d-reconstruction-security/onepage/`
-
-这些是本地静态预览。本次整理不推送、不发布、不合并。
+- 论文从 `paper/main.tex` 编译，使用 XeLaTeX；先替换主文件里的个人信息占位符。
+- AI 或人工修改后先检查 `git diff`，确认后再提交；不要直接提交未经检查的生成内容。
+- 每项结果尽量关联代码版本、配置、随机种子、数据划分和运行命令。
+- 大型数据集和模型权重不进入 Git；保留来源、许可、校验值和获取/生成步骤。
+- 本仓库初始化没有创建提交，也没有推送到远端。

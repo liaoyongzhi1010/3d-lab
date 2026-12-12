@@ -33,3 +33,11 @@ wandb/
 runs/
 outputs/
 .superpowers/
+
+# Local raw datasets and model checkpoints (keep README files tracked)
+experiments/*/data/raw/**
+!experiments/*/data/raw/README.md
+experiments/*/checkpoints/**
+!experiments/*/checkpoints/README.md
+*.pt
+*.bin
