@@ -39,22 +39,23 @@ def fetch(item):
     return hashes
 
 
-get('https://huggingface.co/api/datasets/hugging-3d/gso-objects/revision/'+rev,root/'catalog.json')
-catalog=json.loads((root/'catalog.json').read_text())
-assert catalog['sha']==rev
-names=sorted(i['rfilename'].split('/')[1] for i in catalog['siblings'] if i['rfilename'].endswith('/model.obj'))
-assert len(names)==1030 and all(Path(n).name==n and n not in ('.','..') for n in names)
-mugs=['Cole_Hardware_Mug_Classic_Blue','Room_Essentials_Mug_White_Yellow']
-pool=random.Random(42).sample([n for n in names if n not in mugs],22)
-items=[('validation',mugs[0])]+[('validation',n) for n in pool[:5]]
-items += [('evaluation',mugs[1])]+[('evaluation',n) for n in pool[5:]]
-assert len(set(n for _,n in items)) == 24
-with ThreadPoolExecutor(4) as pool:
-    hashes=list(pool.map(fetch,items))
-with manifest.open('w') as f:
-    w=csv.writer(f,lineterminator='\n')
-    w.writerow(['split','object_id','obj_sha256','texture_sha256'])
-    for (split,n),h in zip(items,hashes):
-        w.writerow([split,n,h['model.obj'],h['texture.png']])
-(root/'hashes.json').write_text(json.dumps(dict(zip([n for _,n in items],hashes)),indent=2))
-print('GSO_DONE')
+if __name__ == '__main__':
+    get('https://huggingface.co/api/datasets/hugging-3d/gso-objects/revision/'+rev,root/'catalog.json')
+    catalog=json.loads((root/'catalog.json').read_text())
+    assert catalog['sha']==rev
+    names=sorted(i['rfilename'].split('/')[1] for i in catalog['siblings'] if i['rfilename'].endswith('/model.obj'))
+    assert len(names)==1030 and all(Path(n).name==n and n not in ('.','..') for n in names)
+    mugs=['Cole_Hardware_Mug_Classic_Blue','Room_Essentials_Mug_White_Yellow']
+    pool=random.Random(42).sample([n for n in names if n not in mugs],22)
+    items=[('validation',mugs[0])]+[('validation',n) for n in pool[:5]]
+    items += [('evaluation',mugs[1])]+[('evaluation',n) for n in pool[5:]]
+    assert len(set(n for _,n in items)) == 24
+    with ThreadPoolExecutor(4) as pool:
+        hashes=list(pool.map(fetch,items))
+    with manifest.open('w') as f:
+        w=csv.writer(f,lineterminator='\n')
+        w.writerow(['split','object_id','obj_sha256','texture_sha256'])
+        for (split,n),h in zip(items,hashes):
+            w.writerow([split,n,h['model.obj'],h['texture.png']])
+    (root/'hashes.json').write_text(json.dumps(dict(zip([n for _,n in items],hashes)),indent=2))
+    print('GSO_DONE')

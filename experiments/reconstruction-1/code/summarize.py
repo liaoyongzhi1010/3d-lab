@@ -14,10 +14,10 @@ OUTPUT.mkdir(exist_ok=True)
 
 
 def read(split,arms):
-    src=Path(os.environ['LAB'])/'datasets/gso/split.csv'
+    src=Path(os.environ['LAB'])/'datasets/gso'/('vehicles.csv' if split=='vehicles' else 'split.csv')
     with src.open() as f:
         names=[r['object_id'] for r in csv.DictReader(f) if r['split']==split]
-    assert len(names)==(6 if split=='validation' else 18)
+    assert len(names)=={'validation':6,'evaluation':18,'vehicles':6}[split]
     paths=[ROOT/split/n/a/str(s)/'fusion48/scores.json' for n in names for a in arms for s in SEEDS]
     missing=[p for p in paths if not p.exists()]
     if missing: raise FileNotFoundError(f'{len(missing)}/{len(paths)} missing, e.g. {missing[0]}')

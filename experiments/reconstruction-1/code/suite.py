@@ -72,7 +72,7 @@ def record(a,stage,fn):
 if __name__=='__main__':
     p=argparse.ArgumentParser()
     p.add_argument('stage',choices=['generate','mesh'])
-    p.add_argument('split',choices=['validation','evaluation'])
+    p.add_argument('split',choices=['validation','evaluation','vehicles'])
     p.add_argument('arms',nargs='+',choices=ARMS)
     args=p.parse_args()
     for a in jobs(args.split,args.arms):
