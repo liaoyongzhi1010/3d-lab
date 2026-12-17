@@ -19,7 +19,7 @@ def jobs(split,arms):
                 dest=out/arm/str(seed)
                 yield SimpleNamespace(arm=arm,out=out,dest=dest,seed=seed,image=path,
                     gt=path.with_name('gt.npz'),fusion=120,steps=36,
-                    scale={'weak':0.25,'strong':1.0}.get(arm,0.5),shift=arm=='shift',shared=arm=='shared')
+                    prediction_radius=1.8,scale={'weak':0.25,'strong':1.0}.get(arm,0.5),shift=arm=='shift',shared=arm=='shared')
 
 
 @lru_cache(None)
@@ -41,7 +41,7 @@ def synth(a):
     kwargs={}
     if a.arm!='A':
         pipe.unet.conditioning_scale=a.scale
-        with np.load(a.gt if a.arm=='C' else a.out/'geometry.npz') as z:
+        with np.load(a.gt if a.arm=='C' else a.out/'r18/geometry.npz') as z:
             condition=encode(z['depth'],z['mask'],a.shared,a.shift)
         condition.save(a.dest/'condition.png')
         kwargs['depth_image']=condition

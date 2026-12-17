@@ -165,8 +165,17 @@ def mesh(a):
         masks.append((alpha>0.5).permute(2,0,1).float())
     images,masks=torch.stack(images).cuda(),torch.stack(masks).cuda()
     model,_=mesh_assets()
-    g=model.forward_gaussians(images[None])
-    cams,focals=model.estimate_poses(images,g,masks=masks,use_first_focal=True,pnp_iter=10)
+    from freesplatter.utils.recon_util import estimate_focal
+    # Estimate the shared focal directly from the first view of the same forward pass.
+    with torch.autocast('cuda',dtype=torch.float16,enabled=getattr(a,'amp',False)):
+        g=model.forward_gaussians(images[None]).float()
+    if not torch.isfinite(g).all():
+        raise ValueError('Non-finite Gaussian parameters')
+    points=g[0,:512*512,:3].reshape(512,512,3)
+    first=estimate_focal(points,pp=model.pp.to(images),mask=masks[0])
+    cams,focals=model.estimate_poses(images,g,masks=masks,focals=first.reshape(1).repeat(6),pnp_iter=10)
+    # The upstream rasterizer ignores all contributions below 1/255.
+    g=g[:,torch.sigmoid(g[0,:,3+model.sh_dim])>=1/255].contiguous()
     if not (torch.isfinite(cams).all() and (focals>0).all() and torch.isfinite(focals).all()):
         raise ValueError('Invalid camera estimates')
     np.savez(a.dest/'cameras.npz',c2w=cams.cpu().numpy(),focals=focals.cpu().numpy())

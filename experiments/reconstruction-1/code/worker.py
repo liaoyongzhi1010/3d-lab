@@ -8,8 +8,10 @@ def run_worker(worker,workers,split,arms):
         todo=[]
         for j,a in enumerate(jobs(split,arms)):
             if j%workers!=worker: continue
-            if (a.dest/'mesh.json').exists() or (a.dest/'error.txt').exists(): continue
-            if (a.dest/'generate.json').exists(): todo.append(a)
+            a.generated=a.dest
+            a.dest=a.dest/'fusion48'
+            if (a.dest/'silhouettes.json').exists() or (a.dest/'error.txt').exists(): continue
+            if (a.generated/'generate.json').exists(): todo.append(a)
             else: waiting.append(a)
         if not todo:
             if not waiting or n>=240: return
@@ -20,6 +22,10 @@ def run_worker(worker,workers,split,arms):
         for a in todo:
             try:
                 a.fusion=48
+                a.amp=True
+                a.dest.mkdir(exist_ok=True)
+                target=a.dest/'views.png'
+                if not target.exists(): target.symlink_to('../views.png')
                 record(a,'mesh',mesh)
                 metrics=evaluate(a.dest,a.gt,192)
                 (a.dest/'silhouettes.json').write_text(json.dumps(metrics,indent=2))
