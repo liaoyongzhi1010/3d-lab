@@ -24,6 +24,14 @@ BEDROOM_CLASSIC，独立评测组，种子 2026，预测深度强度 0.5。床�
 
 ![卧室家具](figures/bed.jpg)
 
+## 皮鞋的鞋头过窄
+
+Mens_Mako_Canoe_Moc_2Eye_Boat_Shoe_in_Coffee_K9e8FoV73uZ，独立评测组。种子 123 的鞋头明显偏尖，弱引导恢复部分宽度，但鞋口和鞋带仍不完整。三个种子的平均 F 分数从 0.5100 提高至 0.5830，平均 CD 从 0.02583 降至 0.02094。三次的 F 和 CD 都改善，但种子 123 的真实轮廓 IoU 略降。
+
+![皮鞋种子 123](figures/mako123.jpg)
+
+[种子 42](figures/mako42.jpg) · [种子 2026](figures/mako2026.jpg)
+
 ## 花盆比例改善，但盆口未恢复
 
 Ecoforms_Plant_Container_GP16A_Coral，调参组，种子 123，预测深度强度 0.5。F 分数从 0.2332 升至 0.5393，两个网格都封住了开口。换成种子 2026，F 分数从 0.6717 降至 0.2254。不能用种子 123 代表整个物体的效果。
@@ -40,6 +48,33 @@ Room_Essentials_Mug_White_Yellow，独立评测组，种子 42。预测深度中
 
 [单图输入](figures/mug-input.png) · [预测深度](figures/mug-depth.png) · [真实深度参照](figures/mug-gt.png) · [无引导](figures/mug-A.png) · [引导 0.5](figures/mug-B.png) · [引导 0.25](figures/mug-weak.png)
 
+## 双车与校车复核
+
+补充组只按车辆类别挑选，包含六个此前没有跑过的玩具模型。下列两个例子来自这个补充组。选例时看过得分，组内结论以全部六个物体的配对结果为准。
+
+**双车**（CITY_TAXI_POLICE_CAR），种子 123。F 分数从 0.5174 升到 0.7892，CD 从 0.02202 降至 0.01297。弱引导让两辆车的相对位置更接近参考，但车轮和车顶仍有较大误差。
+
+![双车网格](figures/taxi123.jpg)
+
+**校车**（SCHOOL_BUS），种子 42。弱引导减少了车头前缘的凹陷。F 分数由 0.7417 提高至 0.8720，真实轮廓 IoU 从 0.9312 微降到 0.9305。种子 2026 的 F 分数则从 0.8046 降到 0.6610。
+
+![校车六视图](figures/school-views.jpg)
+
+## 按种子查看全部对照
+
+表中均比较无引导与预测深度引导 0.25。每个单元格的两个链接分别指向最终网格和生成视图。
+
+| 物体 | 单图和深度 | 种子 42 | 种子 123 | 种子 2026 |
+|---|---|---|---|---|
+| 龟车 | [输入](figures/turtle-input.png) · [预测](figures/turtle-depth.png) | [网格](figures/turtleweak.jpg) · [六视图](figures/turtleweak-views.jpg) | [网格](figures/turtle123.jpg) · [六视图](figures/turtle123-views.jpg) | [网格](figures/turtle2026.jpg) · [六视图](figures/turtle2026-views.jpg) |
+| 包装盒 | [输入](figures/fem-input.png) · [预测](figures/fem-depth.png) | [网格](figures/fem.jpg) · [六视图](figures/fem-views.jpg) | [网格](figures/fem123.jpg) · [六视图](figures/fem123-views.jpg) | [网格](figures/fem2026.jpg) · [六视图](figures/fem2026-views.jpg) |
+| 双车 | [输入](figures/taxi-input.png) · [预测](figures/taxi-depth.png) | [网格](figures/taxi.jpg) · [六视图](figures/taxi-views.jpg) | [网格](figures/taxi123.jpg) · [六视图](figures/taxi123-views.jpg) | [网格](figures/taxi2026.jpg) · [六视图](figures/taxi2026-views.jpg) |
+| 校车 | [输入](figures/school-input.png) · [预测](figures/school-depth.png) | [网格](figures/school.jpg) · [六视图](figures/school-views.jpg) | [网格](figures/school123.jpg) · [六视图](figures/school123-views.jpg) | [网格](figures/school2026.jpg) · [六视图](figures/school2026-views.jpg) |
+
+## 从网格核对厚度
+
+沿输入相机光轴取网格采样点坐标的第 1 到 99 百分位跨度，除以另外两轴跨度的最大值。这里测量相对厚度，无法推断实际厘米数。种子 42 下，龟车的参考值为 0.790，无引导为 0.352，弱引导为 0.608，引导强度 0.5 时为 0.658。包装盒参考值为 0.506，无引导为 0.244，弱引导为 0.348。这个量在观察形变后补算，数值只用于解释[列出的样例](case-depth.csv)。
+
 ## 来源和复现
 
 图例基于 Google LLC 的 [Google Scanned Objects](https://huggingface.co/datasets/hugging-3d/gso-objects/tree/ee2e4626a191aaea219749b67ff50b07878a9ff3)，原始数据按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 使用。图中包含由原始网格与纹理渲染的输入、模型推理输出及等比例归一化的无纹理网格对照。彩色拼图只做并排与 JPEG 编码。
@@ -48,11 +83,26 @@ Room_Essentials_Mug_White_Yellow，独立评测组，种子 42。预测深度中
 
 ```bash
 source code/env.sh
-"$LAB/envs/geometry/bin/python" code/compare_pair.py \
-  evaluation:Melissa_Doug_Cart_Turtle_Block:42:weak:turtleweak \
+set -- \
   evaluation:Melissa_Doug_Cart_Turtle_Block:42:B:turtle \
-  evaluation:FemDophilus:42:weak:fem \
-  evaluation:BEDROOM_CLASSIC:2026:B:bed \
   validation:Ecoforms_Plant_Container_GP16A_Coral:123:B:pot \
-  evaluation:Room_Essentials_Mug_White_Yellow:42:weak:mugweak
+  evaluation:BEDROOM_CLASSIC:2026:B:bed \
+  evaluation:FemDophilus:42:weak:fem \
+  evaluation:Melissa_Doug_Cart_Turtle_Block:42:weak:turtleweak \
+  evaluation:Room_Essentials_Mug_White_Yellow:42:weak:mugweak \
+  vehicles:CITY_TAXI_POLICE_CAR:42:weak:taxi \
+  vehicles:SCHOOL_BUS:42:weak:school \
+  vehicles:CITY_TAXI_POLICE_CAR:123:weak:taxi123 \
+  evaluation:Melissa_Doug_Cart_Turtle_Block:123:weak:turtle123 \
+  evaluation:Melissa_Doug_Cart_Turtle_Block:2026:weak:turtle2026 \
+  vehicles:CITY_TAXI_POLICE_CAR:2026:weak:taxi2026 \
+  vehicles:SCHOOL_BUS:123:weak:school123 \
+  vehicles:SCHOOL_BUS:2026:weak:school2026 \
+  evaluation:FemDophilus:123:weak:fem123 \
+  evaluation:FemDophilus:2026:weak:fem2026 \
+  evaluation:Mens_Mako_Canoe_Moc_2Eye_Boat_Shoe_in_Coffee_K9e8FoV73uZ:42:weak:mako42 \
+  evaluation:Mens_Mako_Canoe_Moc_2Eye_Boat_Shoe_in_Coffee_K9e8FoV73uZ:123:weak:mako123 \
+  evaluation:Mens_Mako_Canoe_Moc_2Eye_Boat_Shoe_in_Coffee_K9e8FoV73uZ:2026:weak:mako2026
+"$LAB/envs/geometry/bin/python" code/compare_pair.py "$@"
+"$LAB/envs/geometry/bin/python" code/case_depth.py "${@:1:8}"
 ```

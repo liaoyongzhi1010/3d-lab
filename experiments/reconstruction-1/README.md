@@ -50,3 +50,14 @@ run_pair.sh 是单例检查，默认使用茶壶和 120 个融合视角。批量
 source code/env.sh
 "$LAB/envs/geometry/bin/python" code/select_guidance.py validation evaluation vehicles
 ```
+
+## 离线核对和浏览
+
+仓库内的结果表可直接用 Python 标准库核对。运行以下命令检查 396 条记录、物体分组、相同种子的完整配对、F 分数、各指标均值、耗时中位数、选择规则与改善计数，并生成一份可在浏览器中直接打开的离线对照页。页面包含四个示例的全部三个种子，图例按观察结果选取。重新跑推理后需先把服务器 `$LAB/results/pilot-v1/report/` 下同名 CSV 和 selection.json 同步到此处的 results/pilot-v1，案例文件名见 [图例末尾的命令](results/pilot-v1/examples.md)。
+
+```bash
+python3 code/audit.py
+python3 code/viewer.py /tmp/gso-pairs.html
+```
+
+case-deltas.csv 的差值按“当前方法减去 A”计算，CD 负值表示改善，其他指标正值表示改善。three_improve 要求 CD、F 和真实轮廓 IoU 同时改善。case-counts.csv 的 F_all_three_seeds 只统计三个种子的 F 均严格超过 A 的物体数。门控结果从已存在的两组输出中选择，不计入 396 次实际重建。
