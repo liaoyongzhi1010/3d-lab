@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>单图深度与六视图对照</title><style>
+body{margin:0 auto;background:#f4f7fb;color:#18304b;font:16px/1.62 system-ui;max-width:1440px;padding:22px}h1{font-size:26px;margin:7px 0}h2{font-size:20px}nav{position:sticky;top:0;background:#f4f7fb;padding:9px 0;display:flex;flex-wrap:wrap;gap:8px;z-index:2}a,button{color:#145e76}button{padding:7px 12px;border:1px solid #a2bdc9;border-radius:6px;cursor:pointer;background:white}button.on{background:#18566a;color:white}img{width:100%;display:block;margin:0 auto}main{max-width:1300px;margin:auto}small{color:#46627b}</style>
+<h1>单图深度引导能否修复跨视图的部件数量错误？</h1>
+<div>选择物体可查看输入、预测深度、所有方法的原始六视图及真实参考。点击图片可放大。</div>
+<p><a href="summary.csv">汇总表</a>　<a href="scores.csv">按输入统计</a>　<a href="views.csv">逐视角指标</a>　<a href="depth.csv">深度指标</a>　<a href="README.md">实验记录</a></p>
+<nav></nav><main><a id="zoom"><img id="image" alt="实验图"></a></main>
+<small>仅使用预训练权重。局部校正附加了规则杆件假设。数量恢复、部件连接和画质要分别核对。</small>
+<script>
+const names={paired:"同一物体两个机位",tripod:"三脚凳六视图",first:"三脚凳与四柱椅背",second:"六柱椅背与五脚凳",joint:"座面连接",baseline:"原始问题",cases:"八例汇总",splat:"深度与置信度","T10-repeat":"凳子复测","W116-repeat":"椅子复测",...{"T10":"三脚凳","T11":"五脚凳","T12":"四脚凳","W116":"四柱椅背","W117":"五柱椅背","W118":"六柱椅背","W101":"七柱椅背","W98":"球头立柱"}}
+for(const [id,label] of Object.entries(names)){
+let b=document.createElement('button');b.textContent=label;b.onclick=()=>{document.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));document.querySelector('#zoom').href=document.querySelector('#image').src='figures/'+id+'.png';location.hash=id;window.scrollTo(0,0)};document.querySelector('nav').appendChild(b);if(id===(location.hash.slice(1)||'paired'))b.click()
+}</script></html>
