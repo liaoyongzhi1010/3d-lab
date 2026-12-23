@@ -1,0 +1,46 @@
+{
+  "obj": "In_Green_Company_Surface_Saver_Ring_10_Terra_Cotta",
+  "frames": [
+    0,
+    4
+  ],
+  "angles": [
+    [
+      30,
+      30
+    ],
+    [
+      90,
+      -30
+    ],
+    [
+      270,
+      90
+    ]
+  ],
+  "rows": [
+    {
+      "tag": "truth",
+      "src": "9d6d1687a627f7b97426573231ef369d2e869d209c6f9a865e06eec09cab4b5d",
+      "fscore": null
+    },
+    {
+      "tag": "A42",
+      "src": "babdf7f49bed87b5318d7715d92cff3c5a062e624a0fc30858111cfa2f569db4",
+      "mesh": "020ab24fd15328fa65536c6b7224d7fbf137571828510c2626247ee5f2f7e9bb",
+      "cd": 0.03526607074953667,
+      "precision": 0.43134,
+      "recall": 0.7594,
+      "fscore": 0.5501782017904833
+    },
+    {
+      "tag": "oracle",
+      "src": "9d6d1687a627f7b97426573231ef369d2e869d209c6f9a865e06eec09cab4b5d",
+      "mesh": "d5bb0e613d622a2dc43682263cfb6e038b7ea7d751766a5883c759214b8711eb",
+      "cd": 0.1376836453529734,
+      "precision": 0.07894,
+      "recall": 0.0928,
+      "fscore": 0.08531072551531384
+    }
+  ]
+}

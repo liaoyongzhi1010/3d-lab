@@ -1,0 +1,46 @@
+{
+  "obj": "Breyer_Horse_Of_The_Year_2015",
+  "frames": [
+    1,
+    2
+  ],
+  "angles": [
+    [
+      30,
+      30
+    ],
+    [
+      90,
+      0
+    ],
+    [
+      210,
+      10
+    ]
+  ],
+  "rows": [
+    {
+      "tag": "truth",
+      "src": "740a8db61a68d9cb1f94c1a0ecb93720c3c61858e50c893872ac7354a086c955",
+      "fscore": null
+    },
+    {
+      "tag": "A42",
+      "src": "625a62a830adbefd5a6bedbacd89fb42042b949efa575134dac495280dafa246",
+      "mesh": "4a78ce7dd22c0a13a5cb15e4cf0bb67c6dcc0b6d4332fa5321a7c81bc7c56f89",
+      "cd": 0.05062727197135794,
+      "precision": 0.21718,
+      "recall": 0.30948,
+      "fscore": 0.2552419640754946
+    },
+    {
+      "tag": "oracle",
+      "src": "740a8db61a68d9cb1f94c1a0ecb93720c3c61858e50c893872ac7354a086c955",
+      "mesh": "77fc0d68061628a97129bc2acaf5d8cc7d480ecf5c493f95f728713365fdc0ff",
+      "cd": 0.005708791663205018,
+      "precision": 0.98366,
+      "recall": 0.99808,
+      "fscore": 0.9908175369120066
+    }
+  ]
+}

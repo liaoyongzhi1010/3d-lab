@@ -1,0 +1,46 @@
+{
+  "obj": "HAMMER_PEG",
+  "frames": [
+    0,
+    4
+  ],
+  "angles": [
+    [
+      30,
+      32
+    ],
+    [
+      270,
+      60
+    ],
+    [
+      270,
+      90
+    ]
+  ],
+  "rows": [
+    {
+      "tag": "truth",
+      "src": "31a095ddd8cc778327cac3d8ed73339f380af6af91e3aa1c0767e41c9bad6b88",
+      "fscore": null
+    },
+    {
+      "tag": "A42",
+      "src": "59ae0b9bc8a36a46edfba0f15abb28e9107bfbeecc8c5d0316d1c4b2e8b31603",
+      "mesh": "608e9716c499dbb244ddae2493a2d3c6e770507f2f1ce3155d5ae6a6a685b007",
+      "cd": 0.07441216891448837,
+      "precision": 0.24116,
+      "recall": 0.2888,
+      "fscore": 0.2628387349988679
+    },
+    {
+      "tag": "oracle",
+      "src": "31a095ddd8cc778327cac3d8ed73339f380af6af91e3aa1c0767e41c9bad6b88",
+      "mesh": "57559a20d7071c33621d928622a2cadb1bf79a6ae215380ce18b7b875e15cd92",
+      "cd": 0.006029132353543387,
+      "precision": 0.9953,
+      "recall": 0.99486,
+      "fscore": 0.9950799513606946
+    }
+  ]
+}

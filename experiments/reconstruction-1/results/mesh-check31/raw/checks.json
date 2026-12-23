@@ -1,0 +1,121 @@
+[
+  {
+    "code": "G61",
+    "tag": "truth",
+    "faces": 18272,
+    "largest_area_fractions": [
+      0.93693,
+      0.01204,
+      0.00999,
+      0.00952,
+      0.00461
+    ],
+    "central_rays": 11277,
+    "fraction_open": 1.0
+  },
+  {
+    "code": "G61",
+    "tag": "A42",
+    "faces": 114144,
+    "largest_area_fractions": [
+      1.0
+    ],
+    "central_rays": 11277,
+    "fraction_open": 0.0
+  },
+  {
+    "code": "G61",
+    "tag": "oracle",
+    "faces": 69664,
+    "largest_area_fractions": [
+      1.0
+    ],
+    "central_rays": 11277,
+    "fraction_open": 1.0
+  },
+  {
+    "code": "G71",
+    "tag": "truth",
+    "faces": 7254,
+    "largest_area_fractions": [
+      0.37288,
+      0.20706,
+      0.11125,
+      0.10496,
+      0.03202
+    ]
+  },
+  {
+    "code": "G71",
+    "tag": "A42",
+    "faces": 141064,
+    "largest_area_fractions": [
+      1.0
+    ]
+  },
+  {
+    "code": "G71",
+    "tag": "oracle",
+    "faces": 109188,
+    "largest_area_fractions": [
+      0.88568,
+      0.11432
+    ]
+  },
+  {
+    "code": "G72",
+    "tag": "truth",
+    "faces": 11274,
+    "largest_area_fractions": [
+      0.90859,
+      0.06268,
+      0.01362,
+      0.00481,
+      0.00281
+    ]
+  },
+  {
+    "code": "G72",
+    "tag": "A42",
+    "faces": 107053,
+    "largest_area_fractions": [
+      1.0
+    ]
+  },
+  {
+    "code": "G72",
+    "tag": "oracle",
+    "faces": 187385,
+    "largest_area_fractions": [
+      1.0
+    ]
+  },
+  {
+    "code": "G10",
+    "tag": "truth",
+    "faces": 13840,
+    "largest_area_fractions": [
+      0.89213,
+      0.10448,
+      0.00235,
+      0.00036,
+      0.00032
+    ]
+  },
+  {
+    "code": "G10",
+    "tag": "A42",
+    "faces": 118845,
+    "largest_area_fractions": [
+      1.0
+    ]
+  },
+  {
+    "code": "G10",
+    "tag": "oracle",
+    "faces": 51353,
+    "largest_area_fractions": [
+      1.0
+    ]
+  }
+]
