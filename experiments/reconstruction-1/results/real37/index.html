@@ -1,0 +1,41 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>真实物体的六视图检查</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf2f5;color:#15314b;font:16px/1.65 -apple-system,"PingFang SC",sans-serif}main{max-width:1460px;margin:auto;padding:22px}h1{font-size:clamp(23px,3.1vw,39px);letter-spacing:-1px;line-height:1.25;margin:.3em 0}header{padding:22px 0}small{color:#406784;font-size:14px}nav,section{background:white;border:1px solid #d6e0e7;border-radius:15px;padding:16px 18px;margin-bottom:12px}a{color:#015c83;text-underline-offset:3px;margin-right:15px}button,select{border:1px solid #afc1cb;color:inherit;background:white;border-radius:7px;padding:7px 10px;font-size:15px;cursor:pointer}button:hover,.on{background:#173e55;color:white}nav{display:flex;flex-wrap:wrap;gap:8px;position:sticky;top:0;z-index:2}img{max-width:100%;display:block;height:auto;margin:auto}p{margin:.6em 0}#zoom{display:block;margin:0}#note{font-size:16px}#raw{padding:8px 0}h2{font-size:21px;margin:0}.tip{display:inline-block;padding:2px 8px;color:#19494c;background:#d4f1e9;border-radius:6px}footer{padding:8px;font-size:14px;color:#54697a}@media(max-width:650px){main{padding:8px}nav{position:static}section{padding:8px}}
+</style>
+<main><header><small>第三章实验　/　YCB 实拍照片　·　RTX A6000　·　Zero123++ v1.1</small>
+<h1>同一件物体，换个角度还说得通吗？</h1>
+<p>18 张实拍输入，123 组六视图。先看红框，再用下拉框切换物体和种子。点击图像可查看原始尺寸。</p>
+<a href="README.md">方法与限制</a><a href="summary.csv">配对汇总</a><a href="figures/scores.png">指标色表</a><a href="geometry.csv">深度与轮廓</a><a href="views.csv">738 张分视图</a><a href="results.csv">123 组记录</a><a href="sources.csv">照片来源</a></header>
+<nav><button id="overview">四组总览</button><select aria-label="选择物体" id="item"></select><select aria-label="选择种子" id="seed"></select><button id="all">方法全表</button><button id="spot">局部放大</button><button id="seeds">三种子</button><button id="baseline">无引导筛查</button><select id="sheet" aria-label="无引导分组"><option value="screen1">42 · 1</option><option value="screen2">42 · 2</option><option value="screen3">42 · 3</option><option value="repeat1">123 · 1</option><option value="repeat2">123 · 2</option><option value="repeat3">123 · 3</option></select></nav>
+<section><h2 id="name"></h2><p id="note"></p><a id="zoom" target="_blank" rel="noopener"><img id="pic" alt="实拍输入与生成视图对照"></a><div id="raw"></div></section>
+<section><span class="tip">读图提示</span> A 为无引导。B 和 C 分别采用原始和校正后的 TGS 深度，强度固定为 0.5。D 按置信度和去噪步数调整引导。F 加入翻转稳定性及更低的引导下限。各列使用相同的名义机位。黑底图为预测或条件图，灰底图为输入或生成视图。红框在生成后添加。实拍图没有注册到目标六机位的真值。<p>视角遮挡可以使真实部件消失。一个错误若在多个视图中重现，依然可能是自洽的错误。读图时请把输入保真度和六视图之间的矛盾分开。</p></section>
+<footer>Yale-CMU-Berkeley Object and Model Set, Calli et al. · <a href="https://registry.opendata.aws/ycb-benchmarks/">YCB 数据源</a><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>原图缩放与前景提取、深度渲染、生成和标注详见方法说明。</footer></main>
+<script>
+const names={rotor:'三叶桨',spatula:'锅铲',plane:'玩具飞机部件',clamp:'弹簧夹',wing:'机翼部件',shears:'剪刀',arch:'拱形积木',chain:'链条',drill:'电钻',mug:'杯子'},notes={
+rotor:'重点看种子 123 的 V1、V3、V4、V6。无引导额外生成一片，四个角度都偏离输入。固定引导已恢复叶片数。中心结构仍与原图有差异。',
+spatula:'种子 42 的 V1 与 V3 对比，连接处多出三角形空隙。固定引导已消除明显分叉。注意 V2 和 V5 的缩短。',
+plane:'种子 42 的 V2 和 V5 有悬空碎片。引导后仍多出原图没有的环状连接，按未完整恢复处理。',
+clamp:'种子 42 的 V2 和 V5，深度条件里的侧面凸起被保留在结果中。用来检查方法是否引入新问题。',
+wing:'浅色部位和背景亮度接近，查看轮廓指标时留意前景分割误差。'}
+const $=x=>document.getElementById(x),keys=Object.keys(names),item=$('item'),seed=$('seed')
+keys.forEach(k=>item.add(new Option(names[k],k)))
+function reset(){let i=keys.indexOf(item.value);seed.innerHTML='';(i<3?[42,123,777]:i<8?[42,123]:[42]).forEach(s=>seed.add(new Option('种子 '+s,s)));seed.value=i==0?123:42}
+function show(mode){
+ const c=item.value,s=+seed.value,top=keys.indexOf(c)<3
+ if(!top&&['seeds','spot'].includes(mode))mode='all'
+ $('seeds').hidden=$('spot').hidden=!top
+ if(mode=='spot')seed.value=c=='rotor'?123:42
+ const file={overview:'overview',baseline:$('sheet').value,spot:c+'-spot-'+seed.value,seeds:c+'-seeds',all:c+(s==42?'':'-'+s)}[mode]
+ $('name').textContent=mode=='overview'?'原图、无引导与三种深度引导':mode=='baseline'?'全部实拍输入的无引导筛查':names[c]+' · '+(mode=='seeds'?'三个随机种子':'种子 '+seed.value)
+ $('note').textContent=mode=='overview'?'前三行有输入偏差或跨视图冲突，最后一行显示引导引入的凸起。每行后四张图的机位相同。':mode=='baseline'?'每行使用一张独立实拍照片。仅部分输入进入引导对照。':notes[c]||'此物体为探索性对照。请先核对视角、遮挡和输入，再判断是否有结构冲突。'
+ $('zoom').href=$('pic').src='figures/'+file+'.png'
+ for(const b of document.querySelectorAll('button'))b.className=b.id===mode?'on':''
+ $('raw').innerHTML=''
+ if(location.protocol=='file:'&&['all','spot','seeds'].includes(mode)){
+ let n=+seed.value,list=[['原始实拍大图','original.jpg'],['输入','input.png'],['校正深度','opt.png'],['无引导','A'+n+'.png'],['原始固定','B'+n+'.png'],['校正固定','C'+n+'.png'],['自适应','D'+n+'.png'],['翻转检查','F'+n+'.png'],['无引导轮廓诊断','A'+n+'-support.png']]
+ $('raw').innerHTML='本地文件　'+list.map(([t,f])=>'<a href="raw/'+c+'/'+f+'">'+t+'</a>').join('')}
+}
+for(let b of document.querySelectorAll('button'))b.onclick=()=>show(b.id)
+item.onchange=()=>{reset();show('all')};seed.onchange=()=>show('all');$('sheet').onchange=()=>show('baseline')
+reset();show('overview')
+</script></html>
