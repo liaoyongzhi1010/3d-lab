@@ -1,0 +1,72 @@
+{
+  "code": "G17",
+  "object": "BUNNY_RATTLE",
+  "seed": 42,
+  "steps": 36,
+  "angles": [
+    [
+      0,
+      0
+    ],
+    [
+      30,
+      30
+    ],
+    [
+      150,
+      30
+    ],
+    [
+      210,
+      -20
+    ],
+    [
+      330,
+      -20
+    ],
+    [
+      270,
+      30
+    ],
+    [
+      0,
+      85
+    ],
+    [
+      90,
+      0
+    ]
+  ],
+  "rows": [
+    {
+      "tag": "truth"
+    },
+    {
+      "tag": "A42",
+      "mesh": "8919d995c422e3b978877adb3f9b2bd235a863dacaee8d84681c1d8db73a62e4",
+      "cd": 0.030335628021539662,
+      "precision": 0.50364,
+      "recall": 0.46446,
+      "fscore": 0.4832571726061357
+    },
+    {
+      "tag": "oracle",
+      "mesh": "85997f72f6ea0257538c4af9f4294d792b2fba77f7be4e7dbed817c756763acb",
+      "cd": 0.00821772691537097,
+      "precision": 0.9403,
+      "recall": 0.96018,
+      "fscore": 0.9501360224785318
+    }
+  ],
+  "hashes": {
+    "oracle-alpha.png": "7066b36c5daab2acc4781cfb0d4327c99490e26f5eaf8599c57f62dafe70c746",
+    "input.png": "d069f6d7d1e3657f0606805ccb236c048d7391de00f5f553f030f718fb6253a6",
+    "GT.png": "3f49d813be7d3cb23ad7ff31e6d4603f1bbb8b0d7b90d62c431b2bd825cd5e67",
+    "A42-mesh.png": "c84e111bd54659bc177d1ee567d3701c89a07c0477e1d975b572e282b6489be7",
+    "truth-mesh.png": "a55a8cb63a3b9dc1bb6defab7a038ff00afd1aaff0330691e3a5a00d4d1ff791",
+    "A42-alpha.png": "eb2ecb621f7e6c2c3e4120b05144dfcf11b86e20f3d43c118e1839e677617cc8",
+    "ref.png": "dfd9980c7467ae783a5be6b7b18bee93d5c4dda5dd0f628cd57cbc1f172a21b3",
+    "A.png": "0c1d3fb0d08629ccd4ae0ea08e46f39592b06e77fe4e02804cfa8ab20c2a634b",
+    "oracle-mesh.png": "123c555fd2dad706b3ed71934053e65bd11e60e85c699b3224a987f23f19049c"
+  }
+}

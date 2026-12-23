@@ -1,0 +1,72 @@
+{
+  "code": "W118",
+  "object": "118",
+  "seed": 42,
+  "steps": 36,
+  "angles": [
+    [
+      0,
+      0
+    ],
+    [
+      30,
+      30
+    ],
+    [
+      150,
+      30
+    ],
+    [
+      210,
+      -20
+    ],
+    [
+      330,
+      -20
+    ],
+    [
+      270,
+      30
+    ],
+    [
+      0,
+      85
+    ],
+    [
+      90,
+      0
+    ]
+  ],
+  "rows": [
+    {
+      "tag": "truth"
+    },
+    {
+      "tag": "A42",
+      "mesh": "023bc9c71b02124ffe02fb352195a5fd557567fcfa96a75d13693773499ed0b1",
+      "cd": 0.04985295409735983,
+      "precision": 0.38492,
+      "recall": 0.34594,
+      "fscore": 0.36439051199956213
+    },
+    {
+      "tag": "oracle",
+      "mesh": "8cb784d9ca4e1942555f1edcd55f9335dba2fc90ec398fc3a8eb48b4401846a4",
+      "cd": 0.008244084265877246,
+      "precision": 0.94274,
+      "recall": 0.94454,
+      "fscore": 0.943639141621805
+    }
+  ],
+  "hashes": {
+    "oracle-alpha.png": "da4585c07d6c0abb84e5c041b0b7cc8ddf71d60747e41ca45be85ac5b2e5aa2a",
+    "input.png": "90b74002335989d7e4d45900459c6869f303d92ae56d302edf9239b59863bd8f",
+    "GT.png": "19eb4c2ed027298a50ddb064bcc7b202f2aa4813dce352bf217beae9095da55c",
+    "A42-mesh.png": "a463d98aa798f2ffbdce3e4c7f692017815320ef9f0af416e11393e1b637b997",
+    "truth-mesh.png": "edd9dd5bfa64f866a1ecc8191863a08f33355512fcf35803f4f2921a93a2a2dc",
+    "A42-alpha.png": "c18adcbde7b1372fe1ec1d1004b8c8ccc65ebf06cdd2868dfd7d7af1d8fbc20e",
+    "ref.png": "7a0c214c928dc841eee7654f40cdd294895557e7912f7e74fe2cc014b1c054f8",
+    "A.png": "5766b8f5b1d75d91f63cdf3ae491b5b377a609f1bfe7f7164a3d0bf8e2cdf4d6",
+    "oracle-mesh.png": "daafceabb084242f1752f5c01d546dc94bf31d94d158eb6b6306c5ac6d416878"
+  }
+}
