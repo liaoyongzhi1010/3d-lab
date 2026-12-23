@@ -25,7 +25,7 @@ function route(k){location.hash=$('obj').value+'/'+k}
 function files(){
  let p='raw/'+$('obj').value+'/',m=$('meth').value
  $('files').replaceChildren()
- for(const [text,url] of [['输入原图','input.png'],...Array.from({length:6},(_,i)=>['V'+(i+1),'tiles/'+m+'/V'+(i+1)+'.png']),['完整条件图',m+'.png'],['浮点深度',m+'.npz']]){
+ for(const [text,url] of [['输入原图','input.png'],...Array.from({length:6},(_,i)=>['V'+(i+1),'tiles/'+m+'/V'+(i+1)+'.png']),['完整条件图',m==='gt'?'GTdepth.png':m+'.png'],['浮点深度',m+'.npz']]){
  let a=document.createElement('a');a.href=p+url;a.textContent=text;a.target='_blank';$('files').append(a)}
 }
 let mode

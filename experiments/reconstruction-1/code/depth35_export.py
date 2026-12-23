@@ -14,7 +14,7 @@ def export(c):
             depth,mask=f['depth'],f['mask']
         im=encode(depth,mask)
         if name in ('gt','raw'):
-            im.save(d/(name+'.png'))
+            im.save(d/('GTdepth.png' if name=='gt' else name+'.png'))
         else:assert np.array_equal(np.asarray(im),np.asarray(Image.open(d/(name+'.png'))))
         grid=np.asarray(im)
         for i in range(6):

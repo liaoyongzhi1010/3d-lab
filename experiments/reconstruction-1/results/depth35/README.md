@@ -2,6 +2,8 @@
 
 [同色阶总览](figures/compare.png) · [每个模型一份六视角条件](figures/W118-pack.png) · [单目融合对照](figures/fusion.png) · [三脚凳红框](figures/T10-detail.png) · [四柱椅背红框](figures/W116-detail.png) · [下载后离线查看](index.html)
 
+> 图册更正　区分文件名大小写的服务器上，旧版 gt.png 为深度，GT.png 为彩色。在默认不区分大小写的 Mac 上二者会冲突。现统一用 GTdepth.png 和 GT.png，重新导出灰度对照、红框图和拼图参考列。所有浮点指标和模型输出均未变化。
+
 ## 六个机位和一个参数
 
 [Zero123++ 官方示例与相机顺序](https://github.com/SUDO-AI-3D/zero123plus)把一份深度条件传入 `depth_image`。本实验使用 v1.1 和 [Depth ControlNet 权重](https://huggingface.co/sudo-ai/controlnet-zp11-depth-v1)。同一组高斯从六个相机分别渲染 320 × 320 的轴向期望深度。六张图按行拼为宽 640、高 960 的 RGBA 图。控制网络加载时将透明区域合成为灰色。

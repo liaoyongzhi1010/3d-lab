@@ -6,7 +6,7 @@ function draw(dest,title,sub,cols,rows,N=212){
  const rect=(x,y,w,h,b,stroke='none',s=0)=>buf.push('<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+b+'" stroke="'+stroke+'" stroke-width="'+s+'"/>')
  const t=(x,y,msg,sz=19,bold=0,col='#18304b',anchor='start')=>buf.push('<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'" font-size="'+sz+'" font-weight="'+(bold?700:400)+'" fill="'+col+'">'+msg+'</text>')
  const pic=(file,x,y,v=-1,box)=>{
- const key=path.join(root,file+'.png')
+ const key=path.join(root,file.replace(/\/gt$/, '/GTdepth')+'.png')
  if(!ds.has(key))ds.set(key,{id:'im'+ds.size,raw:fs.readFileSync(key).toString('base64'),w:v<0?640:640,h:v<0?640:960})
  const id=ds.get(key).id
  let dim=v<0?640:320,ox=v<0?0:(v%2)*320,oy=v<0?0:Math.floor(v/2)*320
@@ -48,7 +48,7 @@ function packed(c){
  grid.forEach(([k,a],i)=>{
     const x=gap+(N+gap)*i
     text(x+4,103,a,20)
-    svg+='<rect x="'+x+'" y="116" width="'+N+'" height="'+N*1.5+'" fill="#15283d"/><image x="'+x+'" y="116" width="'+N+'" height="'+N*1.5+'" xlink:href="data:image/png;base64,'+fs.readFileSync(path.join(root,c,k+'.png')).toString('base64')+'"/>'
+    svg+='<rect x="'+x+'" y="116" width="'+N+'" height="'+N*1.5+'" fill="#15283d"/><image x="'+x+'" y="116" width="'+N+'" height="'+N*1.5+'" xlink:href="data:image/png;base64,'+fs.readFileSync(path.join(root,c,k==='gt'?'GTdepth.png':k+'.png')).toString('base64')+'"/>'
  })
  cp.execFileSync('rsvg-convert',['--unlimited','-o',path.join(out,c+'-pack.png')],{input:svg+'</svg>'})
 }

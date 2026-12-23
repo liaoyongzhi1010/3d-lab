@@ -18,8 +18,9 @@ views=[];cases=[];summary=[]
 for c in names:
     d=root/c;log=json.loads((d/'scores.json').read_text())
     for tag in tags:
-        pack=d/(tag+'.png')
+        pack=d/('GTdepth.png' if tag=='gt' else tag+'.png')
         png(pack,640,960)
+        if tag=='gt':assert pack.read_bytes()[25]==6 and sha(pack)!=sha(d/'GT.png')
         if tag not in ('raw','gt'):
             meta=json.loads((d/(tag+'.json')).read_text())
             assert meta['input_sha256']==sha(d/'input.png')
