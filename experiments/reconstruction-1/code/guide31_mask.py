@@ -4,13 +4,15 @@ import sys,shutil,json
 from PIL import Image
 from guide31 import paths,sha
 import guide31_eval as evaluate
-def mask(c):
+def mask(c,seed,source='fit'):
+    suffix='' if seed==42 else str(seed)
+    name=source+'mask'+suffix
     import rembg
     _,_,d=paths(c)
-    p=d/'fitmask';p.mkdir(exist_ok=True)
-    src=d/'fit.png'
+    p=d/name;p.mkdir(exist_ok=True)
+    src=d/(source+suffix+'.png')
     shutil.copyfile(src,p/'views.png')
-    shutil.copyfile(src,d/'fitmask.png')
+    shutil.copyfile(src,d/(name+'.png'))
     f=np.load(d/'fit_input/r18/geometry.npz')['mask']
     base=rembg.remove
     overlap=[]
@@ -24,11 +26,15 @@ def mask(c):
         return t
     try:
         rembg.remove=corrected
-        evaluate.run(c,['fitmask'])
+        evaluate.run(c,[name])
     finally:rembg.remove=base
     assert sha(src)==sha(p/'views.png')
     if overlap:
         assert len(overlap)==6
-        (d/'mask_removed.json').write_text(json.dumps(overlap))
+        (d/(('mask_removed' if source=='fit' else 'A_mask_removed')+suffix+'.json')).write_text(json.dumps(overlap))
 if __name__=='__main__':
-    for c in sys.argv[1:]:mask(c)
+    assert 'A6000' in evaluate.torch.cuda.get_device_name()
+    source="A" if "--baseline" in sys.argv else "fit"
+    for c in sys.argv[1:]:
+        if c.startswith("--"): continue
+        for seed in ([42,123,2026] if c in ('W116','W118') else [42]):mask(c,seed,source)

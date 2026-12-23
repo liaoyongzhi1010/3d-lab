@@ -53,7 +53,7 @@ def run(c,arms):
     for i,a in enumerate(['truth','A42','oracle']):
         f=d/(a+'-mesh.png')
         x=np.asarray(Image.open(f))[:,400*k:400*k+400]
-        base[a]=dict(fscore=m['rows'][i].get('fscore'),**(holes(x) if c in ['W116','W117','W118'] else {}))
+        base[a]=dict(fscore=m['rows'][i].get('fscore'),**(holes(x) if c in ['W116','W117','W118','W119','W100','W101','W102','W103'] else {}))
     (d/'baseline.json').write_text(json.dumps(base,indent=2))
     for arm in arms:
         f=d/arm
@@ -66,7 +66,7 @@ def run(c,arms):
         ims=renders(geo,m['angles'])
         Image.fromarray(np.hstack(ims)).save(d/(arm+'-mesh.png'))
         row=dict(arm=arm,views_sha=sha(f/'views.png'),mesh_sha=sha(f/'mesh.obj'),**distances(q,pts))
-        if c in ['W116','W117','W118']:row.update(holes(ims[k]))
+        if c in ['W116','W117','W118','W119','W100','W101','W102','W103']:row.update(holes(ims[k]))
         (d/(arm+'-score.json')).write_text(json.dumps(row,indent=2))
         print('MESH',c,arm,row['fscore'],row.get('apertures'),flush=True)
 if __name__=='__main__':
