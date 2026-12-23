@@ -1,0 +1,48 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>六机位深度与生成结果 | 第三章</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f0f4f7;color:#123348;font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}header{background:#102e40;color:white;padding:25px 0 20px}main,.wrap{width:min(96%,1440px);margin:auto}h1{font-size:clamp(22px,3.4vw,34px);margin:0 0 6px;letter-spacing:.02em}header div p{color:#c2dce8;margin:0}small{font-weight:bold;letter-spacing:.1em;color:#80d9cd}nav{background:white;position:sticky;top:0;z-index:2;box-shadow:0 4px 14px #1629420d;padding:12px 0}.flex{display:flex;align-items:center;gap:8px;flex-wrap:wrap}select,button,.tag{font:inherit;cursor:pointer;color:#163b52;border:1px solid #c9d7e0;background:white;border-radius:7px;padding:6px 12px;text-decoration:none}button[aria-pressed=true],.tag:hover{background:#126d71;color:white;border-color:#126d71}select{font-weight:600}button:hover{border-color:#147675}.sep{flex:1}a{color:#04676c;text-underline-offset:4px}figure{margin:0 auto;background:#f6f8fb;padding:8px;box-shadow:0 4px 12px #163b520c;border-radius:10px}img{max-width:100%;display:block;margin:auto}#hero{cursor:zoom-in;width:100%}#notice{margin:14px 0;font-size:16px}#files,footer{padding:12px 0}#files a{margin-right:14px}footer{margin-bottom:50px}#inspect{padding:16px 0 5px}footer p{color:#446072}.flex b{font-size:18px}button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #f4b44f}
+@media(max-width:760px){nav{position:static}button,select{font-size:14px;padding:5px 8px}figure{overflow-x:auto}#hero{min-width:860px}.sep{display:none}}
+</style>
+<header><div class="wrap"><small>03 / 单图三维高斯　·　RTX A6000</small><h1>同一个物体，六个机位</h1><p>单张输入 → 共享三维高斯 → 六张深度 → Zero123++ v1.1。每列对应同一机位。GT 仅作参照。</p></div></header>
+<nav><div class="wrap flex"><select id="obj" aria-label="切换物体"></select><div id="modes" class="flex"></div><span class="sep"></span><a id="full" target="_blank" class="tag">打开大图 ↗</a></div></nav>
+<main>
+<p id="notice" aria-live="polite"></p>
+<figure><a id="big" target="_blank"><img id="hero" alt="六视角深度与 GT 对照"></a></figure>
+<section id="local" hidden><div class="flex" id="inspect"><b>逐张查看原始深度</b><select id="meth" aria-label="切换深度方法"></select></div><div class="flex" id="files"></div></section>
+<footer><p>每个物体有 6 个目标视角。灰度图逐视角归一化，统一色阶图保留跨视角深度差异。DA 只校正输入可见表面。SI 原始半径 1.8 仅用于排查尺度问题。主对照半径均为 2.0。</p>
+<div class="flex"><a class="tag" href="figures/compare.png">三脚凳与六柱椅背</a><a class="tag" href="figures/fusion.png">单目融合</a><a class="tag" href="summary.csv">深度总表</a><a class="tag" href="cases.csv">逐例</a><a class="tag" href="views.csv">逐视角</a><a class="tag" href="rgb_summary.csv">生成结果汇总</a><a class="tag" href="rgb.csv">生成结果明细</a><a class="tag" href="README.md">实验说明</a></div></footer>
+</main>
+<script>
+const $=id=>document.getElementById(id)
+const names={T10:"三脚凳",W116:"四柱椅背",W118:"六柱椅背",T11:"五脚凳",T12:"四脚凳",W117:"五柱椅背",W101:"七柱椅背",W98:"球头立柱"}
+const methods={tgs:"TriplaneGaussian",si:"SI 校准",tre:"TRELLIS",gt:"GT",sharp:"SHARP",sida:"SI + DA",tgsda:"TGS + DA",treda:"TRELLIS + DA",raw:"SI 原始"}
+const modes={fixed:["统一色阶","同一颜色代表同一相机轴向深度，近处为黄色，远处为蓝紫色。"],gray:["灰度六视角","每一行由一份完整的条件图展开，前景近黑远白。"],pack:["两列三行","每个模型有六个机位，每格 320 × 320。第一行 V1、V2，第二行 V3、V4，第三行 V5、V6。"],rgb:["彩色六视图","第一行无引导，随后是三种深度引导，最后一行是 GT。种子 42，36 步，引导强度固定为 0.5。"],detail:["红框局部","在相同机位对照部件数量、间距和连接。红框仅标注观察区域。"]}
+for(const [id,name] of Object.entries(names))$('obj').add(new Option(name+' · '+id,id))
+for(const [id,name] of Object.entries(methods))$('meth').add(new Option(name,id))
+for(const [k,v] of Object.entries(modes)){let b=document.createElement('button');b.textContent=v[0];b.dataset.mode=k;b.onclick=()=>route(k);$('modes').append(b)}
+function route(k){location.hash=$('obj').value+'/'+k}
+function files(){
+ let p='raw/'+$('obj').value+'/',m=$('meth').value
+ $('files').replaceChildren()
+ for(const [text,url] of [['输入原图','input.png'],...Array.from({length:6},(_,i)=>['V'+(i+1),'tiles/'+m+'/V'+(i+1)+'.png']),['完整条件图',m+'.png'],['浮点深度',m+'.npz']]){
+ let a=document.createElement('a');a.href=p+url;a.textContent=text;a.target='_blank';$('files').append(a)}
+}
+let mode
+function update(){
+ let [id,k]=location.hash.slice(1).split('/')
+ if(!Object.hasOwn(names,id))id='T10'
+ let detail=['T10','W116'].includes(id)
+ mode=Object.hasOwn(modes,k)&&(k!=='detail'||detail)?k:'fixed'
+ $('obj').value=id
+ for(const b of $('modes').children){b.hidden=b.dataset.mode==='detail'&&!detail;b.setAttribute('aria-pressed',b.dataset.mode===mode)}
+ $('notice').textContent=names[id]+'　·　'+modes[mode][1]
+ let u='figures/'+id+(mode==='gray'?'':'-'+mode)+'.png'
+ $('hero').alt=names[id]+modes[mode][0];$('hero').src=u;$('full').href=u;$('big').href=u;files()
+}
+$('obj').onchange=()=>route(mode==='detail'&&!['T10','W116'].includes($('obj').value)?'fixed':mode)
+$('meth').onchange=files
+addEventListener('hashchange',update)
+update()
+if(location.protocol==='file:'){let test=new Image();test.onload=()=>{$('local').hidden=false};test.src='raw/T10/input.png'}
+</script></html>
