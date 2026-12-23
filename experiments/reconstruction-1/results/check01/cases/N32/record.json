@@ -1,0 +1,26 @@
+{
+  "ID": "N32",
+  "seed": 42,
+  "steps": 36,
+  "model": "zero123plus-v1.1",
+  "precision": "float16",
+  "depth_control": false,
+  "scheduler": "EulerAncestralDiscreteScheduler",
+  "spacing": "trailing",
+  "sha": "243c90d2826312c3713e7dfd7de6d26892f92942091870c16d27cf05c61b75df",
+  "source": "2e7c0cb8d7a8e9ebdc6c788154d84420d90ead2fb5e0f0a5cc07fd9aad779763",
+  "reference": "0d4988a7516a19dae2a0269b60425a0bfc6b369bdd754170974085f69bcc17bb",
+  "gpu": "NVIDIA RTX A6000",
+  "cuda": "12.1",
+  "seconds": 9.565,
+  "python": "3.10.12",
+  "versions": {
+    "torch": "2.4.0",
+    "diffusers": "0.20.2",
+    "transformers": "4.29.2",
+    "numpy": "1.26.4",
+    "Pillow": "11.3.0",
+    "accelerate": "0.25.0",
+    "safetensors": "0.8.0"
+  }
+}
