@@ -1,0 +1,45 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第三章 · 视角冲突如何传到重建</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f7fa;font:16px/1.65 system-ui,"PingFang SC",sans-serif;color:#203349}main{max-width:1380px;margin:auto;padding:3vw}h1{font-size:clamp(25px,3vw,37px);margin:.3em 0}small,b{color:#076c72}a{color:#075786;text-underline-offset:4px}nav,section{display:flex;gap:.6em;align-items:center;flex-wrap:wrap}nav{position:sticky;top:0;background:#f4f7faf7;padding:10px 0;border-bottom:1px solid #d2dde6}button,select{font:inherit;padding:7px 12px;border:1px solid #c7d6df;color:#163552;background:white;border-radius:6px;cursor:pointer}button.on{background:#103e53;color:white}figure{margin:12px 0}img{width:100%;display:block;background:white;border-radius:8px}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{padding:9px;border-bottom:1px solid #cedae4;text-align:left}footer{font-size:14px;margin:24px 0}section{margin-top:16px}.scroll{overflow:auto}#note{margin:12px 0;min-height:2em}hr{border:0;border-top:1px solid #cedae4;margin:28px 0}</style>
+<main><small>第三章　/　Zero123++ v1.1　/　RTX A6000</small>
+<h1>同一排立柱，换个角度还对得上吗？</h1>
+<p>横向对照同一组六图中的两个机位，再看完整六图重建的开口。纵向看无引导 A、固定深度 B、深度加去噪约束 G 和真值六图。白色表示不透明，黑色表示背景或空隙。</p>
+<nav id="choose"><button data-i="failures">两例总览</button><button data-i="W116">四柱 W116</button><button data-i="W118">六柱 W118</button><select id="how" aria-label="审查阶段">
+<option value="six">原图、六深度和六视图</option><option value="chain">默认分割下的重建</option><option value="mask">只替换分割</option><option value="border">保留空隙后的重建</option><option value="novel">默认分割的三个新机位</option></select></nav>
+<p id="note"></p><figure><a id="link" target="_blank"><img id="main" alt="两组结构冲突与重建开口"></a></figure>
+<p><b>如何判断是否修复</b>　四柱靠背应有 3 道缝，六柱靠背应有 5 道。W116 的固定引导和高斯约束都只留下 2 道。W118 更换分割后两者都保留了 5 道，第三模块没有额外修复。单击图片查看大图。</p>
+<div class="scroll"><table><thead><tr><th>三个新机位的开口数</th><th>无引导</th><th>固定深度</th><th>高斯约束</th><th>GT 六图重建</th></tr></thead><tbody>
+<tr><td>四柱 · 默认或替换</td><td>2 / 2 / 2</td><td>2 / 2 / 2</td><td>2 / 2 / 2</td><td>3 / 3 / 3</td></tr>
+<tr><td>六柱 · 默认</td><td>0 / 0 / 0</td><td>0 / 0 / 0</td><td>0 / 0 / 0</td><td>3 / 5 / 3</td></tr>
+<tr><td>六柱 · 替换</td><td>3 / 3 / 3</td><td>5 / 5 / 5</td><td>5 / 5 / 5</td><td>5 / 5 / 5</td></tr>
+</tbody></table></div><p>依次为 90° / 0°、270° / 0°、105° / 12°。每幅图按不透明度 ≤ 0.5、封闭面积 ≥ 90 像素计数。两种分割均使用同一批六图。<a href="openings.csv">阈值与逐视角数据</a></p>
+<hr><h2>补充对照 · 18 个输入 × 两个种子</h2><p>这里同时含有正常样例。全组的无支持前景比例从固定深度的 0.258% 变为 G 的 0.284%。K 为单独的强度交换消融。仅种子 42 附无引导图，实拍物体没有配准 GT。</p>
+<section><select id="object" aria-label="物体"></select><select id="seed" aria-label="种子"><option>42</option><option>123</option></select><select id="diag" aria-label="诊断方式"><option value="">完整六视图</option><option value="-rays">六图相互支持</option><option value="-map">GT 共见点</option></select></section>
+<figure><a id="extraLink" target="_blank"><img id="extra" loading="lazy" alt="补充对照"></a></figure>
+<footer><a href="README.md">方法与范围</a>　<a href="silhouettes.csv">六图一致性</a>　<a href="rays.csv">756 张轮廓检查</a>　<a href="summary.csv">质量与共见分歧</a>　<a href="scores.csv">全部得分</a>　<a href="pairs.csv">配对差值</a>　<a href="sources.csv">数据来源</a>　<a href="checks.csv">去噪记录</a></footer></main>
+<script>
+const el=id=>document.getElementById(id)
+let current="failures"
+function show(x){
+ current=x
+ el("how").disabled=x==="failures"
+ document.querySelectorAll("button").forEach(b=>b.classList.toggle('on',b.dataset.i===x))
+ const name=x==="failures"?x:x+'-'+el("how").value
+ el("main").src=el("link").href="figures/"+name+".png"
+ el("note").textContent={failures:"两例使用统一的边界背景分割，排查默认分割填平细缝的干扰。左三列看四柱，右三列看六柱。",W116:"先看 V1 和 V5。无引导时为 4 和 3 组。引导后都显成 3 组，仍少一个开口。",W118:"先看 V2 和 V5。无引导时为 5 和 4 组。两种引导都能画出 6 组，能否留下空隙还取决于分割。"}[x]
+}
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>show(b.dataset.i))
+el('how').onchange=()=>show(current==='failures'?'W116':current)
+show(current)
+const options={spatula:'锅铲',rotor:'三叶桨',clamp:'弹簧夹',wing:'机翼',T10:'三脚凳',W101:'七柱椅背',g00:'马克杯',g01:'保健品盒',g02:'恐龙',g03:'粉笔盒',g04:'螺旋桨飞机',g05:'卧室套件',g06:'烘焙器具',g07:'餐桌椅套件',g08:'积木车',g09:'船鞋',g10:'主板包装',g12:'工具腰带'}
+for(const [id,name] of Object.entries(options))el('object').add(new Option(name+' · '+id,id))
+function loadMore(){
+ const id=el('object').value,diag=el('diag'),photo=['wing','rotor','clamp','spatula'].includes(id)
+ if(photo&&diag.value==='-map')diag.value=''
+ diag.options[2].disabled=photo
+ el('extra').src=el('extraLink').href='figures/'+id+'-'+el('seed').value+diag.value+'.png'
+}
+for(const name of ['object','seed','diag'])el(name).onchange=loadMore
+loadMore()
+</script></html>
