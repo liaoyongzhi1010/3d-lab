@@ -1,0 +1,90 @@
+{
+  "case": "H05s2026",
+  "key": "GT",
+  "sha": "c35a00d800e5ab8bdb90f343f8d2d1150f00158a2e4753ee2c9fddf99f636c5f",
+  "gt": "c35a00d800e5ab8bdb90f343f8d2d1150f00158a2e4753ee2c9fddf99f636c5f",
+  "means": {
+    "met3r": 0.22828884174426398,
+    "overlap": 0.4168192545572917,
+    "lpips": 0.0,
+    "ssim": 1.0,
+    "unsupported": 0.0,
+    "wide": 0.0,
+    "relaxed": 0.0,
+    "iou": 1.0
+  },
+  "views": [
+    {
+      "v": 1,
+      "next": 2,
+      "met3r": 0.14271852374076843,
+      "overlap": 0.50189208984375,
+      "lpips": 0.0,
+      "ssim": 1.0,
+      "unsupported": 0.0,
+      "wide": 0.0,
+      "relaxed": 0.0,
+      "iou": 1.0
+    },
+    {
+      "v": 2,
+      "next": 3,
+      "met3r": 0.23517119884490967,
+      "overlap": 0.4104766845703125,
+      "lpips": 0.0,
+      "ssim": 1.0,
+      "unsupported": 0.0,
+      "wide": 0.0,
+      "relaxed": 0.0,
+      "iou": 1.0
+    },
+    {
+      "v": 3,
+      "next": 4,
+      "met3r": 0.22937704622745514,
+      "overlap": 0.4230804443359375,
+      "lpips": 0.0,
+      "ssim": 1.0,
+      "unsupported": 0.0,
+      "wide": 0.0,
+      "relaxed": 0.0,
+      "iou": 1.0
+    },
+    {
+      "v": 4,
+      "next": 5,
+      "met3r": 0.2983069121837616,
+      "overlap": 0.5508880615234375,
+      "lpips": 0.0,
+      "ssim": 1.0,
+      "unsupported": 0.0,
+      "wide": 0.0,
+      "relaxed": 0.0,
+      "iou": 1.0
+    },
+    {
+      "v": 5,
+      "next": 6,
+      "met3r": 0.2521800398826599,
+      "overlap": 0.25244140625,
+      "lpips": 0.0,
+      "ssim": 1.0,
+      "unsupported": 0.0,
+      "wide": 0.0,
+      "relaxed": 0.0,
+      "iou": 1.0
+    },
+    {
+      "v": 6,
+      "next": 1,
+      "met3r": 0.21197932958602905,
+      "overlap": 0.3621368408203125,
+      "lpips": 0.0,
+      "ssim": 1.0,
+      "unsupported": 0.0,
+      "wide": 0.0,
+      "relaxed": 0.0,
+      "iou": 1.0
+    }
+  ]
+}

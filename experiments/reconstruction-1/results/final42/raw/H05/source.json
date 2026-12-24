@@ -1,0 +1,13 @@
+{
+  "ID": "H05",
+  "split": "procedural",
+  "object": "wave",
+  "shape": [
+    "wave",
+    1,
+    63
+  ],
+  "input_sha": "e8f232f40c6d3dc7650933acf6e7cbbb6f0ed85bf0601b6c2928cc8dd770ad13",
+  "reference_sha": "1a97582487ead3b518773e38035772fbe370bf3020afe4e8090369ae65d5e15c",
+  "seed": 42
+}

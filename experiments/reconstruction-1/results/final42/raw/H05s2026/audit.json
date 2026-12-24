@@ -1,0 +1,401 @@
+{
+  "id": "H05s2026",
+  "seed": 2026,
+  "gt": "c35a00d800e5ab8bdb90f343f8d2d1150f00158a2e4753ee2c9fddf99f636c5f",
+  "source": "e8f232f40c6d3dc7650933acf6e7cbbb6f0ed85bf0601b6c2928cc8dd770ad13",
+  "by_arm": {
+    "GT": [
+      {
+        "v": 1,
+        "iou": 1.0,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1318,
+        "attached": 1318,
+        "covered": 1318
+      },
+      {
+        "v": 2,
+        "iou": 1.0,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1603,
+        "attached": 1603,
+        "covered": 1603
+      },
+      {
+        "v": 3,
+        "iou": 1.0,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 0,
+        "attached": 0,
+        "covered": 0
+      },
+      {
+        "v": 4,
+        "iou": 1.0,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1573,
+        "attached": 1573,
+        "covered": 1573
+      },
+      {
+        "v": 5,
+        "iou": 1.0,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1383,
+        "attached": 1383,
+        "covered": 1383
+      },
+      {
+        "v": 6,
+        "iou": 1.0,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 0,
+        "attached": 0,
+        "covered": 0
+      }
+    ],
+    "raw": [
+      {
+        "v": 1,
+        "iou": 0.8104163685791959,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1318,
+        "attached": 1283,
+        "covered": 1283
+      },
+      {
+        "v": 2,
+        "iou": 0.7303356791430529,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1603,
+        "attached": 1461,
+        "covered": 1461
+      },
+      {
+        "v": 3,
+        "iou": 0.8762158406669754,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 0,
+        "attached": 0,
+        "covered": 0
+      },
+      {
+        "v": 4,
+        "iou": 0.7960702789699571,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1573,
+        "attached": 1510,
+        "covered": 1510
+      },
+      {
+        "v": 5,
+        "iou": 0.7246770904146839,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1383,
+        "attached": 1279,
+        "covered": 1279
+      },
+      {
+        "v": 6,
+        "iou": 0.8678604868913857,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 0,
+        "attached": 0,
+        "covered": 0
+      }
+    ],
+    "opt": [
+      {
+        "v": 1,
+        "iou": 0.8097892104322972,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1318,
+        "attached": 1289,
+        "covered": 1289
+      },
+      {
+        "v": 2,
+        "iou": 0.729204199540287,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1603,
+        "attached": 1465,
+        "covered": 1465
+      },
+      {
+        "v": 3,
+        "iou": 0.876576055523424,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 0,
+        "attached": 0,
+        "covered": 0
+      },
+      {
+        "v": 4,
+        "iou": 0.7966078970302339,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1573,
+        "attached": 1522,
+        "covered": 1522
+      },
+      {
+        "v": 5,
+        "iou": 0.7250917493543564,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1383,
+        "attached": 1282,
+        "covered": 1282
+      },
+      {
+        "v": 6,
+        "iou": 0.8665113570180547,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 0,
+        "attached": 0,
+        "covered": 0
+      }
+    ],
+    "A": [
+      {
+        "v": 1,
+        "iou": 0.6174147011678498,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1318,
+        "attached": 479,
+        "covered": 479
+      },
+      {
+        "v": 2,
+        "iou": 0.5932408630559225,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1603,
+        "attached": 334,
+        "covered": 334
+      },
+      {
+        "v": 3,
+        "iou": 0.6167557932263814,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 0,
+        "attached": 0,
+        "covered": 0
+      },
+      {
+        "v": 4,
+        "iou": 0.591117747912173,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1573,
+        "attached": 306,
+        "covered": 306
+      },
+      {
+        "v": 5,
+        "iou": 0.5823842499856922,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1383,
+        "attached": 224,
+        "covered": 224
+      },
+      {
+        "v": 6,
+        "iou": 0.6719936429454353,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 0,
+        "attached": 0,
+        "covered": 0
+      }
+    ],
+    "B": [
+      {
+        "v": 1,
+        "iou": 0.6795531122539458,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1318,
+        "attached": 1298,
+        "covered": 1298
+      },
+      {
+        "v": 2,
+        "iou": 0.6594263436368699,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1603,
+        "attached": 1572,
+        "covered": 1572
+      },
+      {
+        "v": 3,
+        "iou": 0.7033132530120482,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 0,
+        "attached": 0,
+        "covered": 0
+      },
+      {
+        "v": 4,
+        "iou": 0.7017819706498952,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1573,
+        "attached": 1555,
+        "covered": 1555
+      },
+      {
+        "v": 5,
+        "iou": 0.6296979478902467,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1383,
+        "attached": 1380,
+        "covered": 1380
+      },
+      {
+        "v": 6,
+        "iou": 0.7531203931203931,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 0,
+        "attached": 0,
+        "covered": 0
+      }
+    ],
+    "N": [
+      {
+        "v": 1,
+        "iou": 0.7506870828425599,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1318,
+        "attached": 1312,
+        "covered": 1312
+      },
+      {
+        "v": 2,
+        "iou": 0.7100513923748057,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1603,
+        "attached": 1578,
+        "covered": 1578
+      },
+      {
+        "v": 3,
+        "iou": 0.8529064145267004,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 0,
+        "attached": 0,
+        "covered": 0
+      },
+      {
+        "v": 4,
+        "iou": 0.7634810126582279,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1573,
+        "attached": 1564,
+        "covered": 1564
+      },
+      {
+        "v": 5,
+        "iou": 0.6974779157598259,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1383,
+        "attached": 1380,
+        "covered": 1380
+      },
+      {
+        "v": 6,
+        "iou": 0.8592368803849166,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 0,
+        "attached": 0,
+        "covered": 0
+      }
+    ],
+    "C": [
+      {
+        "v": 1,
+        "iou": 0.7500490484598784,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1318,
+        "attached": 1311,
+        "covered": 1311
+      },
+      {
+        "v": 2,
+        "iou": 0.7089290041192149,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1603,
+        "attached": 1405,
+        "covered": 1405
+      },
+      {
+        "v": 3,
+        "iou": 0.8529222174473571,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 0,
+        "attached": 0,
+        "covered": 0
+      },
+      {
+        "v": 4,
+        "iou": 0.7623411920864673,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1573,
+        "attached": 1564,
+        "covered": 1564
+      },
+      {
+        "v": 5,
+        "iou": 0.6892430278884463,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1383,
+        "attached": 1215,
+        "covered": 1215
+      },
+      {
+        "v": 6,
+        "iou": 0.8575578147692995,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 0,
+        "attached": 0,
+        "covered": 0
+      }
+    ]
+  },
+  "gt_unsupported": 0.0
+}

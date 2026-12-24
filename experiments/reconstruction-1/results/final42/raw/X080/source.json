@@ -1,0 +1,9 @@
+{
+  "ID": "X080",
+  "split": "visible31",
+  "object": "116",
+  "seed": 42,
+  "input_sha": "fdd3606be0516ac790aea35381e0caffcd2da2b11d500f7c0bc9bfad93d0241c",
+  "reference_sha": "47b45eddfd026bc347de44a62a428dbcb62f0e45cf6c8b7e05a5dd962722049b",
+  "baseline": "9efade8051409a0ffde424260d76f1047ac4f601f2783740069cb6045635001e"
+}

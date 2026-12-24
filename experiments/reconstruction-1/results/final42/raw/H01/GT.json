@@ -1,0 +1,10 @@
+{
+  "object": "H01",
+  "shape": [
+    "wave",
+    1,
+    20
+  ],
+  "origin": "procedural, source pixel match",
+  "rgb": "94a6f39fb32aa2c18b3f2f1d4ab146fc864ce0ced89ad90994828f0056dca90b"
+}

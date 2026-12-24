@@ -1,0 +1,17 @@
+70 geometry hashes verified
+H05 A same_png True metric_deltas {'met3r': 0.0, 'lpips': 0.0}
+H05 B same_png True metric_deltas {'met3r': 0.0, 'lpips': 0.0}
+H05 N same_png True metric_deltas {'met3r': 0.0, 'lpips': 0.0}
+H05 C same_png True metric_deltas {'met3r': 0.0, 'lpips': 0.0}
+/home/3d-lab/results/pilot-v1/report/replay42.F7jpxM
+H05 A same_png True metric_deltas {'met3r': 0.0, 'lpips': 0.0}
+H05 B same_png False metric_deltas {'met3r': -0.0003221159180005484, 'lpips': 0.0011522533992926187}
+H05 N same_png False metric_deltas {'met3r': -0.0013150647282600403, 'lpips': 0.049503513922293976}
+H05 C same_png False metric_deltas {'met3r': -0.0038221701979637146, 'lpips': 0.049177433053652436}
+/home/3d-lab/results/pilot-v1/report/replay42.19Hvj3
+512c3472c1d7a56a0f124e67bfab9d61bda93c8933e513c8e6eb76b053566f90  ../replay42.F7jpxM/H05/A.png
+878dbca3ccd8861e69c31a4ed5a34250ecb12114f8ce1bc45f83d66fc73acb92  ../replay42.F7jpxM/H05/B.png
+0148c69e71041f98803fef6ec2aa92dfcda964fb5b6841277e936f7caf03c476  ../replay42.F7jpxM/H05/N.png
+310795fccbabac5f85834bd8c6eafdbda16d6d9477b60dcef7e46da0e2f699f2  ../replay42.F7jpxM/H05/C.png
+H05 GT=1.000 raw=0.801 opt=0.801 A=0.625 B=0.690 N=0.777 C=0.777
+audit-ok

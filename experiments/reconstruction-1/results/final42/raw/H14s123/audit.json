@@ -1,0 +1,401 @@
+{
+  "id": "H14s123",
+  "seed": 123,
+  "gt": "eb63558baa4cf20ba5a49740396dd8a3725b5164c348445263f0dd07f85d2b75",
+  "source": "2f69ccac6ca80287809c0da4e6c93f965fb0743885234054b52fd5c603fbedbb",
+  "by_arm": {
+    "GT": [
+      {
+        "v": 1,
+        "iou": 1.0,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1021,
+        "attached": 1021,
+        "covered": 1021
+      },
+      {
+        "v": 2,
+        "iou": 1.0,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1645,
+        "attached": 1645,
+        "covered": 1645
+      },
+      {
+        "v": 3,
+        "iou": 1.0,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 0,
+        "attached": 0,
+        "covered": 0
+      },
+      {
+        "v": 4,
+        "iou": 1.0,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1607,
+        "attached": 1607,
+        "covered": 1607
+      },
+      {
+        "v": 5,
+        "iou": 1.0,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1098,
+        "attached": 1098,
+        "covered": 1098
+      },
+      {
+        "v": 6,
+        "iou": 1.0,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 0,
+        "attached": 0,
+        "covered": 0
+      }
+    ],
+    "raw": [
+      {
+        "v": 1,
+        "iou": 0.8565749721736365,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1021,
+        "attached": 740,
+        "covered": 740
+      },
+      {
+        "v": 2,
+        "iou": 0.753501986201129,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1645,
+        "attached": 702,
+        "covered": 702
+      },
+      {
+        "v": 3,
+        "iou": 0.9019067034416597,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 0,
+        "attached": 0,
+        "covered": 0
+      },
+      {
+        "v": 4,
+        "iou": 0.8471217600964437,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1607,
+        "attached": 974,
+        "covered": 974
+      },
+      {
+        "v": 5,
+        "iou": 0.7759110269758637,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1098,
+        "attached": 496,
+        "covered": 496
+      },
+      {
+        "v": 6,
+        "iou": 0.8967463080802017,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 0,
+        "attached": 0,
+        "covered": 0
+      }
+    ],
+    "opt": [
+      {
+        "v": 1,
+        "iou": 0.8563149956338811,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1021,
+        "attached": 745,
+        "covered": 745
+      },
+      {
+        "v": 2,
+        "iou": 0.751910518271502,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1645,
+        "attached": 701,
+        "covered": 701
+      },
+      {
+        "v": 3,
+        "iou": 0.8979201530002391,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 0,
+        "attached": 0,
+        "covered": 0
+      },
+      {
+        "v": 4,
+        "iou": 0.8489073097211756,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1607,
+        "attached": 985,
+        "covered": 985
+      },
+      {
+        "v": 5,
+        "iou": 0.7754587697881389,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1098,
+        "attached": 493,
+        "covered": 493
+      },
+      {
+        "v": 6,
+        "iou": 0.8973990171401175,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 0,
+        "attached": 0,
+        "covered": 0
+      }
+    ],
+    "A": [
+      {
+        "v": 1,
+        "iou": 0.5612156608263033,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1021,
+        "attached": 583,
+        "covered": 583
+      },
+      {
+        "v": 2,
+        "iou": 0.5603787636982658,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1645,
+        "attached": 786,
+        "covered": 786
+      },
+      {
+        "v": 3,
+        "iou": 0.5947568389057751,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 0,
+        "attached": 0,
+        "covered": 0
+      },
+      {
+        "v": 4,
+        "iou": 0.5650049902820823,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1607,
+        "attached": 688,
+        "covered": 688
+      },
+      {
+        "v": 5,
+        "iou": 0.5117552834185914,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1098,
+        "attached": 733,
+        "covered": 733
+      },
+      {
+        "v": 6,
+        "iou": 0.5981697851131629,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 0,
+        "attached": 0,
+        "covered": 0
+      }
+    ],
+    "B": [
+      {
+        "v": 1,
+        "iou": 0.723250358399583,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1021,
+        "attached": 781,
+        "covered": 781
+      },
+      {
+        "v": 2,
+        "iou": 0.6999615581752947,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1645,
+        "attached": 719,
+        "covered": 719
+      },
+      {
+        "v": 3,
+        "iou": 0.7279065385340117,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 0,
+        "attached": 0,
+        "covered": 0
+      },
+      {
+        "v": 4,
+        "iou": 0.7364790820602075,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1607,
+        "attached": 1029,
+        "covered": 1029
+      },
+      {
+        "v": 5,
+        "iou": 0.6781052348270757,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1098,
+        "attached": 542,
+        "covered": 542
+      },
+      {
+        "v": 6,
+        "iou": 0.7608977556109726,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 0,
+        "attached": 0,
+        "covered": 0
+      }
+    ],
+    "N": [
+      {
+        "v": 1,
+        "iou": 0.8141185076810534,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1021,
+        "attached": 811,
+        "covered": 811
+      },
+      {
+        "v": 2,
+        "iou": 0.7322892369210263,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1645,
+        "attached": 769,
+        "covered": 769
+      },
+      {
+        "v": 3,
+        "iou": 0.8307311295359104,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 0,
+        "attached": 0,
+        "covered": 0
+      },
+      {
+        "v": 4,
+        "iou": 0.7982802856944733,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1607,
+        "attached": 1079,
+        "covered": 1079
+      },
+      {
+        "v": 5,
+        "iou": 0.7313497508485592,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1098,
+        "attached": 590,
+        "covered": 590
+      },
+      {
+        "v": 6,
+        "iou": 0.8237448825684119,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 0,
+        "attached": 0,
+        "covered": 0
+      }
+    ],
+    "C": [
+      {
+        "v": 1,
+        "iou": 0.8140078958912121,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1021,
+        "attached": 811,
+        "covered": 811
+      },
+      {
+        "v": 2,
+        "iou": 0.7319120586275816,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1645,
+        "attached": 765,
+        "covered": 765
+      },
+      {
+        "v": 3,
+        "iou": 0.8290350311626907,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 0,
+        "attached": 0,
+        "covered": 0
+      },
+      {
+        "v": 4,
+        "iou": 0.7976858587958151,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1607,
+        "attached": 1082,
+        "covered": 1082
+      },
+      {
+        "v": 5,
+        "iou": 0.729945945945946,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 1098,
+        "attached": 592,
+        "covered": 592
+      },
+      {
+        "v": 6,
+        "iou": 0.8227385178014414,
+        "pieces": 1,
+        "outside": 0,
+        "visible": 0,
+        "attached": 0,
+        "covered": 0
+      }
+    ]
+  },
+  "gt_unsupported": 0.0
+}

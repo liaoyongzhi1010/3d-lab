@@ -1,0 +1,14 @@
+{
+  "case": "H05s123",
+  "arm": "B",
+  "seed": 123,
+  "steps": 36,
+  "reference": "1a97582487ead3b518773e38035772fbe370bf3020afe4e8090369ae65d5e15c",
+  "input": "e8f232f40c6d3dc7650933acf6e7cbbb6f0ed85bf0601b6c2928cc8dd770ad13",
+  "depth": "ff485ece49879b19f53715695ce8ce6c59316c0b09bcd1f4295e6e6030a3ad75",
+  "scale": 0.5,
+  "device": "NVIDIA RTX A6000",
+  "rgb": "726aa8e7fddd58a42348785293fe4c83993c907dfd0ad1fdeebcb9287d77dc5b",
+  "gain": [],
+  "seconds": 25.656043730676174
+}

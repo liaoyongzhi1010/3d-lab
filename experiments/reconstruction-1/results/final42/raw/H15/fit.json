@@ -1,0 +1,37 @@
+{
+  "input": "104bc86645a40d40a9b708597f1c0d651df9fdb80d4e730da4b5cb7cad0e30ef",
+  "raw": {
+    "area": [
+      11855,
+      13355,
+      8866,
+      12127,
+      12198,
+      9290
+    ],
+    "confidence": 0.5819398164749146,
+    "n": 16384,
+    "condition_sha": "e6151db4686ac5cd606edb8bc073f1a77fba63f5edaab3b23ca5975b6c1ba1b9",
+    "field_sha": "bfa82834e30056fe94ed4a93b082d26e87072859cacd57886213fa1b2710be1e"
+  },
+  "opt": {
+    "area": [
+      11875,
+      13385,
+      8880,
+      12142,
+      12208,
+      9309
+    ],
+    "confidence": 0.5818607211112976,
+    "n": 16384,
+    "condition_sha": "df9e4d456b3f3a617055f7b99a6772dd30beec9ee243643d18932484f19197c6",
+    "field_sha": "7cb7da6343bddead901227fe2aaa5355e8573c4dbcbe9b90708f31f3e99d622a"
+  },
+  "beta": 0.10528349876403809,
+  "calibration": {
+    "source_before": 0.9553610682487488,
+    "source_best": 0.9729083180427551,
+    "accepted": true
+  }
+}

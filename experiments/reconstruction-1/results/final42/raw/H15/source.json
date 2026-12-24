@@ -1,0 +1,13 @@
+{
+  "ID": "H15",
+  "split": "procedural",
+  "object": "salute",
+  "shape": [
+    "salute",
+    1,
+    74
+  ],
+  "input_sha": "104bc86645a40d40a9b708597f1c0d651df9fdb80d4e730da4b5cb7cad0e30ef",
+  "reference_sha": "dea617efbca06d29ab0576275ace54c73958c04eb73a96e8e6483a40d9d21d83",
+  "seed": 42
+}
