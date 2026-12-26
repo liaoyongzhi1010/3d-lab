@@ -1,0 +1,8 @@
+{
+  "version": "v0",
+  "epochs": 5,
+  "lambda": 0.5,
+  "ssim": 0.2,
+  "lr": {"xyz": 0.00016, "features_dc": 0.0025, "features_rest": 0.000125, "opacity": 0.01, "scaling": 0.0025, "rotation": 0.001},
+  "groups": ["B", "C", "D", "fixed_source", "fixed_neighbor"]
+}
