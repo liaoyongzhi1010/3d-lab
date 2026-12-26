@@ -1,0 +1,19 @@
+{
+  "scene": "21e794f71e31becb", "source": 0, "frame": 70,
+  "rotation_deg": 19.868489236527335, "size_wh": [512,320],
+  "camera_trajectory": "kitchen20-v1", "seed": 123, "video": "unmasked",
+  "input_reference": "source.png",
+  "query": ["A.png", "V.png"],
+  "model": "kakaomacao/PR-IQA", "implementation": "0bf6622a3a92d16643f88df8b9f14be7287ddda6",
+  "weights_revision": "80ffda10c5b1073a7957834977cf7cffe348cdea",
+  "weights_sha256": "4f3e3f0115a2a7417145abca560ac5ea6529c7760bf43c508e15f2bc18ffd109",
+  "VGGT_revision": "860abec7937da0a4c03c41d3c269c366e82abdf9",
+  "quality": "Raw single-channel model output before per-image min-max, bilinear upsampled to 320x512",
+  "candidate": "V >= median(V) and V > A",
+  "comparison": ["all", "upper 50% of V", "highest V at candidate coverage", "V > A alone"],
+  "regions": ["all", "visible interior", "new interior", "boundary"],
+  "boxes_xyxy_inclusive": [[369,91,508,210],[320,237,462,317]],
+  "diagnostics": ["MAE255(A)-MAE255(V)", "fraction V closer", "Spearman with negative MAE", "Spearman margin vs gain", "AUROC for video closer excluding ties"],
+  "holdout_access": "Never during scoring or mask selection. Reference frame 70 only for diagnosis after saved masks."
+}
+

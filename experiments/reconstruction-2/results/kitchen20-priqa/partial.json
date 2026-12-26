@@ -1,0 +1,13 @@
+{
+  "inputs": {
+    "source": "79e0bcc1cf0b2501f264ba0f04a8aaf0f91820b5f49d71796d8d7f93fbec9887",
+    "A": "a11313bf996e364d3b5df9ed1683c7be91dc8a4e9439a164944b222e626adeb5",
+    "V": "b4bcf5e7b61efc13b8827c069686079722ea673cc74e5bc2b05f1ca41722f894"
+  },
+  "protocol": "18b5fb27a1d28b5b06db562626f4ed9e5c52671a178f493355c8cd20a1972edb",
+  "device": "NVIDIA RTX A6000",
+  "torch": "2.2.2+cu121",
+  "elapsed_s": 12.3749423250556,
+  "peak_alloc_mib": 5954.2607421875,
+  "peak_reserved_mib": 6700.0
+}
