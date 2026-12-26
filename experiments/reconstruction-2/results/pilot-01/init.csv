@@ -1,0 +1,2 @@
+scene,split,fx,fy,scale,landmarks,inliers_log_0.1,gaussians,time_s,peak_alloc_mib,peak_reserved_mib,central_median_px_09,central_median_px_18,central_median_px_26
+20d86cff490c0c42,validation,287.053039,287.053044,1.012505,298,161,442368,12.4362,2283.03,2550,0.3762,0.3890,0.4501

@@ -1,0 +1,11 @@
+{
+  "flash3d": "eldar/flash3d@bc1a3fa0b02f765141939a94a22349d0d5f6faf0",
+  "raster": "eldar/diff-gaussian-rasterization-w-pose@f6ac989b52b619f8522c9853d655e78813377f86",
+  "ViewCrafter": "Drexubery/ViewCrafter@97cdb8634b28708cbd50912d57c52f23c5ffbf09",
+  "Scene-Splatter": "shengjun-zhang/Scene-Splatter@e1d5e9756c090cda97a536fd4f86d2610ecb30a9",
+  "weights_sha256": {
+    "model_re10k_v2.pth": "4d717b5543941069fc120733ab4001e6d11fe73ea094d6c6054c5e8b48922420",
+    "unidepth.bin": "da8f7910dbcf1d14d2d9f9699d791a740fad8c41ba2ab0ae5729dcff20efbb60",
+    "viewcrafter_25_512.ckpt": "e15528ca4fade935222ba159356708294bf788c38e22b366597701372ed7f8df"
+  }
+}
