@@ -1,0 +1,32 @@
+{
+  "id": "peg",
+  "seed": 42,
+  "archive": {
+    "name": "N2_33.jpg",
+    "url": "https://ycb-benchmarks.s3.amazonaws.com/data/berkeley/071_nine_hole_peg_test/071_nine_hole_peg_test_berkeley_rgb_highres.tgz",
+    "size": [
+      4272,
+      2848
+    ],
+    "sha256": "e3dd21fe853fd3e89d43f61530917998bc98beed68424f40c48b080707ac8ec1",
+    "archive": "071_nine_hole_peg_test",
+    "box": [
+      70,
+      38,
+      130,
+      88
+    ],
+    "sha_input": "0375301cf6b33cf7b078f266500ac7d305c6923900d75d97be59c4d21e357e83",
+    "alpha_box": [
+      221,
+      320,
+      966,
+      895
+    ]
+  },
+  "reference_sha": "0375301cf6b33cf7b078f266500ac7d305c6923900d75d97be59c4d21e357e83",
+  "input_sha": "0375301cf6b33cf7b078f266500ac7d305c6923900d75d97be59c4d21e357e83",
+  "split": "YCB",
+  "object": "071_nine_hole_peg_test",
+  "baseline": "b608d97559e0243e2e130a4a6568b0a5835c0357a4c92a8501e49f05ad7d4846"
+}

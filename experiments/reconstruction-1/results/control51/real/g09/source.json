@@ -1,0 +1,14 @@
+{
+  "id": "g09",
+  "seed": 42,
+  "archive": {
+    "sha_input": "925db0cf783b460ce67b576826e98ab12cafd00d73d38b5e7f55d329f2d435f6",
+    "source": "Mens_Mako_Canoe_Moc_2Eye_Boat_Shoe_in_Coffee_K9e8FoV73uZ",
+    "collection": "GSO"
+  },
+  "reference_sha": "925db0cf783b460ce67b576826e98ab12cafd00d73d38b5e7f55d329f2d435f6",
+  "input_sha": "925db0cf783b460ce67b576826e98ab12cafd00d73d38b5e7f55d329f2d435f6",
+  "split": "evaluation",
+  "object": "Mens_Mako_Canoe_Moc_2Eye_Boat_Shoe_in_Coffee_K9e8FoV73uZ",
+  "baseline": "961960ae328454d664dddff5a33fe32c73761e50434e6f6bdf2c4301ecb798ba"
+}

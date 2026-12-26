@@ -1,0 +1,32 @@
+{
+  "id": "rotor",
+  "seed": 123,
+  "archive": {
+    "name": "N1_177.jpg",
+    "url": "https://ycb-benchmarks.s3.amazonaws.com/data/berkeley/072-h_toy_airplane/072-h_toy_airplane_berkeley_rgb_highres.tgz",
+    "size": [
+      4272,
+      2848
+    ],
+    "sha256": "3d914c4c45570ec7c0b9e27323954809c6674d2158d6e12612e59dc3ceb70993",
+    "archive": "072-h_toy_airplane",
+    "box": [
+      100,
+      54,
+      151,
+      99
+    ],
+    "sha_input": "75c13a31fbbc4876798787ce4d69bb2fc8e93b832abbed03b2db0a60dfd8e1f0",
+    "alpha_box": [
+      198,
+      208,
+      943,
+      839
+    ]
+  },
+  "reference_sha": "75c13a31fbbc4876798787ce4d69bb2fc8e93b832abbed03b2db0a60dfd8e1f0",
+  "input_sha": "75c13a31fbbc4876798787ce4d69bb2fc8e93b832abbed03b2db0a60dfd8e1f0",
+  "split": "YCB",
+  "object": "072-h_toy_airplane",
+  "baseline": "856cfaa1b3b555ddb96c77b8c29566facfd46d0d03f2856dba34d5fd057490f1"
+}

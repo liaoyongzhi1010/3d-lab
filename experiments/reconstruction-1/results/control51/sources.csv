@@ -1,0 +1,9 @@
+﻿group,id,name,seed,object,file,source,input,note
+YCB,spatula,锅铲,42,033_spatula,N1_156.jpg,https://ycb-benchmarks.s3.amazonaws.com/data/berkeley/033_spatula/033_spatula_berkeley_rgb_highres.tgz,ff805e845e6343d5e3c59fcf347c148214249cba2978b4c2da823dec87e5acec,V1、V4 是整片铲面，V3、V6 在柄与铲面间出现环状分叉。
+YCB,plane,玩具飞机,42,072-a_toy_airplane,N1_156.jpg,https://ycb-benchmarks.s3.amazonaws.com/data/berkeley/072-a_toy_airplane/072-a_toy_airplane_berkeley_rgb_highres.tgz,0f7107b81d56c706f3ce3d75b00ce5e77194c7534a4201244da236e35d324ba0,V2、V5 出现悬空弯片。对照 V1、V4 的连通结构，检查是否发生断开。
+YCB,peg,木质孔板,42,071_nine_hole_peg_test,N2_33.jpg,https://ycb-benchmarks.s3.amazonaws.com/data/berkeley/071_nine_hole_peg_test/071_nine_hole_peg_test_berkeley_rgb_highres.tgz,0375301cf6b33cf7b078f266500ac7d305c6923900d75d97be59c4d21e357e83,对照 V1、V3、V5 顶面的孔位与排列。透视压缩可能造成误判，列为待核。
+YCB,rotor,三叶桨,123,072-h_toy_airplane,N1_177.jpg,https://ycb-benchmarks.s3.amazonaws.com/data/berkeley/072-h_toy_airplane/072-h_toy_airplane_berkeley_rgb_highres.tgz,75c13a31fbbc4876798787ce4d69bb2fc8e93b832abbed03b2db0a60dfd8e1f0,反例。V1、V3、V4、V6 都可能生成四叶。与输入不符，不能仅凭此断言视图间冲突。
+GSO,g06,烘焙工具,42,BAKING_UTENSILS,,GSO,d9a9829a77942b993c89b4ebadb37e588067d23b19b90cbd974b2c9cdf18b6ef,V1 与 V3 的柄、勺头和板状件连接方式不同。多物体之间可能存在真实间隔。
+GSO,g07,餐桌椅套装,42,DINNING_ROOM_FURNITURE_SET_1,,GSO,bfb60ed472605811c77650f6b8b66794174ae013b7dae77ea89be695b1501535,比较 V1、V3、V6，独立高架与主桌椅的连接、横杆和椅背有变化。
+GSO,g09,船鞋,42,Mens_Mako_Canoe_Moc_2Eye_Boat_Shoe_in_Coffee_K9e8FoV73uZ,,GSO,925db0cf783b460ce67b576826e98ab12cafd00d73d38b5e7f55d329f2d435f6,V2 鞋底中间收窄近乎断开。V4、V6 是连续鞋底，需排除端视透视。
+GSO,g05,木制家具,42,BEDROOM_CLASSIC,,GSO,9a14ced0f3820dfec0fb0cee6a13666cebeac0c4b28da56f52ab29cdae83286d,对照 V1、V3、V6 高柜及小件的位置和连接。多物体遮挡需要单独核查。

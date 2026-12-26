@@ -1,0 +1,32 @@
+{
+  "id": "plane",
+  "seed": 42,
+  "archive": {
+    "name": "N1_156.jpg",
+    "url": "https://ycb-benchmarks.s3.amazonaws.com/data/berkeley/072-a_toy_airplane/072-a_toy_airplane_berkeley_rgb_highres.tgz",
+    "size": [
+      4272,
+      2848
+    ],
+    "sha256": "6594abd5b706c9f75fae5410b1372463cc575d89f82e582608731cf7e8d13a08",
+    "archive": "072-a_toy_airplane",
+    "box": [
+      94,
+      43,
+      164,
+      109
+    ],
+    "sha_input": "0f7107b81d56c706f3ce3d75b00ce5e77194c7534a4201244da236e35d324ba0",
+    "alpha_box": [
+      175,
+      139,
+      927,
+      948
+    ]
+  },
+  "reference_sha": "0f7107b81d56c706f3ce3d75b00ce5e77194c7534a4201244da236e35d324ba0",
+  "input_sha": "0f7107b81d56c706f3ce3d75b00ce5e77194c7534a4201244da236e35d324ba0",
+  "split": "YCB",
+  "object": "072-a_toy_airplane",
+  "baseline": "df2da15d843012dc5d8d9ad97a0a852f0e1a9bcf4ba03136ba49bc117cc61ff2"
+}

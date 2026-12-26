@@ -1,0 +1,14 @@
+{
+  "id": "g05",
+  "seed": 42,
+  "archive": {
+    "sha_input": "9a14ced0f3820dfec0fb0cee6a13666cebeac0c4b28da56f52ab29cdae83286d",
+    "source": "BEDROOM_CLASSIC",
+    "collection": "GSO"
+  },
+  "reference_sha": "9a14ced0f3820dfec0fb0cee6a13666cebeac0c4b28da56f52ab29cdae83286d",
+  "input_sha": "9a14ced0f3820dfec0fb0cee6a13666cebeac0c4b28da56f52ab29cdae83286d",
+  "split": "evaluation",
+  "object": "BEDROOM_CLASSIC",
+  "baseline": "17761701d05014f2a78cf03c6faec93d1dd849495b2b532769473a5ed3a6192a"
+}

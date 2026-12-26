@@ -1,0 +1,12 @@
+{
+  "arm": "F",
+  "seed": 42,
+  "base": 0.75,
+  "steps": 36,
+  "cfg": 4.0,
+  "rgb": "901aca4f9c76a1cce3a8c61aff0a04343a750f2fa2c10328b1d8484657530e82",
+  "input": "d9a9829a77942b993c89b4ebadb37e588067d23b19b90cbd974b2c9cdf18b6ef",
+  "reference": "d9a9829a77942b993c89b4ebadb37e588067d23b19b90cbd974b2c9cdf18b6ef",
+  "weights": "33827a7799fa47b9f1f50921869eb102e60904bf3e158916655b58cfd9509d89",
+  "depth": "ec208fd3def1081ebf03f43f163bcd422752246913b694c4a558eb24414fce6f"
+}
