@@ -18,13 +18,13 @@ def residual(a,b):
 def decode(p):
     return dict(p,scaling=p["scaling"].exp(),opacity=p["opacity"].sigmoid(),rotation=F.normalize(p["rotation"],dim=1))
 
-def run(k,group):
+def run(k,group,*,local_only=False,extra_views=(),minimum_free=11500):
     src,d=paths(k)
     assert (d/"video/complete.json").exists() and (d/"gates/timing.json").exists()
     folder=d/group
     folder.mkdir(exist_ok=True)
     if (folder/"stats.json").exists():return
-    t=start(group,11500)
+    t=start(group,minimum_free)
     a=np.load(d/"poses.npz")
     K,T=a["K"],a["T"]
     p=torch.load(d/"layers.pt",map_location="cuda",weights_only=True)
@@ -43,7 +43,13 @@ def run(k,group):
         opt.zero_grad(set_to_none=True)
         pc=decode(p)
         l0=residual(render(pc,K[0],T[0]),source).mean()
-        lv=(w*residual(render(pc,K[i],T[i]),target)).sum()/w.sum()
+        pred=render(pc,K[i],T[i])
+        if local_only:
+            # Keep SSIM windows from injecting video colors or gradients outside the mask.
+            inside=(w>0)[None]
+            target=torch.where(inside,target,pred.detach())
+            pred=torch.where(inside,pred,pred.detach())
+        lv=(w*residual(pred,target)).sum()/w.sum()
         loss=l0+settings["lambda"]*lv
         if not torch.isfinite(loss):raise FloatingPointError((group,step))
         loss.backward()
@@ -54,7 +60,7 @@ def run(k,group):
         writer=csv.writer(f);writer.writerow(["step","frame","source","generated"]);writer.writerows(losses)
     with torch.no_grad():
         pc=decode(p)
-        for i in [0]+held:save(render(pc,K[i],T[i]),folder/f"{i:02}.png")
+        for i in [0]+held+list(extra_views):save(render(pc,K[i],T[i]),folder/f"{i:02}.png")
         torch.save({n:x.cpu() for n,x in pc.items()},folder/"final.pt")
     report(t,folder/"stats.json",scene=k,group=group,updates=len(losses),gaussians=len(p["xyz"]),settings=settings)
 
