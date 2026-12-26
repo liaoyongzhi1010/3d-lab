@@ -1,0 +1,8 @@
+{
+  "id": "X082",
+  "archive": "37ae4e5dbc8c4f09eaf930013c2b9213dac25cdee07d3e19e7bf022eea8ea83f",
+  "input": "90b74002335989d7e4d45900459c6869f303d92ae56d302edf9239b59863bd8f",
+  "source": "results/pilot-v1/report/depth35/W118/gt.npz",
+  "sha": "acb7678f0a10d4339edb233579d2fd163b60e131308ddce727e7d4eed03cd612",
+  "check": "matched input and all six camera matrices"
+}

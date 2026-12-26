@@ -1,0 +1,8 @@
+{
+  "id": "G09",
+  "archive": "06a199f9b92373490cf7fef8542ef9128d68ea1fb196d54f97841eca213bff53",
+  "input": "0807419d041255155849b08e7720b8e526a24bc7238aec22bd542933b8ca360e",
+  "source": "datasets/pilot-v1/repairpool/BUILD_A_ROBOT/gt.npz",
+  "sha": "3f5ee39ec3fd5635cda5154a6aa0100f1fd5bdf95a0373ac6247f825446dda69",
+  "check": "matched input and all six camera matrices"
+}

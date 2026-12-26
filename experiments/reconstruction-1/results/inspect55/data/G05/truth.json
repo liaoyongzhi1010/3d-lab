@@ -1,0 +1,8 @@
+{
+  "id": "G05",
+  "archive": "32d87f97c0841e4c09e1e55a267a0a7a893054ffa28d16503ede88c0293174a8",
+  "input": "356fa5d62dc06ff80bc67b0f379e4c46ccf891ee28f31b9a97978bd5c25057b3",
+  "source": "datasets/pilot-v1/cross32/KID_ROOM_FURNITURE_SET_1/gt.npz",
+  "sha": "a4730734698f4b8b4a6bfd4566b7bf260d1eef953229926ea098b4162d5b294e",
+  "check": "matched input and all six camera matrices"
+}

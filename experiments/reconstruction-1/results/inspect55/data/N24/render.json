@@ -1,0 +1,16 @@
+{
+  "id": "N24",
+  "signals": "781220461b744db4f84b87e1049156bb22bcae35885075406eafeb19a8c818da",
+  "gs": "faf75cd9650af9c79ccef725845a7ab96060e1c73ab23dd4e2fbcd0dccf1354d",
+  "input": "441ff2d9957478f6184cf80c9eef6da5b87a4bb2de84ca44f9faa8677ab721fe",
+  "device": "NVIDIA RTX A6000",
+  "seed": 42,
+  "script": "5c2a78d4365d2c5c28ad50ae330a952f74b01b7f6835db42f7dfc562d312761a",
+  "keys": [
+    "baseline",
+    "thick",
+    "spread"
+  ],
+  "source": "cached",
+  "n": 16384
+}

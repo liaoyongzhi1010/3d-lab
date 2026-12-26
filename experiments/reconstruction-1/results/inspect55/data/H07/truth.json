@@ -1,0 +1,12 @@
+{
+  "id": "H07",
+  "archive": "647cd450e16744e977ddaa872596e51e1433b02a077a2f92e3831c4f8c2be72f",
+  "input": "29559b07c08b7d9301a4cc5372fb2f03f29ee867295dbd6f6661d30f8251910d",
+  "source": "procedural",
+  "shape": [
+    "pup",
+    1,
+    54
+  ],
+  "check": "exact input RGBA and camera ray cast"
+}

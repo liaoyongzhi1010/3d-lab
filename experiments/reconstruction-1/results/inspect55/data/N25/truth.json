@@ -1,0 +1,12 @@
+{
+  "id": "N25",
+  "archive": "47f8361238f9f392504bd51bab3f7f68dea0f077be141425b2c8e245a74db881",
+  "input": "c06d87c5726061fe61d6165236a9e6cd4974785606cce396a27b25f8955dfb8a",
+  "source": "procedural",
+  "shape": [
+    "bench",
+    5,
+    80
+  ],
+  "check": "exact input RGBA and camera ray cast"
+}

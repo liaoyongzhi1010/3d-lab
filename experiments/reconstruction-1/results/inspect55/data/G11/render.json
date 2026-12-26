@@ -1,0 +1,15 @@
+{
+  "id": "G11",
+  "signals": "a7d4a41bb5362f6bd42fbe4ab4712f4c2ac01b79ff279afcba1aff1f76905ac4",
+  "gs": "c9a2f01fb700255bfb778989e71816e3ec5e677bea2fc30e6a5b2ffcade7cd46",
+  "input": "85a3338108c036227302a68e66fdbff671ce15c50f300e53ac0642caad181b54",
+  "device": "NVIDIA RTX A6000",
+  "seed": 42,
+  "script": "5c2a78d4365d2c5c28ad50ae330a952f74b01b7f6835db42f7dfc562d312761a",
+  "keys": [
+    "baseline",
+    "thick"
+  ],
+  "source": "fresh",
+  "n": 16384
+}

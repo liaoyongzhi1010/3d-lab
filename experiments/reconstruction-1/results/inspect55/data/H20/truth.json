@@ -1,0 +1,12 @@
+{
+  "id": "H20",
+  "archive": "e2f1c7b663d36736232691faf6a2e2cd66d1d2100452c8bcbcef2bc54cf5fcc7",
+  "input": "8eb6afa20de9af54aedf471de659971b07d0b65d8686f99557131149ce3c0bc9",
+  "source": "procedural",
+  "shape": [
+    "reach",
+    1,
+    -70
+  ],
+  "check": "exact input RGBA and camera ray cast"
+}

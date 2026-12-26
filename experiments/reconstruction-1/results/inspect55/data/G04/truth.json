@@ -1,0 +1,8 @@
+{
+  "id": "G04",
+  "archive": "10265b9ec68c24d6df53e2133614d40a234d718b1631c30fb1db7c48592c4e39",
+  "input": "86e991f86dc292330c1ab5337d4ce88010c4816fda5dd5359a6b6b4388cafe50",
+  "source": "datasets/pilot-v1/cross32/PEEKABOO_ROLLER/gt.npz",
+  "sha": "8cbf5a3d8967b611deb1c9458452af0739ae105a5980fcf24215ea474a11d1c2",
+  "check": "matched input and all six camera matrices"
+}

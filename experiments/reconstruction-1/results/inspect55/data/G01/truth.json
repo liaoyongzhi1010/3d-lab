@@ -1,0 +1,8 @@
+{
+  "id": "G01",
+  "archive": "bb502d1556d2533049e1cc70dc132ff9c9567995ed865a4583ddea9f8a414c1b",
+  "input": "6ec22b80868fe419fc5e0ff4d03d450897ade8980a55e44a2d20cd9e337a9c74",
+  "source": "datasets/pilot-v1/bridge33/Lalaloopsy_Peanut_Big_Top_Tricycle/gt.npz",
+  "sha": "b779bc7fc1560f4e7c36e80f38514c7060c3e3301bedc3736ea0e790fe0bdc53",
+  "check": "matched input and all six camera matrices"
+}

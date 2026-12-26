@@ -1,0 +1,12 @@
+{
+  "id": "H08",
+  "archive": "3bf8b74e9a157d9a538696c16aebb42e64ef6955d7957c0b200416510434da21",
+  "input": "311720a0f8abc3919da63332d81b07cc868b40f7d4f22d8180ac623477788dac",
+  "source": "procedural",
+  "shape": [
+    "wave",
+    1,
+    -36
+  ],
+  "check": "exact input RGBA and camera ray cast"
+}

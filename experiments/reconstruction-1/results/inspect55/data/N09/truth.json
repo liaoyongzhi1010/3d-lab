@@ -1,0 +1,12 @@
+{
+  "id": "N09",
+  "archive": "ebd8a6d338e8e93495cc398a3fd9d4a727aaf7c77bbc0aa8e950d54de5fc2537",
+  "input": "2318003ac794fcf5dfee43f9ba75deda5ba74e632d2d3b352fa72382c6885c6f",
+  "source": "procedural",
+  "shape": [
+    "stool",
+    3,
+    12
+  ],
+  "check": "exact input RGBA and camera ray cast"
+}

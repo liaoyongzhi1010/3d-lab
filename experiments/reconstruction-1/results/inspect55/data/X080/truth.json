@@ -1,0 +1,8 @@
+{
+  "id": "X080",
+  "archive": "37a51b42bafbfaf63cf9661ee6a2682124e81717b4544d10c8f212c74a31cbb7",
+  "input": "fdd3606be0516ac790aea35381e0caffcd2da2b11d500f7c0bc9bfad93d0241c",
+  "source": "results/pilot-v1/report/depth35/W116/gt.npz",
+  "sha": "4c404fb9a6f2aa817513923571a30d5aeb83e8a782c80d68b94014287881bb9a",
+  "check": "matched input and all six camera matrices"
+}

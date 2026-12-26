@@ -1,0 +1,11 @@
+{
+  "candidate": "thick",
+  "k": 16,
+  "rate": 0.2,
+  "selection": "Mean F1 in five archived development boxes per case, aggregated across five cases; no test feedback.",
+  "bridge": "Along a row or column, contiguous GT background run between two GT foreground runs. Both ends must have at least 2 GT foreground pixels also in TGS and TGS must occupy entire gap. Remove pixels within Euclidean distance 2 of GT foreground. Keep 8-connected areas >=60 pixels.",
+  "minArea": 60,
+  "clear": "At least one component >= 200 core pixels in at least two views of the same test input.",
+  "metrics": "All six views pooled per input. Primary: fraction of all kept bridge pixels flagged, macro across clear cases. Also precision and F1 for all false foreground, bridge-only precision, false alarm on overlap, and per-view data. Report ties. Count how often the new method detects >=50% of bridge pixels per clear input. Compare test vs dev separately.",
+  "illustration": "Red box determined using GT and TGS only. Default view shows largest core component, with case selection labeled."
+}

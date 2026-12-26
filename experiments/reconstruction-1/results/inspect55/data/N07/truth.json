@@ -1,0 +1,12 @@
+{
+  "id": "N07",
+  "archive": "36d632701b506ad24514a1938dff37c5d3887d205e755a120039edb4df02e2b8",
+  "input": "6c95f7618de10ef997a094f58b16fd0d3fba5fc3910d23dc4482da21bc2a44c3",
+  "source": "procedural",
+  "shape": [
+    "bench",
+    4,
+    63
+  ],
+  "check": "exact input RGBA and camera ray cast"
+}

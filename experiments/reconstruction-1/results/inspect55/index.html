@@ -1,0 +1,47 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第三章 · 粘连识别 · 30 个新输入</title>
+<style>
+body{max-width:1500px;margin:2vw auto;padding:0 3vw;font:16px/1.6 -apple-system,"PingFang SC",sans-serif;background:#f4f7fa;color:#17334a}h1{font-size:clamp(24px,3vw,40px);line-height:1.25;margin:10px 0}h2{font-size:21px;margin:0 0 12px}h3{font-size:17px}small,a{color:#08615e}small{letter-spacing:2px}p{max-width:65em}nav,.grid{display:flex;flex-wrap:wrap;gap:10px}nav a{background:#e0efef;text-decoration:none;padding:6px 12px;border-radius:6px}a:hover{text-decoration:underline}section{background:white;padding:1.5vw;margin:22px 0;border-radius:12px;border:1px solid #dbe6ef}img.panel{display:block;max-width:100%;margin:auto;cursor:zoom-in}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(246px,1fr))}.card{display:flex;align-items:center;gap:12px;text-decoration:none;border:1px solid #d9e4ec;border-radius:8px;padding:7px;color:#334d65;font-size:14px}.card b{color:#045a57;font-size:16px}.card img{background:#edf2f6;width:36%;border-radius:4px}
+</style>
+<body><small>第三章　/　TGS 几何先验　/　仅做检测</small>
+<h1>高斯邻域厚度能找出多余连接吗？</h1>
+<p>14 个存在明显粘连的输入中，9 个提高，5 个下降。程序化模型的粘连核心召回率从 25.4% 提高至 39.0%，扫描模型从 25.9% 降至 24.4%。全部 30 个新输入的前景误填 F1 从 0.204 降至 0.185。</p>
+<nav><a href="#first">放大对比</a><a href="#overview">原始检测</a><a href="#second">玩偶</a><a href="#third">扫描物体</a><a href="#stability">稳定性</a><a href="#gallery">全部六视角</a><a href="README.md">方法与复核</a><a href="summary.csv">分组汇总</a><a href="test_cases.csv">逐例结果</a><a href="test_views.csv">逐视角结果</a></nav>
+<section id="first"><h2>01　先看局部，比较原方法和法向厚度</h2><a href="figures/first.png"><img class="panel" src="figures/first.png" alt="01　先看局部，比较原方法和法向厚度" loading="lazy"></a></section>
+<section id="overview"><h2>02　完整视角，第五列是只用高斯场得到的原始报警</h2><a href="figures/overview.png"><img class="panel" src="figures/overview.png" alt="02　完整视角，第五列是只用高斯场得到的原始报警" loading="lazy"></a></section>
+<section id="second"><h2>03　举臂玩偶的手臂与头部，伸手玩偶的腿间空隙</h2><a href="figures/second.png"><img class="panel" src="figures/second.png" alt="03　举臂玩偶的手臂与头部，伸手玩偶的腿间空隙" loading="lazy"></a></section>
+<section id="third"><h2>04　剪刀孔的局部改善与三轮车、直升机的漏检</h2><a href="figures/third.png"><img class="panel" src="figures/third.png" alt="04　剪刀孔的局部改善与三轮车、直升机的漏检" loading="lazy"></a></section>
+<section id="stability"><h2>05　明显粘连组的全部结果</h2><a href="figures/stability.png"><img class="panel" src="figures/stability.png" alt="05　明显粘连组的全部结果" loading="lazy"></a></section>
+<section id="gallery"><h2>06　每例完整六视角</h2><p>点击物体查看六视角。卡片标出原方法 → 法向厚度的核心召回率，以及新方法的全图误填 F1。没有达到面积要求的核心时以横线表示。展示视角经挑选，分组统计包含全部视角。</p>
+<h3>明显粘连　14 例</h3><div class="grid"><a class="card" href="figures/H20.png"><img src="data/H20/input.png" alt="侧伸手玩偶"><span><b>H20 侧伸手玩偶</b><br>20.2% → 44.4%<br>误填 F1　0.271</span></a>
+<a class="card" href="figures/N01.png"><img src="data/N01/input.png" alt="球头支架"><span><b>N01 球头支架</b><br>23.8% → 35.4%<br>误填 F1　0.292</span></a>
+<a class="card" href="figures/N05.png"><img src="data/N05/input.png" alt="梳齿架"><span><b>N05 梳齿架</b><br>12.5% → 17.7%<br>误填 F1　0.233</span></a>
+<a class="card" href="figures/N25.png"><img src="data/N25/input.png" alt="五柱长椅"><span><b>N25 五柱长椅</b><br>50.4% → 70.3%<br>误填 F1　0.243</span></a>
+<a class="card" href="figures/N30.png"><img src="data/N30/input.png" alt="六灯支架"><span><b>N30 六灯支架</b><br>19.9% → 27.2%<br>误填 F1　0.233</span></a>
+<a class="card" href="figures/G01.png"><img src="data/G01/input.png" alt="三轮车"><span><b>G01 三轮车</b><br>22.8% → 15.8%<br>误填 F1　0.097</span></a>
+<a class="card" href="figures/G02.png"><img src="data/G02/input.png" alt="挖掘机"><span><b>G02 挖掘机</b><br>14.8% → 15.1%<br>误填 F1　0.124</span></a>
+<a class="card" href="figures/G05.png"><img src="data/G05/input.png" alt="家具组"><span><b>G05 家具组</b><br>18.3% → 11.8%<br>误填 F1　0.109</span></a>
+<a class="card" href="figures/G06.png"><img src="data/G06/input.png" alt="仙人掌"><span><b>G06 仙人掌</b><br>27.9% → 25.9%<br>误填 F1　0.253</span></a>
+<a class="card" href="figures/G07.png"><img src="data/G07/input.png" alt="玩具小狗"><span><b>G07 玩具小狗</b><br>7.0% → 8.8%<br>误填 F1　0.128</span></a>
+<a class="card" href="figures/G09.png"><img src="data/G09/input.png" alt="拼装机器人"><span><b>G09 拼装机器人</b><br>30.7% → 29.7%<br>误填 F1　0.250</span></a>
+<a class="card" href="figures/G10.png"><img src="data/G10/input.png" alt="花园秋千"><span><b>G10 花园秋千</b><br>17.8% → 20.6%<br>误填 F1　0.122</span></a>
+<a class="card" href="figures/G11.png"><img src="data/G11/input.png" alt="直升机"><span><b>G11 直升机</b><br>7.6% → 4.2%<br>误填 F1　0.144</span></a>
+<a class="card" href="figures/G12.png"><img src="data/G12/input.png" alt="四腿桌"><span><b>G12 四腿桌</b><br>86.5% → 87.8%<br>误填 F1　0.128</span></a></div>
+<h3>其他小面积或单视角粘连　9 例</h3><div class="grid"><a class="card" href="figures/H03.png"><img src="data/H03/input.png" alt="树形架"><span><b>H03 树形架</b><br>2.0% → 0.0%<br>误填 F1　0.104</span></a>
+<a class="card" href="figures/H08.png"><img src="data/H08/input.png" alt="挥手玩偶"><span><b>H08 挥手玩偶</b><br>80.3% → 71.6%<br>误填 F1　0.191</span></a>
+<a class="card" href="figures/H11.png"><img src="data/H11/input.png" alt="机器人"><span><b>H11 机器人</b><br>52.1% → 68.5%<br>误填 F1　0.164</span></a>
+<a class="card" href="figures/H12.png"><img src="data/H12/input.png" alt="正面玩偶"><span><b>H12 正面玩偶</b><br>18.6% → 35.2%<br>误填 F1　0.248</span></a>
+<a class="card" href="figures/H16.png"><img src="data/H16/input.png" alt="伸手玩偶"><span><b>H16 伸手玩偶</b><br>41.5% → 46.2%<br>误填 F1　0.152</span></a>
+<a class="card" href="figures/H17.png"><img src="data/H17/input.png" alt="举臂玩偶"><span><b>H17 举臂玩偶</b><br>37.8% → 63.5%<br>误填 F1　0.189</span></a>
+<a class="card" href="figures/N03.png"><img src="data/N03/input.png" alt="四灯支架"><span><b>N03 四灯支架</b><br>100.0% → 100.0%<br>误填 F1　0.211</span></a>
+<a class="card" href="figures/N07.png"><img src="data/N07/input.png" alt="四柱长椅"><span><b>N07 四柱长椅</b><br>0.0% → 32.4%<br>误填 F1　0.096</span></a>
+<a class="card" href="figures/G14.png"><img src="data/G14/input.png" alt="剪刀"><span><b>G14 剪刀</b><br>1.1% → 87.4%<br>误填 F1　0.365</span></a></div>
+<h3>未测得合格粘连　7 例</h3><div class="grid"><a class="card" href="figures/H07.png"><img src="data/H07/input.png" alt="小狗"><span><b>H07 小狗</b><br>— → —<br>误填 F1　0.205</span></a>
+<a class="card" href="figures/N02.png"><img src="data/N02/input.png" alt="四齿工具"><span><b>N02 四齿工具</b><br>— → —<br>误填 F1　0.266</span></a>
+<a class="card" href="figures/N09.png"><img src="data/N09/input.png" alt="三脚凳"><span><b>N09 三脚凳</b><br>— → —<br>误填 F1　0.381</span></a>
+<a class="card" href="figures/G03.png"><img src="data/G03/input.png" alt="提篮"><span><b>G03 提篮</b><br>— → —<br>误填 F1　0.016</span></a>
+<a class="card" href="figures/G04.png"><img src="data/G04/input.png" alt="木制玩具"><span><b>G04 木制玩具</b><br>— → —<br>误填 F1　0.035</span></a>
+<a class="card" href="figures/G08.png"><img src="data/G08/input.png" alt="玩具秋千"><span><b>G08 玩具秋千</b><br>— → —<br>误填 F1　0.116</span></a>
+<a class="card" href="figures/G13.png"><img src="data/G13/input.png" alt="双头龙"><span><b>G13 双头龙</b><br>— → —<br>误填 F1　0.170</span></a></div></section>
+<section id="old"><h2>07　开发用的旧五例，单列复查</h2><a href="figures/old.png"><img class="panel" src="figures/old.png" alt="07　开发用的旧五例，单列复查" loading="lazy"></a></section>
+<nav><a href="figures/X082.png">X082 六视角</a><a href="figures/N10.png">N10 六视角</a><a href="figures/N24.png">N24 六视角</a><a href="figures/H13.png">H13 六视角</a><a href="figures/X080.png">X080 六视角</a><a href="dev.csv">开发旧框</a><a href="#">回顶部</a></nav></body></html>

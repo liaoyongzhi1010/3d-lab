@@ -1,0 +1,8 @@
+{
+  "id": "G13",
+  "archive": "09ba0a4e240a9d61ef0b9583884767ffc4fa39c52f34896707b51c0eae040753",
+  "input": "ce9c208c14c79dc33fe89a64eac0f7c432ff8e68206b147a2f751c5e82359e2b",
+  "source": "datasets/pilot-v1/thin/Animal_Planet_Foam_2Headed_Dragon/gt.npz",
+  "sha": "de54e59280c3b51bbe49efb726a3b00f17044e2ad82d20de47ac6c4499aafede",
+  "check": "matched input and all six camera matrices"
+}

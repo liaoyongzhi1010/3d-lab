@@ -1,0 +1,12 @@
+{
+  "id": "N01",
+  "archive": "fdbabaa3de4c17a692d6dfef421bafbfd6ae00d4f97b49471d8c73597d412a63",
+  "input": "7cc56887a2a569adef1d2798beccd50af3c061290a8398379e153fe7dae121ef",
+  "source": "procedural",
+  "shape": [
+    "rack",
+    5,
+    71
+  ],
+  "check": "exact input RGBA and camera ray cast"
+}

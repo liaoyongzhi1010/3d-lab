@@ -1,0 +1,12 @@
+{
+  "id": "H11",
+  "archive": "ed252c0e2b6b2e9bd2476686fd9b4d8df62e8d384502214d9dd71c23121041c0",
+  "input": "536fdf58a1d4d35c9ed9c0ee783e473aaf828026ca77d09441b78d00f2a63134",
+  "source": "procedural",
+  "shape": [
+    "robot",
+    1,
+    -22
+  ],
+  "check": "exact input RGBA and camera ray cast"
+}

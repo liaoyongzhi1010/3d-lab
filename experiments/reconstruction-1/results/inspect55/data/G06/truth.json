@@ -1,0 +1,8 @@
+{
+  "id": "G06",
+  "archive": "0d256f348372ef9a2cf1011e2837095d6b3c7776900f01f7759c914195478dcd",
+  "input": "345546eb4a73a99561be32b18270e194d44a79ec3b2d4f042bd035d014313cd6",
+  "source": "datasets/pilot-v1/parts2/BALANCING_CACTUS/gt.npz",
+  "sha": "cbe24c9154d821726c6c06edece43d5850eed1f877a87d17ff62893cac6e5161",
+  "check": "matched input and all six camera matrices"
+}

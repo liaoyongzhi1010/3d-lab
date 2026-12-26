@@ -1,0 +1,8 @@
+{
+  "id": "G11",
+  "archive": "ae8ee4bd475b2e8171324c580299e7c4f70d5d85c56aeab0de56bee849d6744d",
+  "input": "85a3338108c036227302a68e66fdbff671ce15c50f300e53ac0642caad181b54",
+  "source": "datasets/pilot-v1/repairpool/HELICOPTER/gt.npz",
+  "sha": "9fa1b58977243e729fc60231a671ea403cdb5d1bd78697034b5d858b1fede365",
+  "check": "matched input and all six camera matrices"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "H03",
+  "archive": "8ac11ca8d48ac650d509ea17ab2f1970ef899cf8f6ca57f0d4ee6b2aa6693693",
+  "input": "d0dba6b2ad1f866d40d214ae63531fb0d614c4b6bb7d5fadef6e4fa93ffdb9c5",
+  "source": "procedural",
+  "shape": [
+    "tree",
+    1,
+    26
+  ],
+  "check": "exact input RGBA and camera ray cast"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "H17",
+  "archive": "f1f169efd1a951624324f613a7cc610b29c796a1e88d0cc848eb6ecbc5cc69f0",
+  "input": "8442dd1f1a9ba7252240b684aa1431cdd6a57708e7d40d0fa93e38841d791d81",
+  "source": "procedural",
+  "shape": [
+    "salute",
+    1,
+    53
+  ],
+  "check": "exact input RGBA and camera ray cast"
+}

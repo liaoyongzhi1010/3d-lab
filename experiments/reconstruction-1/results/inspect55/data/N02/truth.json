@@ -1,0 +1,12 @@
+{
+  "id": "N02",
+  "archive": "30def68e698e3974a9c94300935bb37e0a7a16ec30d7a91ac9c95ffdd590cc96",
+  "input": "fb4a02d8edbf1184888e2307d411a24bc4daefcd6ff30d2b5fd007a14658a841",
+  "source": "procedural",
+  "shape": [
+    "fork",
+    4,
+    57
+  ],
+  "check": "exact input RGBA and camera ray cast"
+}

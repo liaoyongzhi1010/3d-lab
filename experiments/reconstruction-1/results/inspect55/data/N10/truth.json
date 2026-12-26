@@ -1,0 +1,12 @@
+{
+  "id": "N10",
+  "archive": "19c0729e5e6fbe1e6a75dac1604223d90ae271f56316076d1e24c7201eadc977",
+  "input": "d8a6ec10043c82bcbf5576c0105b9a17fb27a9e7308792b8a0bdf29e65063f13",
+  "source": "procedural",
+  "shape": [
+    "lamp",
+    5,
+    69
+  ],
+  "check": "exact input RGBA and camera ray cast"
+}

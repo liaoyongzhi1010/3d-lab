@@ -1,0 +1,8 @@
+{
+  "id": "G07",
+  "archive": "f36e4cd37d507f1c77964b3dcda63df1edfd3c0504e01774dacf905ea74e22c1",
+  "input": "8b71143c09ac06f59732bf9540209244002244373ff8726bd3761a8350555d07",
+  "source": "datasets/pilot-v1/parts2/SIT_N_WALK_PUPPY/gt.npz",
+  "sha": "8d235ec79f34360d070a7ccdec7d5e24ae71819ac5976e8a1980ad1de9de8b1b",
+  "check": "matched input and all six camera matrices"
+}

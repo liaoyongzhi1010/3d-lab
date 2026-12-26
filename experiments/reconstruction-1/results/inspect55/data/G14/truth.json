@@ -1,0 +1,8 @@
+{
+  "id": "G14",
+  "archive": "1f2fd7f351703113d086d7dc98a7f15fac74877c8a4b889e2c22c9a8c595246c",
+  "input": "7bf8a45ccaf86a569c62fa561a386fc2f64607aac862cb0052d8e1d278b2d11d",
+  "source": "datasets/pilot-v1/thin/Diamond_Visions_Scissors_Red/gt.npz",
+  "sha": "787c914fb9c233a01e1384c38a5a5368c89e4ccf84cc3ac52847f19540b6b025",
+  "check": "matched input and all six camera matrices"
+}

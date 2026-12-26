@@ -1,0 +1,8 @@
+{
+  "id": "G08",
+  "archive": "6e41b199cb9a9d58a5fdc922c21db63f827eee76c96f84a2b5419436d07134b1",
+  "input": "433e464fd8f184ddb0636110dfbeace400db53686d0a0c898d4bdc84ad4d9970",
+  "source": "datasets/pilot-v1/repairpool/3D_Dollhouse_Swing/gt.npz",
+  "sha": "1a74b89b1a0cba1050085ad299b792e1bcd2dc10f7cf510d9320e56f1a0cbae8",
+  "check": "matched input and all six camera matrices"
+}

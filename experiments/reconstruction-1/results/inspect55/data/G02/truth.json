@@ -1,0 +1,8 @@
+{
+  "id": "G02",
+  "archive": "e8d0011c9cde89ab8706a4766d516285c589c97da077f76a311d66c7df06a010",
+  "input": "cd63f616e5063d36b7cad6437ad2d987556f5d7cb93fd8322fa2211e158f7333",
+  "source": "datasets/pilot-v1/bridge33/MINI_EXCAVATOR/gt.npz",
+  "sha": "daccaa1e8033047309f5e81c13c8faf9d608b8a7cb4de07c07fd0a37814cf233",
+  "check": "matched input and all six camera matrices"
+}
