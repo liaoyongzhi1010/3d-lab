@@ -1,0 +1,29 @@
+{
+  "delta": {
+    "xyz": {
+      "mean": 0.0011086738668382168,
+      "changed": 337444
+    },
+    "rotation": {
+      "mean": 0.0023651840165257454,
+      "changed": 336921
+    },
+    "scaling": {
+      "mean": 0.00013037968892604113,
+      "changed": 318342
+    },
+    "opacity": {
+      "mean": 0.005506064742803574,
+      "changed": 337440
+    },
+    "features_dc": {
+      "mean": 0.016833476722240448,
+      "changed": 337542
+    },
+    "features_rest": {
+      "mean": 0.0007837354787625372,
+      "changed": 337468
+    }
+  },
+  "final_sha256": "fb2ad962c795ba449f2bbddfb197e50d4f5914669ad7bb9f26d0e8a2a64e030d"
+}

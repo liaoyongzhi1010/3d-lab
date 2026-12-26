@@ -1,0 +1,9 @@
+{
+  "seconds": 2.5091015323996544,
+  "peak_alloc_MiB": 317.75537109375,
+  "peak_reserved_MiB": 360.0,
+  "case": "open",
+  "updates": 75,
+  "initial": 0.007480943109840155,
+  "last": 0.00014133584045339376
+}

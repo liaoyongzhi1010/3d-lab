@@ -1,0 +1,9 @@
+{
+  "seconds": 2.6088438034057617,
+  "peak_alloc_MiB": 321.00439453125,
+  "peak_reserved_MiB": 352.0,
+  "case": "sofa",
+  "updates": 80,
+  "initial": 0.01738850027322769,
+  "last": 0.00035884857061319053
+}

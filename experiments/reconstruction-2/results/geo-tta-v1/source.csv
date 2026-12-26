@@ -1,0 +1,7 @@
+case,scene,split,frame,region,model,pixels,mae,psnr,ssim,spatial_lpips
+open,9e2a8cc5f32dd46b,source,0,full,A,163840,1.866012,39.094054,0.991326,0.007101
+open,9e2a8cc5f32dd46b,source,0,full,source_only,163840,0.010854,62.879016,0.999965,2.2e-05
+open,9e2a8cc5f32dd46b,source,0,full,geo,163840,0.012211,62.179855,0.999934,2.1e-05
+sofa,34b0658a5c200cdf,source,0,full,A,163840,2.059025,38.270849,0.944637,0.00689
+sofa,34b0658a5c200cdf,source,0,full,source_only,163840,0.042137,59.008819,0.999604,9.8e-05
+sofa,34b0658a5c200cdf,source,0,full,geo,163840,0.047695,58.002908,0.999503,0.000178
