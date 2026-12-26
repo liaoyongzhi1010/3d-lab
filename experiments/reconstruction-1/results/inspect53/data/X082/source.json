@@ -1,0 +1,12 @@
+{
+  "id": "X082",
+  "truth": "results/pilot-v1/report/depth35/W118/gt.npz",
+  "raw": "results/pilot-v1/report/paired43/X082/raw.npz",
+  "input": "90b74002335989d7e4d45900459c6869f303d92ae56d302edf9239b59863bd8f",
+  "depth": "9de4f6fe41cd5cf48365b635694520ec92d337097379b8a720e72b746bab35a7",
+  "sha_raw": "44ff07df9fcb42c482792e47b2ff91869c544287c98938fb83b75a7f5d174f1c",
+  "sha_truth": "acb7678f0a10d4339edb233579d2fd163b60e131308ddce727e7d4eed03cd612",
+  "sha_archive": "b4ce51abce664a8f02ae80f5f21b8939e20ee798d122c854fac048de19bbd205",
+  "sha_gs": "63239372b4089fc13305edc859dc309c15aaa6919aa37d5ad5b77a9d64614a7f",
+  "sha_script": "4c9d05bdc242dd27fc9a125a1918c44091d9f350be75c2194be801cfa1c09f90"
+}

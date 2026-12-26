@@ -1,0 +1,12 @@
+{
+  "id": "N10",
+  "truth": "results/pilot-v1/report/chapter47/raw/N10/truth.npz",
+  "raw": "results/pilot-v1/report/chapter47/raw/N10/raw.npz",
+  "input": "d8a6ec10043c82bcbf5576c0105b9a17fb27a9e7308792b8a0bdf29e65063f13",
+  "depth": "e80d9bd73685c1a216b031929e92333c4505b2aa87e37f865a3612101d0e11ba",
+  "sha_raw": "1c8640169db7642990c35c5155185b0f413bd1615fb2ec34d0a9f1fc30d09f2e",
+  "sha_truth": "da2a6b8c48e07332a9ad8d171e41803bdb7d932b789eefe690da987fb5a57fa3",
+  "sha_archive": "1c8f47da0894f38c4ca3508a78267a5c71dd347d77a9265f208662a783b215da",
+  "sha_gs": "a11adb4367cfefd460bcfb85d549023cc3f3a6676849521133bc55894cfee783",
+  "sha_script": "4c9d05bdc242dd27fc9a125a1918c44091d9f350be75c2194be801cfa1c09f90"
+}

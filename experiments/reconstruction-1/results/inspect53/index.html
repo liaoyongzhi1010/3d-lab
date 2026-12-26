@@ -1,0 +1,12 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第三章 · 原始深度核查</title>
+<style>body{font:16px/1.55 system-ui,sans-serif;color:#193956;max-width:1550px;margin:auto;padding:1rem;background:#f5f8fb}h1{font-size:26px}a{color:#0c5c7e;margin-right:1em}nav{position:sticky;top:0;background:white;padding:14px}img{width:100%;margin:12px auto;display:block;scroll-margin-top:100px}p{margin:12px 0}</style>
+<h1>原始深度能否保留部件之间的空隙？</h1>
+<p>点击图片可打开原尺寸图。第一列为输入原图，上排是原始 TGS 深度，下排是 GT 深度。红框标示核查区。</p>
+<nav><a href="#X082">椅背</a><a href="#N10">灯头</a><a href="#N24">五齿工具</a><a href="#closeup">局部放大</a><a href="#detection">识别结果</a><a href="diagnosis.csv">逐视角数据</a></nav>
+<a href="figures/X082.png"><img id="X082" alt="X082" src="figures/X082.png"></a>
+<a href="figures/N10.png"><img id="N10" alt="N10" src="figures/N10.png"></a>
+<a href="figures/N24.png"><img id="N24" alt="N24" src="figures/N24.png"></a>
+<a href="figures/closeup.png"><img id="closeup" alt="closeup" src="figures/closeup.png"></a>
+<a href="figures/detection.png"><img id="detection" alt="detection" src="figures/detection.png"></a>
+<p>低不透明度指前景累积 α 小于 0.9，投影冲突要求另外五个视角中至少两个视角给出矛盾证据。任一条件报警时，三个案例对应红框的误填召回率依次为 62.7%、35.7%、25.1%。</p></html>

@@ -1,0 +1,12 @@
+{
+  "id": "N24",
+  "truth": "results/pilot-v1/report/final42/N24/truth.npz",
+  "raw": "results/pilot-v1/report/paired43/N24/raw.npz",
+  "input": "441ff2d9957478f6184cf80c9eef6da5b87a4bb2de84ca44f9faa8677ab721fe",
+  "depth": "f4aa544d3ae86b4f3ff3c1c8af8c6b106f43b9a0ca8b57cf55ec5facbbd3d013",
+  "sha_raw": "9ce8f41099df21247fa77dc3a8d82fb0bc522d124f1456ef143fb2a4acf13306",
+  "sha_truth": "d38d41e11ac71efeb1d88ec22ab9eeccab607b67cb7e36e43da285653a653494",
+  "sha_archive": "67d87de2f4e36b00abefe31dbf24e02c82293da87ce4f77a2c979579ec1ca8d3",
+  "sha_gs": "faf75cd9650af9c79ccef725845a7ab96060e1c73ab23dd4e2fbcd0dccf1354d",
+  "sha_script": "4c9d05bdc242dd27fc9a125a1918c44091d9f350be75c2194be801cfa1c09f90"
+}
