@@ -1,0 +1,7 @@
+case,region,frames_min100,flash_MAE,original_MAE,points_MAE
+kitchen,new,24,27.7013,36.8679,39.7856
+kitchen,visible,24,8.2717,18.2438,22.3973
+hall,new,12,5.0198,28.5235,51.0552
+hall,visible,24,8.4124,17.9757,18.1794
+sofa,new,19,64.1573,61.4689,53.5395
+sofa,visible,24,11.2474,12.9328,15.5316

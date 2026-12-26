@@ -1,0 +1,10 @@
+case,frame,method,region,n,mae,psnr,local_ssim,spatial_lpips
+kitchen,27,flash,new,25653,35.5478,14.2316,0.46123,0.54188
+kitchen,27,flash,visible,128134,10.6242,22.7334,0.79027,0.066
+kitchen,27,flash,all,163840,15.223,19.4488,0.7272,0.14453
+kitchen,27,original,new,25653,45.49,12.3302,0.40737,0.45343
+kitchen,27,original,visible,128134,22.4472,18.4516,0.67114,0.1392
+kitchen,27,original,all,163840,26.694,16.4555,0.61489,0.19281
+kitchen,27,points,new,25653,50.2613,11.4006,0.36227,0.39811
+kitchen,27,points,visible,128134,29.1106,17.0825,0.6598,0.14821
+kitchen,27,points,all,163840,32.8165,15.389,0.59948,0.19169

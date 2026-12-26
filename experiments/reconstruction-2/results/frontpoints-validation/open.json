@@ -1,0 +1,240 @@
+{
+  "condition": {
+    "seconds": 4.758136190474033,
+    "peak_alloc_MiB": 85.17138671875,
+    "peak_reserved_MiB": 112.0,
+    "scene": "9e2a8cc5f32dd46b",
+    "base": "frontpoints-dev15-v1",
+    "source_mae_before_restore": 5.18878972157836,
+    "points": 163840,
+    "radius": 0.01,
+    "points_per_pixel": 10,
+    "bin_size": 0,
+    "conditioning": "front RGB points",
+    "frames": [
+      {
+        "frame": 0,
+        "black_fraction": 0.0,
+        "max_projection_error_px": 6.103515625e-05
+      },
+      {
+        "frame": 2,
+        "black_fraction": 0.0,
+        "max_projection_error_px": 0.0001220703125
+      },
+      {
+        "frame": 4,
+        "black_fraction": 3.0517578125e-05,
+        "max_projection_error_px": 0.0001220703125
+      },
+      {
+        "frame": 6,
+        "black_fraction": 0.0008911133045330644,
+        "max_projection_error_px": 0.0001220703125
+      },
+      {
+        "frame": 8,
+        "black_fraction": 0.0020019530784338713,
+        "max_projection_error_px": 0.0001220703125
+      },
+      {
+        "frame": 10,
+        "black_fraction": 0.002960205078125,
+        "max_projection_error_px": 0.0001220703125
+      },
+      {
+        "frame": 12,
+        "black_fraction": 0.004730224609375,
+        "max_projection_error_px": 0.0001220703125
+      },
+      {
+        "frame": 13,
+        "black_fraction": 0.0055908202193677425,
+        "max_projection_error_px": 0.0001220703125
+      },
+      {
+        "frame": 15,
+        "black_fraction": 0.007794189732521772,
+        "max_projection_error_px": 0.0001220703125
+      },
+      {
+        "frame": 17,
+        "black_fraction": 0.010180664248764515,
+        "max_projection_error_px": 0.0001220703125
+      },
+      {
+        "frame": 19,
+        "black_fraction": 0.013146973215043545,
+        "max_projection_error_px": 0.0001220703125
+      },
+      {
+        "frame": 21,
+        "black_fraction": 0.01658325269818306,
+        "max_projection_error_px": 0.0001220703125
+      },
+      {
+        "frame": 23,
+        "black_fraction": 0.02036132849752903,
+        "max_projection_error_px": 0.00018310546875
+      },
+      {
+        "frame": 25,
+        "black_fraction": 0.02448120154440403,
+        "max_projection_error_px": 0.00018310546875
+      },
+      {
+        "frame": 27,
+        "black_fraction": 0.02961425855755806,
+        "max_projection_error_px": 0.0001220703125
+      },
+      {
+        "frame": 29,
+        "black_fraction": 0.03474121168255806,
+        "max_projection_error_px": 0.0001220703125
+      },
+      {
+        "frame": 31,
+        "black_fraction": 0.04058837890625,
+        "max_projection_error_px": 0.00018310546875
+      },
+      {
+        "frame": 33,
+        "black_fraction": 0.04677734524011612,
+        "max_projection_error_px": 0.0001220703125
+      },
+      {
+        "frame": 34,
+        "black_fraction": 0.04998169094324112,
+        "max_projection_error_px": 0.00018310546875
+      },
+      {
+        "frame": 36,
+        "black_fraction": 0.05609130859375,
+        "max_projection_error_px": 0.00018310546875
+      },
+      {
+        "frame": 38,
+        "black_fraction": 0.06235351786017418,
+        "max_projection_error_px": 0.00018310546875
+      },
+      {
+        "frame": 40,
+        "black_fraction": 0.068756103515625,
+        "max_projection_error_px": 0.00018310546875
+      },
+      {
+        "frame": 42,
+        "black_fraction": 0.07490234822034836,
+        "max_projection_error_px": 0.00018310546875
+      },
+      {
+        "frame": 44,
+        "black_fraction": 0.08110962063074112,
+        "max_projection_error_px": 0.000244140625
+      },
+      {
+        "frame": 46,
+        "black_fraction": 0.088104248046875,
+        "max_projection_error_px": 0.000244140625
+      }
+    ]
+  },
+  "baseline": {
+    "scene": "9e2a8cc5f32dd46b",
+    "seed": 123,
+    "sha256_inputs": "0a1d250a17df812a8743e00981bdf35e6402cde83e96a062deff8aee09fdf5b1",
+    "seconds": 86.0319263190031,
+    "peak_alloc_MiB": 11447.9580078125,
+    "peak_reserved_MiB": 12272.0,
+    "options": {
+      "ddim_steps": 50,
+      "ddim_eta": 1.0,
+      "unconditional_guidance_scale": 7.5,
+      "fs": 10,
+      "text_input": true,
+      "timestep_spacing": "uniform_trailing",
+      "guidance_rescale": 0.7,
+      "condition_index": [
+        0
+      ]
+    }
+  },
+  "points": {
+    "scene": "9e2a8cc5f32dd46b",
+    "seed": 123,
+    "sha256_inputs": "08e3509abd96a028bb6a43a2dd9a0451082b7c0134ed4f3f543551a36ba9d84d",
+    "seconds": 86.21130612492561,
+    "peak_alloc_MiB": 11447.9580078125,
+    "peak_reserved_MiB": 12272.0,
+    "options": {
+      "ddim_steps": 50,
+      "ddim_eta": 1.0,
+      "unconditional_guidance_scale": 7.5,
+      "fs": 10,
+      "text_input": true,
+      "timestep_spacing": "uniform_trailing",
+      "guidance_rescale": 0.7,
+      "condition_index": [
+        0
+      ]
+    }
+  },
+  "boxes": [
+    [
+      0,
+      79,
+      111,
+      174
+    ]
+  ],
+  "endpoint": [
+    {
+      "case": "open",
+      "scene": "9e2a8cc5f32dd46b",
+      "frame": 46,
+      "rotation": 15.0811,
+      "region": "new",
+      "pixels": 13579,
+      "fraction": 0.08288,
+      "flash": 45.2605,
+      "original": 42.9507,
+      "points": 55.9341
+    },
+    {
+      "case": "open",
+      "scene": "9e2a8cc5f32dd46b",
+      "frame": 46,
+      "rotation": 15.0811,
+      "region": "visible",
+      "pixels": 139876,
+      "fraction": 0.853735,
+      "flash": 17.9646,
+      "original": 16.9669,
+      "points": 16.3217
+    },
+    {
+      "case": "open",
+      "scene": "9e2a8cc5f32dd46b",
+      "frame": 46,
+      "rotation": 15.0811,
+      "region": "boundary",
+      "pixels": 10385,
+      "fraction": 0.063385,
+      "flash": 25.355,
+      "original": 24.4722,
+      "points": 23.3599
+    },
+    {
+      "case": "open",
+      "scene": "9e2a8cc5f32dd46b",
+      "frame": 46,
+      "rotation": 15.0811,
+      "region": "all",
+      "pixels": 163840,
+      "fraction": 1.0,
+      "flash": 20.6953,
+      "original": 19.5961,
+      "points": 20.0509
+    }
+  ]
+}

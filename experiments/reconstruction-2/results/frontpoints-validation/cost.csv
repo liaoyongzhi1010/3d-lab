@@ -1,0 +1,5 @@
+case,angle,new_fraction,condition_seconds,condition_alloc_MiB,condition_reserved_MiB,baseline_seconds,baseline_alloc_MiB,baseline_reserved_MiB,points_seconds,points_alloc_MiB,points_reserved_MiB
+hard,19.8685,0.294879,4.455,85.173,112.0,87.88,11447.958,12272.0,86.063,11447.958,12272.0
+kitchen,8.5473,0.156573,4.541,85.169,112.0,87.282,11447.958,12272.0,86.256,11447.958,12272.0
+hall,0.6092,0.082361,4.45,85.169,112.0,91.296,11447.958,12272.0,87.689,11447.958,12272.0
+sofa,1.8869,0.080725,4.581,85.169,112.0,87.144,11447.958,12272.0,86.401,11447.958,12272.0
