@@ -1,0 +1,10 @@
+{
+  "object": "H04",
+  "shape": [
+    "robot",
+    1,
+    45
+  ],
+  "origin": "procedural, source pixel match",
+  "rgb": "1b3125b21fb809c2db29a3f7b545faf268a613032fbf2e5a7274ccbc9f36c90c"
+}

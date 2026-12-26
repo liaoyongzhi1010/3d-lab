@@ -1,0 +1,14 @@
+{
+  "area": [
+    9890,
+    8235,
+    9711,
+    10104,
+    9014,
+    10211
+  ],
+  "confidence": 0.6155855655670166,
+  "depth": "75daee3fa8cd0d6d3f61f1dd6bb0c47ee2c1e8e6187f458c7923fdff98239f39",
+  "g": "82fc1e9be7e6825323c97bbad6fa2e3b680907f91f3456fc08c69c3e4e7648af",
+  "weight": "510edef816976b000984aeeb9527843525fbbb067f602fa71aa83e2b2a57adbc"
+}

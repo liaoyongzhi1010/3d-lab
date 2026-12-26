@@ -1,0 +1,20 @@
+{
+  "arm": "W",
+  "reference": "1a97582487ead3b518773e38035772fbe370bf3020afe4e8090369ae65d5e15c",
+  "input": "e8f232f40c6d3dc7650933acf6e7cbbb6f0ed85bf0601b6c2928cc8dd770ad13",
+  "rgb": "0778af0792cbbf21a9a46cb3d0eb1f84fc2ac49f89267ceee3bfea0632f71668",
+  "seed": 42,
+  "steps": 36,
+  "order": [
+    1,
+    4,
+    3,
+    2,
+    5,
+    6
+  ],
+  "depth": "ff5a92788862a44f02c5f0b56ac99dc993e258a5680921a434091253d0bea979",
+  "original": "ff485ece49879b19f53715695ce8ce6c59316c0b09bcd1f4295e6e6030a3ad75",
+  "base": 0.75,
+  "device": "NVIDIA RTX A6000"
+}

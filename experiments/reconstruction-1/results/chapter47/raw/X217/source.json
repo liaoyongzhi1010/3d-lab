@@ -1,0 +1,9 @@
+{
+  "ID": "X217",
+  "split": "thin",
+  "object": "Pony_C_Clamp_1440",
+  "seed": 42,
+  "input_sha": "666f49e8e4fc2aacfd3227206426e28cca9ccbbf7008dae5b7ead769846df976",
+  "reference_sha": "54481975200c84e9b80e756a6f8c06726199c69393692630bbf364dd24d30e99",
+  "baseline": "5d4d29dcb574a104dd0f048b8957fab2eb0108118f9d36f38a961882474acd03"
+}

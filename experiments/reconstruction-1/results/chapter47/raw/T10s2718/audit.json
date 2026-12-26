@@ -1,0 +1,21 @@
+{
+  "id": "T10s2718",
+  "gt": "91b137c5a0b9df212c78c7fbdbbcf5578513e36d6fa6dd2abd58eb87853a7c49",
+  "truth": "1f394de3faf98f69a95ecd5a1db2e7b3d97923f62a19eefd0c52fb43564c7ead",
+  "iou": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "extracted": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ]
+}

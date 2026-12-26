@@ -1,0 +1,9 @@
+{
+  "ID": "N04",
+  "split": "new",
+  "object": "N04",
+  "seed": 42,
+  "input_sha": "7c5c11f9480d4b2eb4b005fca084883f151f8eab639f50e126df3f90906840ae",
+  "reference_sha": "04837529ec3f895c0c045d062641a158054a042989f1cff618e2d2cf0fc59ac5",
+  "baseline": "bdb04558d12978755f7e701cfcf57a9d5212fedea50aae84a3d549e259ac9cac"
+}

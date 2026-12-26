@@ -1,0 +1,9 @@
+{
+  "ID": "X210",
+  "split": "thin",
+  "object": "3D_Dollhouse_TablePurple",
+  "seed": 42,
+  "input_sha": "f9bcf231b4663b02f0b846f8a271af4598afe722867bd010a7fc223d1f6f6085",
+  "reference_sha": "17f69103e5edfdc62dc202bd76fa3c9a430ba67dd4792ffd5f3ae2985858b093",
+  "baseline": "ef8bad2bbd59e6e01eda775e73008beb188ad1cb82e6d4d36d736ac7d5009df1"
+}

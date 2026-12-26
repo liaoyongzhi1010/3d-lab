@@ -1,0 +1,9 @@
+{
+  "ID": "X211",
+  "split": "thin",
+  "object": "Air_Hogs_Wind_Flyers_Set_Airplane_Red",
+  "seed": 42,
+  "input_sha": "ec69dd09b1b23781070723a60415a0c51e740fb2708b0048b6044890099ee80b",
+  "reference_sha": "9d40fa3725d3a45a239b428fe892cac7712823870a3e926411c830fca1255bd1",
+  "baseline": "0a4b40f0f9068cb9f10d402e46fe309fca9f6b050ee00b09678c2d22b4dde311"
+}

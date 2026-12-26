@@ -1,0 +1,9 @@
+{
+  "ID": "X212",
+  "split": "thin",
+  "object": "Animal_Planet_Foam_2Headed_Dragon",
+  "seed": 42,
+  "input_sha": "ce9c208c14c79dc33fe89a64eac0f7c432ff8e68206b147a2f751c5e82359e2b",
+  "reference_sha": "8963af73aae5c87cd62801b967f16cf0ed022aefe7cafdc0829ab9cf21f04ed8",
+  "baseline": "12f8a30b78de4ca2f00cd19fb436de99da669b5e9261d298c2c7b3af8e8851d9"
+}

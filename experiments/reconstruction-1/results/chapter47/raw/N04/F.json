@@ -1,0 +1,19 @@
+{
+  "id": "N04",
+  "arm": "F",
+  "seed": 42,
+  "steps": 36,
+  "depth": "02dadf7f5ae1912cb3eb1f41b311de7dd10d200e270b3e9c456c3e9e49656353",
+  "reference": "04837529ec3f895c0c045d062641a158054a042989f1cff618e2d2cf0fc59ac5",
+  "input": "7c5c11f9480d4b2eb4b005fca084883f151f8eab639f50e126df3f90906840ae",
+  "weights": "0f323d23796f70d52cb54da8b42f90cff685a7f1555d6f2cc71f33744d58526b",
+  "device": "NVIDIA RTX A6000",
+  "amp": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rgb": "9e0fcc438d5a979503e65681b7b40753fa2357fdd93ed8c76c2789c2f5e2d75a",
+  "seconds": 15.534430332481861,
+  "trace": []
+}

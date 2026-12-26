@@ -1,0 +1,9 @@
+{
+  "ID": "X216",
+  "split": "thin",
+  "object": "Diamond_Visions_Scissors_Red",
+  "seed": 42,
+  "input_sha": "7bf8a45ccaf86a569c62fa561a386fc2f64607aac862cb0052d8e1d278b2d11d",
+  "reference_sha": "cbee193e8190368075753427939b530a9cdeca36e6b71888d37c235b598ee05b",
+  "baseline": "c5713ac9b37ead8d0a57a90bec03950762063856b101b36a98f0d98a6df8a09c"
+}

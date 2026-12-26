@@ -1,0 +1,17 @@
+{
+  "case": "T10s2718",
+  "arm": "F",
+  "input": "f10c86cffee7b9d4c027a27f3626eded396f1afa709e289b64b057817b5a0766",
+  "reference": "10526dcb2e4c6e3801a5c05a9144ff07ea3acdad5d10d295e4c84a11fae17806",
+  "depth": "3cbea6bdadc8fd72d116febb32cd891a475fd2fe28870f023a5841c8bc389ee2",
+  "weights": "2610f30fc0bbdd0d8b3e6bc1864a12c04b0365b9ef9dce5aa80778da0cd076c7",
+  "seed": 2718,
+  "steps": 36,
+  "base": 0.75,
+  "delta": 0.0,
+  "device": "NVIDIA RTX A6000",
+  "rgb": "0197e177eb448452cc634a983e7f77b4158e707fd6f3aebb3266d538992056a6",
+  "seconds": 14.638336271047592,
+  "forward_hooks": 0,
+  "residuals": []
+}

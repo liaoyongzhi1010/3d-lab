@@ -1,0 +1,13 @@
+{
+  "ID": "H02",
+  "split": "procedural",
+  "object": "pup",
+  "shape": [
+    "pup",
+    1,
+    18
+  ],
+  "input_sha": "9f2e1701f92cf3cb4cf8992d8519fc7b115aadffb5885f564f3a3f8e85711a1b",
+  "reference_sha": "84f5eaa417206bbc71c98c72952f9a1ed678df602b80855a3bf3780133711887",
+  "seed": 42
+}

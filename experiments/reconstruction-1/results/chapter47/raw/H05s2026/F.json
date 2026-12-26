@@ -1,0 +1,17 @@
+{
+  "case": "H05s2026",
+  "arm": "F",
+  "input": "e8f232f40c6d3dc7650933acf6e7cbbb6f0ed85bf0601b6c2928cc8dd770ad13",
+  "reference": "1a97582487ead3b518773e38035772fbe370bf3020afe4e8090369ae65d5e15c",
+  "depth": "ff485ece49879b19f53715695ce8ce6c59316c0b09bcd1f4295e6e6030a3ad75",
+  "weights": "c46bc7aa5983f3f87c58186f133a0c4ac5173cc16c191c92a6261a3302e8bb4c",
+  "seed": 2026,
+  "steps": 36,
+  "base": 0.75,
+  "delta": 0.0,
+  "device": "NVIDIA RTX A6000",
+  "rgb": "a38b04d1259744eededadc53b337644102b71fbbd05321ee9fece6483ae20c90",
+  "seconds": 14.858218990266323,
+  "forward_hooks": 0,
+  "residuals": []
+}

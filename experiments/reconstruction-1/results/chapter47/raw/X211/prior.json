@@ -1,0 +1,14 @@
+{
+  "area": [
+    6904,
+    3750,
+    6909,
+    6252,
+    6099,
+    6104
+  ],
+  "confidence": 0.5741936564445496,
+  "depth": "021884fb6c91f5661580d9dacc9db8a540704834746a95757833090686bb1e0e",
+  "g": "a43545dfebcceda4b30ff7f7f3f0bc2069434b400bb7aa87186192f2bdbd8fd4",
+  "weight": "faa9adb1e32a9e1da530a1c4162e0c5af083e9d2ad5d847b3bd488687cda43c0"
+}

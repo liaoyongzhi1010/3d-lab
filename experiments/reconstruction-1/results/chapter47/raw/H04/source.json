@@ -1,0 +1,13 @@
+{
+  "ID": "H04",
+  "split": "procedural",
+  "object": "robot",
+  "shape": [
+    "robot",
+    1,
+    45
+  ],
+  "input_sha": "d06c63b59aae306bef3da906ac53e6403aeb4990d6e927028ae7a00837f08c49",
+  "reference_sha": "f9d68c41743a20a59c406b2d499cbc6a38d4b6fbfc0ea74de82c03ef22040f5a",
+  "seed": 42
+}
