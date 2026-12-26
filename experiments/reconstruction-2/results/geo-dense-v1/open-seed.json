@@ -1,0 +1,34 @@
+{
+  "seconds": 0.4404238536953926,
+  "peak_alloc_MiB": 119.1904296875,
+  "peak_reserved_MiB": 128.0,
+  "case": "open",
+  "scene": "9e2a8cc5f32dd46b",
+  "rule": {
+    "frame": "last generated camera",
+    "scale_px": 0.85,
+    "opacity": 0.5,
+    "depth_ratio": 0.95,
+    "occlusion_ratio": 1.03,
+    "sample_stride": 1,
+    "initial_color": "video RGB",
+    "resample": false,
+    "prune": false
+  },
+  "frame": 46,
+  "old": 442368,
+  "new": 13346,
+  "total": 455714,
+  "candidates": 13579,
+  "rejected": 233,
+  "median_z": 6.1598968505859375,
+  "z_05_95": [
+    3.5978219509124756,
+    9.345949172973633
+  ],
+  "max_reprojection_px": 1.2458449487162682e-05,
+  "source_hidden": 76,
+  "outside_source": 13270,
+  "layers_sha256": "88cc25959399cb4e40bfd5caf3fb0a7cc4028d49ac41503edfed7288c61e03cf",
+  "seed_sha256": "dcb10b564183de89cebf8ef4b2723c2a57034bb9c5b92eb5321a97bd4b6fbcdc"
+}

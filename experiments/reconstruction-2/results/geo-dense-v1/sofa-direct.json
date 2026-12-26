@@ -1,0 +1,31 @@
+{
+  "mode": "direct",
+  "matched_schedule": true,
+  "n_changed_old_new": {
+    "xyz": [
+      322821,
+      0
+    ],
+    "rotation": [
+      324977,
+      0
+    ],
+    "scaling": [
+      317984,
+      0
+    ],
+    "opacity": [
+      322468,
+      0
+    ],
+    "features_dc": [
+      321976,
+      0
+    ],
+    "features_rest": [
+      321565,
+      0
+    ]
+  },
+  "sha256": "15979b7789cb1b304e2f48fa4f6dcd239d27954fd6b18c0c3fa10d5bec3f85af"
+}

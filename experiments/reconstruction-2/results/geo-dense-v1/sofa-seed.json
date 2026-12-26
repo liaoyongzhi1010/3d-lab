@@ -1,0 +1,34 @@
+{
+  "seconds": 0.44224177300930023,
+  "peak_alloc_MiB": 119.1904296875,
+  "peak_reserved_MiB": 128.0,
+  "case": "sofa",
+  "scene": "34b0658a5c200cdf",
+  "rule": {
+    "frame": "last generated camera",
+    "scale_px": 0.85,
+    "opacity": 0.5,
+    "depth_ratio": 0.95,
+    "occlusion_ratio": 1.03,
+    "sample_stride": 1,
+    "initial_color": "video RGB",
+    "resample": false,
+    "prune": false
+  },
+  "frame": 27,
+  "old": 442368,
+  "new": 13205,
+  "total": 455573,
+  "candidates": 13226,
+  "rejected": 21,
+  "median_z": 1.6368335485458374,
+  "z_05_95": [
+    1.2027003526687623,
+    2.989534139633178
+  ],
+  "max_reprojection_px": 1.975010185450987e-05,
+  "source_hidden": 13205,
+  "outside_source": 0,
+  "layers_sha256": "f66915ac741509075cc1cfb702c40d694d36c0fef210e9fe1d3314ea3fc5594e",
+  "seed_sha256": "ebbedd176475cdc402e81bef939e7c5953f9c9f62bde67b3a954b0f69ce8aa72"
+}
