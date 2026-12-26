@@ -1,0 +1,28 @@
+{
+  "case": "H19",
+  "arm": "Q",
+  "input": "33376430949a13023405ccc6a510b5ee9b4924a52e50d5122a8b2c648186026f",
+  "reference": "70496929283029580b7064da6feee8a26c59aecacbbcf32a88e4edcf56c7b285",
+  "depth": "7046745303f00e2b5bb5eb3e117ff7359ed4d4a703ac83411c422d13f6b6c062",
+  "weights": "1d03f35a5417ae292748a32b8fb41eec45d3501894347ed7b7db774f78434d92",
+  "seed": 42,
+  "steps": 36,
+  "base": 0.75,
+  "delta": 0.1,
+  "device": "NVIDIA RTX A6000",
+  "map": {
+    "edge_cells": 486,
+    "inside_cells": 853,
+    "edge_mean": 0.7995258569717407,
+    "inside_mean": 0.7082353830337524,
+    "minimum": 0.6699985861778259,
+    "maximum": 0.8488878011703491,
+    "mean": 0.748796284198761
+  },
+  "rgb": "71f06f8caaf41290e4b393d9f4d2454dda658da89538badc45cc0028e49858c3",
+  "seconds": 14.268705874681473,
+  "forward_hooks": 36,
+  "residuals": [
+    13
+  ]
+}

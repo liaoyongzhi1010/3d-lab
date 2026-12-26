@@ -1,0 +1,17 @@
+{
+  "case": "X214",
+  "arm": "U",
+  "input": "c9163dae6a976a237ac0e0bcc3cf435d6803166454116d2ee7407aab95fed0a0",
+  "reference": "ce6fb1e7241563550035f3f5124c666b88335318576ad2fdf69629280e2200af",
+  "depth": "1ec99427c04d91d8544c579cb6eb93c9020bda641d2b888eaa697ef417b1516c",
+  "weights": "3b937679ed26c1d9ed94dbefe70438fc696cab7695aa0fe0e92d43b5d6a1dfac",
+  "seed": 2026,
+  "steps": 36,
+  "base": 1.0,
+  "delta": 0.0,
+  "device": "NVIDIA RTX A6000",
+  "rgb": "b9e25ec8b5cffbd29836f334b4edb6835643c954cb3059d8e210623a499a0660",
+  "seconds": 6.812228441238403,
+  "forward_hooks": 0,
+  "residuals": []
+}
