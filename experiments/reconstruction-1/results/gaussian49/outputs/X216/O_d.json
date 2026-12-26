@@ -1,0 +1,28 @@
+{
+  "id": "X216",
+  "input": "7bf8a45ccaf86a569c62fa561a386fc2f64607aac862cb0052d8e1d278b2d11d",
+  "sha": "20edabd8a910c50432414cdb99c01cc537e02cb86a998b5a0f9e5771e205eeb5",
+  "orig": "85a9369388142054bc5f2302b7fd6597a96688d68bf8370e21000081715d11a7",
+  "field": "e5585b3d750ff8def84e2b11a75da9889060b37025e032ba34493f54a9b14873",
+  "patch": "b57c7906aa318904f3ad0e9d538ac1b0f374ca2163ac764df30a9c708a972225",
+  "total": 16384,
+  "affected": 3214,
+  "protected": 5043,
+  "strength": 0.9,
+  "attempts": [
+    [
+      0.9,
+      0.8968719244003296
+    ]
+  ],
+  "source_before": 0.8975403308868408,
+  "source_after": 0.8968719244003296,
+  "before": 0.01189428847283125,
+  "after": 0.011741414666175842,
+  "area": 12226,
+  "lost": 30,
+  "gained": 0,
+  "opacity_loss": 0.0034980932250618935,
+  "device": "NVIDIA RTX A6000",
+  "seconds": 0.07546652108430862
+}

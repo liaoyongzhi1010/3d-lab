@@ -1,0 +1,11 @@
+{
+  "arm": "O",
+  "seed": 2718,
+  "steps": 36,
+  "rgb": "c21757966c31e3b8b5f03083bc72f8d65c0d279e321679140df7cc20a4d4cdf8",
+  "depth": "9ee776f021a8a65152a6817dbc80acd7622c68e44f18f7b8fa45f45b0cdc1a89",
+  "repeat": false,
+  "base": 0.75,
+  "reference": "42db9ed054c058ce36c01c4c453fea87689744d479399d9f1fbb8aa67ae12d22",
+  "input": "d0c95fa22ff8903dc0f9de4d592f7441fd67c0047d08c79d59cc23e5d5248360"
+}

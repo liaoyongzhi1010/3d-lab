@@ -1,0 +1,24 @@
+# Publish only the named six-view conditions, outputs and metric records.
+!outputs/
+outputs/*
+!outputs/geometry.csv
+!outputs/*/
+outputs/*/*
+!outputs/*/risk.json
+!outputs/*/O.png
+!outputs/*/O.json
+!outputs/*/score_O.json
+!outputs/*/O_d.png
+!outputs/*/O_d.json
+!outputs/*/R.png
+!outputs/*/R.json
+!outputs/*/score_R.json
+!outputs/*/R_d.png
+!outputs/*/R_d.json
+!outputs/*/G.png
+!outputs/*/G.json
+!outputs/*/score_G.json
+!outputs/*/U.png
+!outputs/*/U.json
+!outputs/*/score_U.json
+!outputs/*/gate_values.json

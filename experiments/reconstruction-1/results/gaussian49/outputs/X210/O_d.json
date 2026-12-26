@@ -1,0 +1,28 @@
+{
+  "id": "X210",
+  "input": "f9bcf231b4663b02f0b846f8a271af4598afe722867bd010a7fc223d1f6f6085",
+  "sha": "4169c6fa2d1975e32e0780139be47162b9ca0f7c8ca9e7732dacfb16016c3f0c",
+  "orig": "0448aae9a99dcbd65fc4015d83bbc7a32f0e28a871f287349eb64030e57bd23d",
+  "field": "9a1c05a4510e916effe208d7c699f02780281a26d62a735e665cdf782815a59f",
+  "patch": "c861aba9bc1a0b26296ca94467fb8a964253999f2127f16ac4c52e03a7b2c98f",
+  "total": 16384,
+  "affected": 6114,
+  "protected": 4958,
+  "strength": 0.9,
+  "attempts": [
+    [
+      0.9,
+      0.9559290409088135
+    ]
+  ],
+  "source_before": 0.9564807415008545,
+  "source_after": 0.9559290409088135,
+  "before": 0.02969820611178875,
+  "after": 0.029353981837630272,
+  "area": 95628,
+  "lost": 144,
+  "gained": 0,
+  "opacity_loss": 0.009078044444322586,
+  "device": "NVIDIA RTX A6000",
+  "seconds": 0.09168239682912827
+}
