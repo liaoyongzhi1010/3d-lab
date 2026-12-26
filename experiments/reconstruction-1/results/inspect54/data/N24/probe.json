@@ -1,0 +1,25 @@
+{
+  "id": "N24",
+  "device": "NVIDIA RTX A6000",
+  "gs_hash": "faf75cd9650af9c79ccef725845a7ab96060e1c73ab23dd4e2fbcd0dccf1354d",
+  "raw_hash": "9ce8f41099df21247fa77dc3a8d82fb0bc522d124f1456ef143fb2a4acf13306",
+  "script": "e0cd02c88c407ddb5377ca8a7f8f06682f0fa8662d6a83eadfb9f1354b58d4c4",
+  "centers": 16384,
+  "alpha_maxdiff": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "depth_maxdiff": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "sha": "006cd896a2e8656fa03f7f29be5939be398994eb82cda5c1ceaeb85beb8f702c"
+}

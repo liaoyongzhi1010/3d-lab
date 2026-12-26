@@ -1,0 +1,25 @@
+<!doctype html><html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第三章 · 三种高斯信号与前景误填</title>
+<style>
+body{font:16px/1.68 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;color:#19354b;background:#f4f7fa;margin:3vw auto;padding:0 3vw;max-width:1450px}h1,h2{line-height:1.3}h1{font-size:clamp(1.6rem,3.1vw,2.8rem);margin:16px 0}small{letter-spacing:.12em;color:#006b68}h2{margin:4px 0 10px;font-size:1.3rem}p{max-width:66em}a{color:#006463}nav{display:flex;flex-wrap:wrap;gap:8px}nav a{background:#e2f1ef;padding:5px 12px;border-radius:5px;text-decoration:none}a:hover{text-decoration:underline}section{margin:24px 0;padding:2vw;background:white;border:1px solid #dbe4ea;border-radius:14px}img{width:100%;display:block;margin:16px auto;cursor:zoom-in}
+</style><body><header><small>第三章　/　TGS 几何先验　/　仅做识别</small>
+<h1>哪些被填住的空隙能从高斯场看出来？</h1>
+<p>局部几何形态能找到部分椅背空隙，但对灯头和五齿工具的区分能力接近随机。三例框内平均 F1 为高斯尺度 0.168、深度方差 0.199、局部形态 0.282。所有图片均来自未校正的高斯场。点击图片可放大。</p>
+<nav><a href="#cases">原三例</a><a href="#hits">命中与误报</a><a href="#examples">补充正例</a><a href="#other">全部补充样本</a><a href="README.md">方法与复核</a><a href="summary.csv">原三例汇总</a><a href="views.csv">逐视角数据</a></nav></header>
+<section id="cases"><h2>01　同一视角对照 GT</h2><p>红框为预先选定的观察区。GT 对照误填指 TGS 把真实背景渲染成前景的区域。每个信号分别取整张图预测前景得分最高的 20%。下方链接查看所有红框。</p><a href="figures/comparison.png"><img src="figures/comparison.png" alt="01　同一视角对照 GT"></a><nav><a href="figures/X082-boxes.png">X082 六柱椅背</a>
+<a href="figures/N10-boxes.png">N10 五灯支架</a>
+<a href="figures/N24-boxes.png">N24 五齿工具</a></nav></section>
+<section id="hits"><h2>02　报警是否落在误填位置？</h2><p>五齿工具的齿间空隙几乎都被填住。局部形态在框内精确率 44.8%，而实际误填本就占 44.0%。下方链接查看各物体全部六视角。</p><a href="figures/hits.png"><img src="figures/hits.png" alt="02　报警是否落在误填位置？"></a><nav><a href="figures/X082.png">X082 六柱椅背</a>
+<a href="figures/N10.png">N10 五灯支架</a>
+<a href="figures/N24.png">N24 五齿工具</a></nav></section>
+<section id="examples"><h2>03　补充案例中较清楚的两个局部</h2><p>举臂玩偶四个观察区合计精确率 52.2%、召回率 53.4%。四柱椅背召回率 58.2%，精确率只有 24.4%。这两例按检查结果挑选，仅用于展示。</p><a href="figures/examples.png"><img src="figures/examples.png" alt="03　补充案例中较清楚的两个局部"></a><nav><a href="figures/H13-boxes.png">H13 举臂玩偶</a>
+<a href="figures/X080-boxes.png">X080 四柱椅背</a></nav></section>
+<section id="other"><h2>04　补充七例</h2><p>上一批冲突清单的其余七例均使用相同检测规则。只有同视角 GT 前景掩码参与评估。</p><a href="figures/extra.png"><img src="figures/extra.png" alt="04　补充七例"></a><nav><a href="figures/H05-boxes.png">H05 举手玩偶</a>
+<a href="figures/X214-boxes.png">X214 玩具马</a>
+<a href="figures/H19-boxes.png">H19 背面生眼</a>
+<a href="figures/X080-boxes.png">X080 四柱椅背</a>
+<a href="figures/X106-boxes.png">X106 球头立柱</a>
+<a href="figures/N18-boxes.png">N18 七柱长椅</a>
+<a href="figures/H13-boxes.png">H13 举臂玩偶</a></nav></section>
+<nav><a href="extra_summary.csv">补充组汇总</a><a href="extra_views.csv">补充组逐视角数据</a><a href="probe.py">信号计算</a><a href="read.cjs">前景排序</a><a href="measure.cjs">评分</a><a href="#">返回顶部</a></nav></body></html>

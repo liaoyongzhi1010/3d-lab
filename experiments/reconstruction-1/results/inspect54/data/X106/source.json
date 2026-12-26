@@ -1,0 +1,9 @@
+{
+  "id": "X106",
+  "truth": "mask only",
+  "gt_mask_hash": "8f8ffc3783d5aef7e757deb500fe0afec59ed7fb401c7af748d63a5c650dfac1",
+  "input": "0bc9ddf34b57e6beeeda2f0f0ecc6b8a10a5dbf82059620d1367a0825026105d",
+  "sha_archive": "d1a320bfd0898ced200a8bb0c0c01b99d364b1660fcee3d763122771ed858587",
+  "sha_raw": "6a7499e2714a928ce91c36b197576be3b4329252247675084f4a26205efa5229",
+  "sha_gs": "2e47142cb58ab719a149c3fa068e97b9317364e48ee4970aeb2f705de833aa27"
+}

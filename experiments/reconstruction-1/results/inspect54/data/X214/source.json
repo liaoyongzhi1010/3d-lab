@@ -1,0 +1,9 @@
+{
+  "id": "X214",
+  "truth": "mask only",
+  "gt_mask_hash": "658fb8f6d389bb389a7e62d3eaf4b295a60224ccc54650e60621a71b7221a5f5",
+  "input": "c9163dae6a976a237ac0e0bcc3cf435d6803166454116d2ee7407aab95fed0a0",
+  "sha_archive": "d51ccc511b39ebbfeb5e0b94db5fda8b5273f2af9e04b3f56c3ca86317d1fd93",
+  "sha_raw": "3b937679ed26c1d9ed94dbefe70438fc696cab7695aa0fe0e92d43b5d6a1dfac",
+  "sha_gs": "61d53a30484df181e30f12cf09f89d605d8e5bba6de9c7af24f5aac364139244"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "H05",
+  "truth": "mask only",
+  "gt_mask_hash": "0ef63e7348ed6a969bb85c1eea97a4a35d68e11159eec0542b893a583ad383e1",
+  "input": "e8f232f40c6d3dc7650933acf6e7cbbb6f0ed85bf0601b6c2928cc8dd770ad13",
+  "sha_archive": "1bded780884ac96ae819863e6554c0668200eaeec7967411190fc3b6a7646055",
+  "sha_raw": "c46bc7aa5983f3f87c58186f133a0c4ac5173cc16c191c92a6261a3302e8bb4c",
+  "sha_gs": "37906d8f768a8f6ae78249b0695c0b347fb0ccb1f18e29ee9740fd66b460861a"
+}

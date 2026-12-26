@@ -1,0 +1,25 @@
+{
+  "id": "H13",
+  "device": "NVIDIA RTX A6000",
+  "gs_hash": "3360b2ebc06b7558f1ab3a6f998ba751ba24e192ed21704c88087a09ada04946",
+  "raw_hash": "bec110e4acb2526738dc2f4911989a3f33b83b454efabb639b5cacca7cbfb59b",
+  "script": "e0cd02c88c407ddb5377ca8a7f8f06682f0fa8662d6a83eadfb9f1354b58d4c4",
+  "centers": 16384,
+  "alpha_maxdiff": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "depth_maxdiff": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "sha": "ee0318866e04d60b7fff083638ae1b84440a6d333a1f8e1ec0fe3df2eafa894b"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "H13",
+  "truth": "mask only",
+  "gt_mask_hash": "1738acbe7d791ce05111f4649887901703d5362e2fa0f49da20acf69052d80e0",
+  "input": "43f170857799dbdeffb783f9f7c1e4bae3a2dd115723a97b5550e603a7904a8f",
+  "sha_archive": "981e3d82741c2de3dcf0f2cf95b2bc51e0435a710e8ed36973e62abfe6bf1321",
+  "sha_raw": "bec110e4acb2526738dc2f4911989a3f33b83b454efabb639b5cacca7cbfb59b",
+  "sha_gs": "3360b2ebc06b7558f1ab3a6f998ba751ba24e192ed21704c88087a09ada04946"
+}

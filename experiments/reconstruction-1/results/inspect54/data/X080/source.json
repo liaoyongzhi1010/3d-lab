@@ -1,0 +1,9 @@
+{
+  "id": "X080",
+  "truth": "mask only",
+  "gt_mask_hash": "e56bceef083f11b3cfb642abfd3e5f012c34ebb36e44ddd892619088b6248f86",
+  "input": "fdd3606be0516ac790aea35381e0caffcd2da2b11d500f7c0bc9bfad93d0241c",
+  "sha_archive": "617b6d0d77399caeb11be89f91c8053c83ee7aeda99ac09f2aacb3483a1c8e31",
+  "sha_raw": "893b48e42dad0a6d68a671550894102f1a028be1338899d2ba1e9e01d051823e",
+  "sha_gs": "613fb21e7b0c33fcd2e572521713bcf6e05761b83a47447e123342e5fb0408f3"
+}

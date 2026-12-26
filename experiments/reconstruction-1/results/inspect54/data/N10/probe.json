@@ -1,0 +1,25 @@
+{
+  "id": "N10",
+  "device": "NVIDIA RTX A6000",
+  "gs_hash": "a11adb4367cfefd460bcfb85d549023cc3f3a6676849521133bc55894cfee783",
+  "raw_hash": "1c8640169db7642990c35c5155185b0f413bd1615fb2ec34d0a9f1fc30d09f2e",
+  "script": "e0cd02c88c407ddb5377ca8a7f8f06682f0fa8662d6a83eadfb9f1354b58d4c4",
+  "centers": 16384,
+  "alpha_maxdiff": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "depth_maxdiff": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "sha": "977703a061f2f01876a8037937f9a66e398448b27c9dfee9fd5d925f829c26dd"
+}
