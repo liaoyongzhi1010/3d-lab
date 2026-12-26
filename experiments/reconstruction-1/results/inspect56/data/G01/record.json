@@ -1,0 +1,14 @@
+{
+  "id": "G01",
+  "device": "NVIDIA RTX A6000",
+  "split": "test",
+  "input": "6ec22b80868fe419fc5e0ff4d03d450897ade8980a55e44a2d20cd9e337a9c74",
+  "gs": "c20c009500eec7d92af5d4bd8bdc785366b1bb337e9d223b2600a8758467a04c",
+  "signals": "93e10fa1784b45873e7eabebb32f186a88579267f0f16125036f03503ad8ff0a",
+  "gap_pixels": 22930,
+  "centers": 23,
+  "evidence": 0,
+  "depth_error": 0.0,
+  "script": "f95caf12b1a43e817fcc170bf3a13b8baf5fe0ae35d76b6e8bc3864d261b493a",
+  "archive": "43d5a40b71fd378adf4d4a4fdfe66a3d4f52922ed2fe7ea41b03750ba8275c1f"
+}

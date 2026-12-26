@@ -1,0 +1,14 @@
+{
+  "id": "X082",
+  "device": "NVIDIA RTX A6000",
+  "split": "dev",
+  "input": "90b74002335989d7e4d45900459c6869f303d92ae56d302edf9239b59863bd8f",
+  "gs": "63239372b4089fc13305edc859dc309c15aaa6919aa37d5ad5b77a9d64614a7f",
+  "signals": "2d26f4f212b6029b061d3035de4046a453647eb6a543397b937daf37eb5d0387",
+  "gap_pixels": 10405,
+  "centers": 0,
+  "evidence": 0,
+  "depth_error": 0.0,
+  "script": "f95caf12b1a43e817fcc170bf3a13b8baf5fe0ae35d76b6e8bc3864d261b493a",
+  "archive": "737195b4f1839e2c73d1b09c0786c09d525ce754b819b4fac858019d34484966"
+}

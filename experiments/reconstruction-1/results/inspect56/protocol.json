@@ -1,0 +1,10 @@
+{
+  "previous": "inspect55",
+  "dev": 5,
+  "paired_test": 30,
+  "group": "Use the identical frozen views, prior bridge targets, masks and clear subset. No sample or region reselection.",
+  "input": "Unmodified 640x640 RGBA input alpha > 127, source camera radius 2 fov 47.1. Background must have foreground on both sides on its row OR column. Suppress pixels within 2 source pixels of foreground. No RGB thresholds or GT in inference.",
+  "propagation": "Mark Gaussian centers projecting into these input gaps. Alpha-composite their flags in the six cameras. Divide by total opacity. Use a strict majority >0.5 of pixel contribution for input evidence.",
+  "comparison": "A: thickness top 20% per view, B: input evidence alone at natural coverage (no padding), C: evidence first then thickness as a tiebreaker within each group, same number of flagged pixels as A. Primary comparison C vs A. No fitting.",
+  "metrics": "Primary: six-view aggregated bridge recall, macro-average across 14 previously fixed clear inputs. Report number improved, ties, worsened, >50% recall, synthetic vs scans. Retain all 30 for global false foreground precision, recall and F1. Audit evidence-only coverage. Dev listed separately. Same-batch paired reanalysis, not new held-out validation."
+}

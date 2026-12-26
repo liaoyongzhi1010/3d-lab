@@ -1,0 +1,4 @@
+{
+  "status": "Additional exploratory check after weak silhouette detection. Same 35 inputs, no use of GT.",
+  "method": "Use the 3x3 Sobel magnitude on grayscale RGB divided by 4 and clipped to [0,1] in foreground interiors only. Sample at projected surface positions. Add to within-view thickness percentile. No silhouette-gap bonus. Top 20% per view."
+}

@@ -1,0 +1,4 @@
+{
+  "stage": "exploratory after observing failure of Gaussian-center evidence; same data",
+  "change": "Use rendered TGS camera Z at pixel centers instead of Gaussian centers. Project each point into the same input gap mask. Check original 20% thickness results, natural coverage, and gap-priority same-budget results. Keep all subjects, GT and previous metrics. No corrections."
+}

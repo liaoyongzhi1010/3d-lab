@@ -1,0 +1,52 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>输入图对粘连识别的影响 · 第三章</title>
+<style>body{margin:32px auto;padding:0 3vw;max-width:1500px;font:16px/1.64 -apple-system,"PingFang SC",sans-serif;background:#f4f7fa;color:#19344a}h1{font-size:clamp(25px,3vw,40px);line-height:1.3;margin:12px 0}h2{font-size:21px;margin:8px 0 14px}h3{font-size:17px}small{letter-spacing:2px;color:#157467}p{max-width:68em}a{color:#096358}nav,.list{display:flex;flex-wrap:wrap;gap:9px}nav a,.list a{background:#dfeeed;padding:7px 13px;text-decoration:none;border-radius:5px}a:hover{text-decoration:underline}section{margin:22px 0;padding:1.6vw;background:#fff;border:1px solid #d6e4ec;border-radius:13px}img{display:block;margin:auto;max-width:100%;cursor:zoom-in}.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}.list a{font-size:15px;background:#eff4f8;color:#355573}.list b{color:#005f55}</style><body>
+<small>第三章　/　原始 TGS 几何　/　仅检测</small>
+<h1>输入图能揭示哪些错误连接？</h1>
+<p>14 个明显粘连输入中，表面点投影让 5 个提高、1 个持平、8 个下降。平均检出率从 29.62% 到 30.13%。下方局部图为事后选择，点击图片可放大。每个输入的六视角均已保留。</p>
+<nav><a href="#where">投影位置</a><a href="#gained">局部改善</a><a href="#limits">换角度复查</a><a href="#color">明暗边缘</a><a href="#stability">全部 14 例</a><a href="#all">35 组六视角</a><a href="README.md">方法与参考</a><a href="summary.csv">分组汇总</a><a href="cases.csv">逐例数据</a><a href="views.csv">逐视角数据</a><a href="projection_audit.csv">投影计数</a></nav>
+<section id="where"><h2>01　按 TGS 深度投回原图，错误像素落在哪里？</h2><a href="figures/where.png"><img alt="01　按 TGS 深度投回原图，错误像素落在哪里？" src="figures/where.png" loading="lazy"></a></section>
+<section id="gained"><h2>02　四柱长椅、家具组和直升机的改善视角</h2><a href="figures/gained.png"><img alt="02　四柱长椅、家具组和直升机的改善视角" src="figures/gained.png" loading="lazy"></a></section>
+<section id="limits"><h2>03　同三件物体换个视角，仍有大块漏检</h2><a href="figures/limits.png"><img alt="03　同三件物体换个视角，仍有大块漏检" src="figures/limits.png" loading="lazy"></a></section>
+<section id="familiar"><h2>04　复查上次的长椅与玩偶</h2><a href="figures/familiar.png"><img alt="04　复查上次的长椅与玩偶" src="figures/familiar.png" loading="lazy"></a></section>
+<section id="color"><h2>05　只增加明暗边缘，与局部厚度对照</h2><a href="figures/color.png"><img alt="05　只增加明暗边缘，与局部厚度对照" src="figures/color.png" loading="lazy"></a></section>
+<section id="stability"><h2>06　明显粘连组的 14 个输入</h2><a href="figures/stability.png"><img alt="06　明显粘连组的 14 个输入" src="figures/stability.png" loading="lazy"></a></section>
+<section id="all"><h2>07　完整六视角</h2><p>每行数字为六视角粘连核心召回率，依次是仅厚度 → 厚度加表面空隙 / 厚度加明暗边缘。横线表示没有合格的粘连核心。点击名称打开对应的全图。</p>
+<h3>明显组 · 14 例</h3><div class="list"><a href="figures/H20.png"><b>H20　侧伸手玩偶</b><br>44.4% → 42.7%　/　42.9%</a>
+<a href="figures/N01.png"><b>N01　球头支架</b><br>35.4% → 35.2%　/　35.6%</a>
+<a href="figures/N05.png"><b>N05　梳齿架</b><br>17.7% → 17.7%　/　17.9%</a>
+<a href="figures/N25.png"><b>N25　五柱长椅</b><br>70.3% → 69.8%　/　71.0%</a>
+<a href="figures/N30.png"><b>N30　六灯支架</b><br>27.2% → 24.1%　/　27.7%</a>
+<a href="figures/G01.png"><b>G01　三轮车</b><br>15.8% → 16.1%　/　15.8%</a>
+<a href="figures/G02.png"><b>G02　挖掘机</b><br>15.1% → 14.8%　/　16.4%</a>
+<a href="figures/G05.png"><b>G05　家具组</b><br>11.8% → 17.4%　/　12.5%</a>
+<a href="figures/G06.png"><b>G06　仙人掌</b><br>25.9% → 26.0%　/　26.4%</a>
+<a href="figures/G07.png"><b>G07　玩具小狗</b><br>8.8% → 9.4%　/　9.2%</a>
+<a href="figures/G09.png"><b>G09　拼装机器人</b><br>29.7% → 28.8%　/　28.8%</a>
+<a href="figures/G10.png"><b>G10　花园秋千</b><br>20.6% → 18.4%　/　18.8%</a>
+<a href="figures/G11.png"><b>G11　直升机</b><br>4.2% → 13.7%　/　3.8%</a>
+<a href="figures/G12.png"><b>G12　四腿桌</b><br>87.8% → 87.6%　/　87.6%</a></div>
+<h3>其他测试输入 · 16 例</h3><div class="list"><a href="figures/H03.png"><b>H03　树形架</b><br>0.0% → 0.0%　/　0.0%</a>
+<a href="figures/H07.png"><b>H07　小狗</b><br>— → —　/　—</a>
+<a href="figures/H08.png"><b>H08　挥手玩偶</b><br>71.6% → 71.6%　/　71.6%</a>
+<a href="figures/H11.png"><b>H11　机器人</b><br>68.5% → 68.5%　/　68.5%</a>
+<a href="figures/H12.png"><b>H12　正面玩偶</b><br>35.2% → 33.2%　/　35.9%</a>
+<a href="figures/H16.png"><b>H16　伸手玩偶</b><br>46.2% → 46.2%　/　45.3%</a>
+<a href="figures/H17.png"><b>H17　举臂玩偶</b><br>63.5% → 63.2%　/　62.2%</a>
+<a href="figures/N02.png"><b>N02　四齿工具</b><br>— → —　/　—</a>
+<a href="figures/N03.png"><b>N03　四灯支架</b><br>100.0% → 100.0%　/　100.0%</a>
+<a href="figures/N07.png"><b>N07　四柱长椅</b><br>32.4% → 39.3%　/　31.9%</a>
+<a href="figures/N09.png"><b>N09　三脚凳</b><br>— → —　/　—</a>
+<a href="figures/G03.png"><b>G03　提篮</b><br>— → —　/　—</a>
+<a href="figures/G04.png"><b>G04　木制玩具</b><br>— → —　/　—</a>
+<a href="figures/G08.png"><b>G08　玩具秋千</b><br>— → —　/　—</a>
+<a href="figures/G13.png"><b>G13　双头龙</b><br>— → —　/　—</a>
+<a href="figures/G14.png"><b>G14　剪刀</b><br>87.4% → 87.4%　/　75.4%</a></div>
+<h3>开发复查 · 5 例</h3><div class="list"><a href="figures/X082.png"><b>X082　六柱椅背</b><br>68.7% → 67.6%　/　70.2%</a>
+<a href="figures/N10.png"><b>N10　五灯支架</b><br>34.0% → 30.7%　/　34.8%</a>
+<a href="figures/N24.png"><b>N24　五齿工具</b><br>34.6% → 34.6%　/　35.6%</a>
+<a href="figures/H13.png"><b>H13　举臂玩偶</b><br>74.5% → 72.3%　/　72.0%</a>
+<a href="figures/X080.png"><b>X080　四柱椅背</b><br>100.0% → 100.0%　/　100.0%</a></div></section>
+<section id="overview"><h2>08　完整视角和未经 GT 着色的原始报警</h2><a href="figures/overview.png"><img alt="08　完整视角和未经 GT 着色的原始报警" src="figures/overview.png" loading="lazy"></a></section>
+<section id="center"><h2>09　先检查高斯中心时，报警很少</h2><a href="figures/center.png"><img alt="09　先检查高斯中心时，报警很少" src="figures/center.png" loading="lazy"></a></section>
+<nav><a href="#">回顶部</a><a href="input_gap.py">原图空隙与中心投影</a><a href="surface.py">表面投影</a><a href="edge.py">亮度梯度</a><a href="score.cjs">评分</a></nav></body></html>
