@@ -89,7 +89,7 @@ def validate(b,d,a,gen,held,steps):
     return seq
 
 
-def fit(n,g,mode=None,insert=False,method=None):
+def fit(n,g,mode=None,insert=False,method=None,video_loss=None):
     k,b,d,a,gen,held=paths(n)
     o=R/k
     out=o/g
@@ -119,7 +119,7 @@ def fit(n,g,mode=None,insert=False,method=None):
             pc=decode(raw)
             main=residual(render(pc,K[0],T[0]),src).mean()
             pred=render(pc,K[i],T[i])
-            aux=residual(pred,targets[i]).mean()
+            aux=(video_loss or residual)(pred,targets[i]).mean()
             loss=main+.5*aux
             assert torch.isfinite(loss)
             loss.backward()
