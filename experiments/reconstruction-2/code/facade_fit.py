@@ -1,0 +1,156 @@
+"""Single-video optimisation. No evaluation photographs. Fixed cameras, seed and frame order."""
+import cv2,sys,json,hashlib,csv
+from pathlib import Path
+import numpy as np
+from facade_data import paths,tracks,reports
+from structure_fit import torch,rgb,settings,decode,residual,save,render,start,report,image
+from structure_front import old_depth
+cv2.setNumThreads(2)
+def blur(x,s):return cv2.GaussianBlur(x,(0,0),s)
+def plan(n):
+    k,b,d,a,gen,held=paths(n)
+    v=json.loads((b/"video/complete.json").read_text())
+    cams=np.load(b/"video/cameras.npz")
+    files=[b/"source.png"]+[b/"A"/f"{i:02}.png" for i in gen[1:]]
+    assert hashlib.sha256(b"".join(f.read_bytes() for f in files)).hexdigest()==v["sha256_inputs"]
+    assert v["scene"]==k and v["seed"]==123 and cams["indices"].tolist()==gen
+    assert all(np.array_equal(cams[key],a[key][gen]) for key in ("K","T","timestamps"))
+    rng=np.random.default_rng(123)
+    return np.concatenate([rng.permutation(gen[1:]) for _ in range(5)]).tolist()
+
+def guides(n):
+    k,b,d,a,gen,held=paths(n)
+    plan(n)
+    yy,xx=np.mgrid[:320,:512].astype("f")
+    grid=np.dstack([xx,yy])
+    def flow(a,b):
+        gray=lambda x:cv2.cvtColor(np.uint8(255*x),cv2.COLOR_RGB2GRAY)
+        return cv2.calcOpticalFlowFarneback(gray(a),gray(b),None,.5,4,17,4,7,1.5,0)
+    def match(v,u):
+        f=flow(v,u)
+        q=grid+f
+        warp=lambda x:cv2.remap(x,q,None,cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE)
+        err=np.linalg.norm(f+warp(flow(u,v)),axis=2)
+        diff=blur(abs(v-warp(u)).mean(2),2)
+        return np.exp(-(err/2)**2-(diff/.09)**2)*((q[...,0]>=0)&(q[...,0]<511)&(q[...,1]>=0)&(q[...,1]<319))
+    for j,i in enumerate(gen[1:],1):
+        fn=f"{i:02}.png"
+        v=rgb(b/"video"/fn)
+        other=[rgb(b/"video"/f"{gen[t]:02}.png") for t in (j-1,j+1) if 0<t<len(gen)]
+        w=np.mean([match(v,u) for u in other],axis=0)
+        np.save(d/f"conf{i:02}.npy",w.astype("f"))
+    print(k,"flow maps ready",flush=True)
+
+def target(b,d,i,g):
+    fn=f"{i:02}.png"
+    v=rgb(b/"video"/fn)
+    if g in ("B","Raw"):return v
+    A=rgb(b/"A"/fn)
+    with np.load(d/f"{i:02}.npz") as masks:
+        new=masks["new"]
+        visible=masks["visible"]
+    c=np.load(d/f"conf{i:02}.npy")
+    # Correct global exposure and attenuate local low-frequency drift.
+    delta=v-A
+    bias=np.median(delta[visible],axis=0)
+    low=blur(delta,7)
+    high=delta-low
+    mag=abs(low-bias).mean(2,keepdims=True)
+    limit=np.exp(-(mag/.11)**2)
+    trusted=A+.90*high+limit*low
+    gate=blur(new.astype("f"),2)[...,None]
+    cf=c[...,None]
+    if g in ("Guard","Fix"):
+        t=A+(.35+.55*cf)*high+(.20+.8*cf)*limit*(low-bias)
+    elif g=="Mix":
+        t=A+(.5+.45*cf)*high+(.28+.6*cf)*(low-bias)
+    elif g=="Calm":
+        t=A+(.25+.34*cf)*high+.48*limit*(low-bias)
+    else:raise ValueError(g)
+    return np.clip((1-gate)*trusted+gate*t,0,1).astype("f")
+
+def seed(pc,b,d,a,i,g,color):
+    K,T=a["K"][i],a["T"][i]
+    z0=np.load(b/"depth_layers.npy")[0]
+    depth=old_depth(pc,K,T)
+    mask=np.load(d/f"{i:02}.npz")["new"]
+    y,x=np.where(mask)
+    if not len(y):return 0
+    ray=np.stack([x+.5,y+.5,np.ones(len(x))],1)@np.linalg.inv(K).T
+    init=depth[y,x]
+    Z=np.where(init>.12,init,np.median(z0))
+    ok=np.zeros(len(Z),bool)
+    xyz=np.zeros((len(Z),3))
+    z=np.zeros(len(Z))
+    for r in (.92,.99,.83,1.05,.73,1.2,.60,1.5):
+        u=Z*r
+        q=(ray*u[:,None]-T[:3,3])@T[:3,:3]
+        proj=q@a["K"][0].T
+        X,Y=(proj[:,:2]/np.maximum(proj[:,2:],.001)).T
+        off=(X<-2)|(X>514)|(Y<-2)|(Y>322)
+        occluded=q[:,2]>1.05*z0[np.floor(Y).astype(int).clip(0,319),np.floor(X).astype(int).clip(0,511)]
+        choose=(~ok)&(off|occluded)&(q[:,2]>.08)&(u>.06)
+        xyz[choose]=q[choose]
+        z[choose]=u[choose]
+        ok|=choose
+    N=int(ok.sum())
+    y,x,z=y[ok],x[ok],z[ok]
+    cf=np.load(d/f"conf{i:02}.npy")[y,x]
+    alpha=.12+.46*cf
+    if g=="Raw":alpha[:]=.64
+    size=.68*z/np.sqrt(K[0,0]*K[1,1])
+    extra=dict(xyz=xyz[ok],opacity=alpha[:,None],scaling=np.repeat(size[:,None],3,axis=1),
+        rotation=np.tile([1.,0,0,0],(N,1)),features_dc=((color[y,x]-.5)/.28209479177387814)[:,None,:],features_rest=np.zeros((N,3,3)))
+    for key,val in pc.items():
+        pc[key]=torch.cat([val,torch.as_tensor(extra[key],device=val.device,dtype=val.dtype)],dim=0)
+    np.savez_compressed(d/g/"placed.npz",x=x,y=y,z=z)
+    return N
+
+def fit(n,g):
+    k,b,d,a,gen,held=paths(n)
+    dest=d/g
+    dest.mkdir(exist_ok=True)
+    if (dest/"stats.json").exists():return
+    seq=plan(n)
+    K,T=a["K"],a["T"]
+    torch.cuda.empty_cache()
+    t=start(g,12000)
+    pc=torch.load(b/"layers.pt",weights_only=True,map_location="cuda")
+    colors={i:target(b,d,i,g) for i in gen[1:]}
+    added=0 if g in ("B","Fix") else seed(pc,b,d,a,gen[-1],g,colors[gen[-1]])
+    pc["opacity"]=torch.logit(pc["opacity"],eps=1e-6)
+    pc["scaling"]=pc["scaling"].clamp_min(1e-8).log()
+    opt=torch.optim.Adam([dict(params=[x.requires_grad_(True)],lr=settings["lr"][key]) for key,x in pc.items()],eps=1e-8)
+    src=image(b/"source.png")
+    colors={i:torch.from_numpy(x).cuda().permute(2,0,1) for i,x in colors.items()}
+    with (dest/"trace.csv").open("w") as fd:
+        print("step,frame,source,aux",file=fd)
+        for step,i in enumerate(seq,1):
+            opt.zero_grad(set_to_none=True)
+            p=decode(pc)
+            main=residual(render(p,K[0],T[0]),src).mean()
+            pred=render(p,K[i],T[i])
+            aux=residual(pred,colors[i]).mean()
+            loss=main+.5*aux
+            assert torch.isfinite(loss)
+            loss.backward()
+            opt.step()
+            print(step,i,main.item(),aux.item(),sep=",",file=fd)
+    with torch.no_grad():
+        p=decode(pc)
+        assert all(torch.isfinite(x).all() for x in p.values())
+        for i in gen:save(render(p,K[i],T[i]),dest/f"{i:02}.png")
+        torch.save({key:x.cpu() for key,x in p.items()},dest/"final.pt")
+    report(t,dest/"stats.json",scene=k,group=g,steps=len(seq),added=added,sha=hashlib.sha256(Path(__file__).read_bytes()).hexdigest())
+
+@torch.no_grad()
+def export(n,g):
+    k,b,d,a,gen,held=paths(n)
+    pc=torch.load(d/g/"final.pt",weights_only=True,map_location="cuda")
+    for i in held:save(render(pc,a["K"][i],a["T"][i]),d/g/f"{i:02}.png")
+
+if __name__=="__main__":
+    for n in map(int,sys.argv[2].split(",")):
+        if sys.argv[1]=="flow":guides(n)
+        else:
+            for g in sys.argv[3:]:{"fit":fit,"export":export}[sys.argv[1]](n,g)
