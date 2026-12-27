@@ -1,5 +1,6 @@
 """Offline only. Never import this file from training."""
 from facade_data import paths,tracks,entries,name,reports,root,p
+import facade_data as data
 from region500_metrics import read,tensor,dump,avg,cuts,load,torch,lpips,structural_similarity
 from region500_panels import image,canvas,RED,TEAL
 from wide15_eval import regions
@@ -12,6 +13,7 @@ indices=list(map(int,os.environ.get("INDICES","0,1,2").split(",")))
 ref=root/"data/evaluation"/name
 
 def references(part):
+    data.active=lambda:indices
     for n,k,j,e in entries():
         if n not in indices:continue
         _,b,d,a,gen,held=paths(n)
@@ -27,6 +29,7 @@ def path(n,g,i):
     if g=="src":return b/"source.png"
     if g=="depth":return b/"front.png"
     if g=="GT":return ref/k/f"{i:02}.png" if i else b/"source.png"
+    if g=="PC":return b.parent.with_name(name+"-frontpoints-v1")/k/"video"/f"{i:02}.png"
     if g in ["A","video"]:return b/g/f"{i:02}.png"
     return d/g/f"{i:02}.png"
 
@@ -43,7 +46,7 @@ def score(tag,groups):
             gt=read(path(n,"GT",i))
             masks=regions(d,i)
             for g in groups:
-                if g=="video" and (i==0 or i in held):continue
+                if g in ("video","PC") and (i==0 or i in held):continue
                 im=read(path(n,g,i))
                 x,y=tensor(im).to(dev),tensor(gt).to(dev)
                 dist=net(x,y).item()
@@ -66,7 +69,7 @@ def score(tag,groups):
 
 def panel(tag,groups):
     thumb=tag.endswith("init")
-    labels=dict(src="输入首帧",depth="首层深度",A="Flash3D",video="生成视频",B="视频等权",GT="同机位实拍")
+    labels=dict(src="输入首帧",depth="首层深度",A="Flash3D",video="生成视频",PC="点云条件视频",B="视频等权",GT="同机位实拍")
     heldout=tag.startswith("held")
     if heldout:labels[groups[-2]]="本轮优化"
     step=252 if thumb else 302

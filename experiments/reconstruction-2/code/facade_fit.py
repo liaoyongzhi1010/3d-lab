@@ -66,6 +66,31 @@ def target(b,d,i,g):
         t=A+(.5+.45*cf)*high+(.28+.6*cf)*(low-bias)
     elif g=="Calm":
         t=A+(.25+.34*cf)*high+.48*limit*(low-bias)
+    elif g in ("Edge","Prior","Strip","Soft","Tone"):
+        # When the generated region is a flat black occluder the optical flow
+        # can be perfectly self-consistent. Reject it using the visible rows.
+        prior=visible.astype("f")
+        count=blur(prior.mean(1),4).reshape(-1,1,1)
+        row=blur((A*prior[...,None]).mean(1),4).reshape(-1,1,3)/np.maximum(count,.001)
+        lum=blur(v.mean(2),6)[...,None]
+        dark=(lum<.048)&(row.mean(2,keepdims=True)>.14)
+        color=low-bias
+        compatible=np.exp(-np.square(mag/.14))*(~dark)
+        texture=(.20+.80*cf)*np.sqrt(compatible)
+        # Preserve the initial scene away from holes and at their boundaries.
+        trusted=A
+        scale=.55 if g=="Edge" else .25
+        t=A+scale*texture*high+.62*compatible*color
+        if g in ["Strip","Soft","Tone"]:
+            gap=(row-A)
+            extent=cv2.distanceTransform(new.astype("uint8"),cv2.DIST_L2,5)
+            weight=(1-np.exp(-extent/28))[...,None]
+            weight*=np.clip(count/.2,0,1)
+            gain={"Strip":.62,"Soft":.30,"Tone":.50}[g]
+            t+=gain*weight*gap*(1-compatible*.75)
+        if g=="Tone":
+            trusted=A+.45*limit*(v-A)
+            t+=.23*texture*high
     else:raise ValueError(g)
     return np.clip((1-gate)*trusted+gate*t,0,1).astype("f")
 
@@ -98,6 +123,7 @@ def seed(pc,b,d,a,i,g,color):
     cf=np.load(d/f"conf{i:02}.npy")[y,x]
     alpha=.12+.46*cf
     if g=="Raw":alpha[:]=.64
+    if g in ("Edge","Soft","Strip","Tone"):alpha=.08+.22*cf
     size=.68*z/np.sqrt(K[0,0]*K[1,1])
     extra=dict(xyz=xyz[ok],opacity=alpha[:,None],scaling=np.repeat(size[:,None],3,axis=1),
         rotation=np.tile([1.,0,0,0],(N,1)),features_dc=((color[y,x]-.5)/.28209479177387814)[:,None,:],features_rest=np.zeros((N,3,3)))
@@ -117,7 +143,7 @@ def fit(n,g):
     t=start(g,12000)
     pc=torch.load(b/"layers.pt",weights_only=True,map_location="cuda")
     colors={i:target(b,d,i,g) for i in gen[1:]}
-    added=0 if g in ("B","Fix") else seed(pc,b,d,a,gen[-1],g,colors[gen[-1]])
+    added=0 if g in ("B","Fix","Prior") else seed(pc,b,d,a,gen[-1],g,colors[gen[-1]])
     pc["opacity"]=torch.logit(pc["opacity"],eps=1e-6)
     pc["scaling"]=pc["scaling"].clamp_min(1e-8).log()
     opt=torch.optim.Adam([dict(params=[x.requires_grad_(True)],lr=settings["lr"][key]) for key,x in pc.items()],eps=1e-8)
