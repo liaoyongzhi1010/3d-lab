@@ -44,7 +44,50 @@ def complete(b,d,i,g):
     bad=min(float(du[new].mean()),float(dw[new].mean()))
     gate=blur(new.astype("f"),2)[...,None]
     base=A+blur(spread*err*(row-A),12)*.84
-    if g in ("Hint","Luma","Vista","Joint"):
+    if g in ("Patch","Fine","Blend","Direct"):
+        # Keep only source-supported texture on strongly disputed surfaces.
+        # Sample a reflected strip, prevent crossing object boundaries and
+        # compensate broad colour shifts across the strip.
+        sample=last-8-np.abs(72-(np.maximum(delta,0)+72)%144)
+        if not right:sample=511-sample
+        strip=cv2.remap(A,sample.astype("f"),yy.astype("f"),cv2.INTER_LINEAR)
+        fine=strip-blur(strip,4)
+        coarse=blur(strip,4)
+        safe=np.exp(-np.square(blur(abs(coarse-A).mean(2),6)[...,None]/.135))
+        inside=cv2.remap(visible.astype("f"),sample.astype("f"),yy.astype("f"),cv2.INTER_LINEAR)
+        safe*=blur(inside,4)[...,None]
+        # Avoid adding unverified edges where both conditions disagree with geometry.
+        match=np.exp(-np.square(blur(abs(row-A).mean(2),6)[...,None]/.16))
+        lowbase=A+blur(spread*match*(row-A),11)*.86
+        # Use camera-conditioned evidence with a soft rejection of large disagreements.
+        a=blur(abs(u).mean(2),15)[...,None]
+        b1=blur(abs(w).mean(2),15)[...,None]
+        choice=np.exp(-np.square(a/.16))
+        choice=choice/(choice+np.exp(-np.square(b1/.16))+.005)
+        grad=(choice*h+(1-choice)*r)
+        low1=choice*u+(1-choice)*w
+        if g=="Patch":
+            tgt=lowbase+.72*safe*fine+.36*grad*quality+.14*lower*quality
+        elif g=="Fine":
+            tgt=lowbase+.38*safe*fine+.26*grad*quality+.16*lower*quality
+        else:
+            # Detect sustained vertical transitions in the two videos independently.
+            def strong(x):
+                mask=np.zeros_like(new,dtype="f")
+                lines=cv2.createLineSegmentDetector().detect(np.uint8(x.mean(2)*255))[0]
+                if lines is not None:
+                    for a,b,c,d in lines.reshape(-1,4):
+                        if abs(d-b)<48 or abs(a-c)>.25*abs(d-b):continue
+                        if not new[int((b+d)/2),int((a+c)/2)]:continue
+                        cv2.line(mask,(round(a),round(b)),(round(c),round(d)),1.,28)
+                return blur(mask,9)[...,None]
+            l1,l2=strong(v),strong(p)
+            m1=choice*l1*np.sqrt(conf1)
+            m2=(1-choice)*l2*np.sqrt(conf2)
+            amp=1. if g=="Direct" else .69
+            tgt=lowbase+.35*safe*fine+.18*detail*quality+.15*lower*quality
+            tgt+=amp*(m1*(h+.45*u)+m2*(r+.45*w))
+    elif g in ("Hint","Luma","Vista","Joint"):
         low=.19*lower*quality
         if g=="Luma":
             tgt=base+low+.12*detail*quality
