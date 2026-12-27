@@ -89,13 +89,13 @@ def validate(b,d,a,gen,held,steps):
     return seq
 
 
-def fit(n,g):
+def fit(n,g,mode=None,insert=False,method=None):
     k,b,d,a,gen,held=paths(n)
     o=R/k
     out=o/g
     out.mkdir(exist_ok=True,parents=True)
     if (out/"stats.json").exists(): return
-    mode,insert={"F":("detail",False),"C":("limit",False),
+    if mode is None: mode,insert={"F":("detail",False),"C":("limit",False),
                  "G":("detail",True),"J":("raw",True)}[g]
     seq=validate(b,d,a,gen,held,120)
     K,T=a["K"],a["T"]
@@ -129,7 +129,8 @@ def fit(n,g):
             save(render(pc,K[i],T[i]),out/f"{i:02}.png")
         torch.save({key:x.cpu() for key,x in pc.items()},out/"final.pt")
     report(t,out/"stats.json",scene=k,group=g,mode=mode,steps=len(seq),**stats,
-           program=hashlib.sha256(Path(__file__).read_bytes()).hexdigest())
+           program=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
+           variant=hashlib.sha256(method.read_bytes()).hexdigest() if method else None)
 
 
 @torch.no_grad()
