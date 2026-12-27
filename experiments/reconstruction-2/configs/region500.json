@@ -1,0 +1,16 @@
+{
+  "id": "region500-v1",
+  "dataset": "pilot.json, original test list in the original order, reused for follow-up, not blind",
+  "development": ["open", "sofa"],
+  "seed": 123, "checkpoints": [120,500], "primary_followup": 500,
+  "train": "Real frame plus one shuffled nonzero generated frame per update, full 3DGS, same as B",
+  "lambda": 0.5, "alpha_ssim": 0.2,
+  "B": "equal pixel weights",
+  "V": "0.05 for seen, 1 elsewhere. Divide by sum of weights",
+  "P": "V plus 0.5 times mean over the image of (1-w) times residual against frozen Flash3D rendering",
+  "evaluation": "Every original held view and full source. Whole image first. Visible interior, new interior and edge separately. No dropping scenes. Region mean omitted when empty and counts reported.",
+  "contrasts": ["V500-B500","P500-V500","P500-B500","P500-A"],
+  "legacy": "Separate original 120 step A B C D and two ablations. Original B120 used at 120.",
+  "bootstrap": "10000 equal scene paired draws, seed 123, descriptive percentile 95 percent interval",
+  "train_code_sha256": "26017c0d7350e7a0656e3a352a722a9a5f1ef0f551fad06d8793856ba4e8d40f"
+}
