@@ -42,6 +42,9 @@ def guides(n):
     print(k,"flow maps ready",flush=True)
 
 def target(b,d,i,g):
+    if g in ("Hint","Luma","Vista","Joint","Bevel","Trim","Align","Taper"):
+        from facade_recipe import complete
+        return complete(b,d,i,g)
     fn=f"{i:02}.png"
     v=rgb(b/"video"/fn)
     if g in ("B","Raw","Duo"):return v
@@ -228,6 +231,7 @@ def seed(pc,b,d,a,i,g,color):
     cf=np.load(d/f"conf{i:02}.npy")[y,x]
     alpha=.12+.46*cf
     if g=="Raw":alpha[:]=.64
+    if g in ("Hint","Luma","Vista","Joint","Bevel","Trim","Align","Taper"):alpha[:]=.10
     if g in ("Fade","Smooth","Stable","Pair","Lean","Sharp","Arc","Beam"):alpha[:]=.14
     if g in ("Row","Wall","Band","Rim","Twin","Select","Cross","Line"):alpha[:]=.50
     if g in ("Local","Frame","Span","Plain"):alpha=.25+.48*cf
@@ -250,10 +254,13 @@ def fit(n,g):
     torch.cuda.empty_cache()
     t=start(g,12000)
     pc=torch.load(b/"layers.pt",weights_only=True,map_location="cuda")
-    if g in ("Lean","Sharp","Arc","Beam","Twin","Select","Pair","Cross","Line","Ponly","Duo") and n!=2:
+    if g in ("Hint","Luma","Vista","Joint","Bevel","Trim","Align","Taper","Lean","Sharp","Arc","Beam","Twin","Select","Pair","Cross","Line","Ponly","Duo") and n!=2:
         from extend_fit import validate
         validate(b,a,gen)
-    colors={i:target(b,d,i,g) for i in gen[1:]}
+    mode=g
+    if g in ("Lean","Arc","Sharp","Beam") and max(np.load(d/f"{i:02}.npz")["new"].sum() for i in gen[1:])<100:
+        mode="Stable"
+    colors={i:target(b,d,i,mode) for i in gen[1:]}
     added=0 if g in ("B","Ponly","Duo","Fix","Prior","Stable","Arc") else seed(pc,b,d,a,gen[-1],g,colors[gen[-1]])
     pc["opacity"]=torch.logit(pc["opacity"],eps=1e-6)
     pc["scaling"]=pc["scaling"].clamp_min(1e-8).log()
