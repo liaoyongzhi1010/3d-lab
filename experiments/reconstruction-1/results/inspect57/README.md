@@ -6,11 +6,15 @@
 
 ![实测对照](figures/compare.png)
 
+![双基线](figures/dual.png)
+
+![五例](figures/wins.png)
+
 ![逐例对应](figures/transfer.png)
 
 ## 数据索引
 
-[第三章正文](chapter.md) · [流程图](figures/pipeline.png) · [全部均值](generation/complete.csv) · [配对差值](generation/comparisons.csv) · [逐例双基线核对](generation/dual.csv) · [深度与生成对照](generation/transfer.csv) · [原评分统计](summary.csv) · [排名统计](rank_summary.csv) · [复现说明](REPRODUCE.md)
+[第三章正文](chapter.md) · [流程图](figures/pipeline.png) · [全部均值](generation/complete.csv) · [配对差值](generation/comparisons.csv) · [逐例双基线核对](generation/dual.csv) · [深度与生成对照](generation/transfer.csv) · [逐件剔除核查](generation/leave_one_out.csv) · [五件双基线对照](figures/wins.png) · [关键失败案例](figures/fine.png) · [原评分统计](summary.csv) · [排名统计](rank_summary.csv) · [复现说明](REPRODUCE.md)
 
 ## 六视图生成 · 26 件
 

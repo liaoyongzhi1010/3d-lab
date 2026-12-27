@@ -25,19 +25,19 @@ function block(cx,w,title,s,t,fill='#ffffff',stroke='#aac4d5'){
 }
 block(108,170,'单张图像','物体与前景掩码','源相机对齐')
 block(342,210,'①  TGS','预测一组三维高斯','共享中心与形状')
-block(619,256,'②  六视角深度','按目标相机渲染','逐视角编码，3 行 2 列','#e2f5ef','#62ae9c')
-block(939,295,'③  Zero123++ v1.1','Depth ControlNet','固定强度 0.75，联合去噪','#e2f5ef','#62ae9c')
+block(619,256,'②  深度与可靠性','六台相机 · 3 行 2 列','不透明度与深度集中程度','#e2f5ef','#62ae9c')
+block(939,295,'③  Zero123++ v1.1','Depth ControlNet','按位置调节，全程 36 步','#e2f5ef','#62ae9c')
 block(1218,174,'六张彩色图','跨视图一致性','同机位保真度')
 for(let [x,y] of [[193,237],[447,491],[747,791],[1087,1131]])line([[x,165],[y,165]])
 line([[108,108],[108,63],[939,63],[939,108]])
 mid(523,45,'彩色参考图保留外观信息',18,1,'#265672')
-line([[619,222],[619,267]],'#946126',true)
-rect(415,267,409,72,'#fff4df','#d3a566',1.3)
-mid(619,296,'可靠性评估与分时引导消融',19,1,'#865316')
-mid(619,323,'评估深度可信度，保持深度图不变',16,0,'#865316')
-line([[824,303],[939,303],[939,222]],'#946126',true)
-text(960,285,'仅用于对照实验',16,1,'#865316')
-text(27,324,'实线为主流程 · 无需训练',17,1,'#226d67')
+line([[619,222],[619,267]],'#176d60',false)
+rect(415,267,409,72,'#e2f5ef','#62ae9c',1.3)
+mid(619,296,'前景控制强度 = 0.50 + 0.50 R',19,1,'#176d60')
+mid(619,323,'R 为两项百分位均值，背景强度为 0.75',16,0,'#176d60')
+line([[824,303],[939,303],[939,222]],'#176d60',false)
+text(960,285,'逐层调节控制残差',16,1,'#176d60')
+text(27,324,'无需训练 · 不修改深度',17,1,'#226d67')
 save('pipeline',1328,370)
 
 function csv(f){let [h,...rows]=fs.readFileSync(f,'utf8').trim().split(/\r?\n/);return rows.map(r=>Object.fromEntries(h.split(',').map((k,j)=>[k,r.split(',')[j]])))}
@@ -92,3 +92,27 @@ text(910,406,'12 个',34,1,'#b34e2d')
 text(910,437,'MEt3R 反而升高',19)
 text(910,532,'另 5 个排序下降',18,0,'#62778e')
 save('transfer',1150,660)
+
+const dual=csv('generation/dual.csv')
+const ids=dual.filter(x=>x.arm==='T').map(x=>x.id),keys2=[...new Set(dual.map(x=>x.arm))]
+const pal=['#dfe6ed','#5b87b1','#d49442','#147767']
+const names={T:'仅分时',P:'原分数分时',R:'排名分时',D:'直接调节'}
+text(23,39,'哪些物体同时超过了无引导 A 和固定引导 F？',25,1)
+text(23,73,'每个色块对应一个物体。每项指标都须严格低于 A 和 F，才能记为该项改善。全图指标仍需配合局部红框核查。',17)
+for(let [i,t] of ['均未超过两基线','仅 MEt3R','仅 LPIPS','两项均超过两基线'].entries()){let x=[25,252,429,590][i];rect(x,97,18,18,pal[i]);text(x+28,112,t,16,1)}
+for(let j=0;j<2;j++){
+ const sel=j?ids.slice(14):ids.slice(0,14),y=166+j*256
+ text(25,y,j?'补充组  ·  12 件':'诊断组  ·  14 件',18,1)
+ for(let i=0;i<sel.length;i++)mid(216+61*i,y,sel[i],15,1)
+ for(let k=0;k<keys2.length;k++){
+    const a=keys2[k],y0=y+15+k*44;let n=0
+    text(24,y0+25,a+'   '+names[a],17,1)
+    for(let i=0;i<sel.length;i++){
+        let u=dual.find(z=>z.id===sel[i]&&z.arm===a),v=+u.beat_met3r+2*u.beat_lpips
+        rect(188+61*i,y0,56,38,pal[v])
+        if(v===3){n++;mid(216+61*i,y0+26,'✓',20,1,'white')}
+    }
+    text(1050,y0+25,n+' / '+sel.length,18,1,'#147767')
+ }
+}
+save('dual',1140,626)

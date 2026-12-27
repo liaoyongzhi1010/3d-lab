@@ -38,7 +38,7 @@ for block in read('chapter.md').strip().split('\n\n'):
         data='<p>'+fmt(block)+'</p>'
     body.append(data);lark.append(data)
 assert len(nav)==6 and not any('@' in x for x in body)
-assets=[('chapter.md','第三章正文'),('figures/pipeline.png','流程图'),('generation/complete.csv','全部均值'),('generation/comparisons.csv','配对差值'),('generation/dual.csv','逐例双基线核对'),('generation/transfer.csv','深度与生成对照'),('summary.csv','原评分统计'),('rank_summary.csv','排名统计'),('REPRODUCE.md','复现说明')]
+assets=[('chapter.md','第三章正文'),('figures/pipeline.png','流程图'),('generation/complete.csv','全部均值'),('generation/comparisons.csv','配对差值'),('generation/dual.csv','逐例双基线核对'),('generation/transfer.csv','深度与生成对照'),('generation/leave_one_out.csv','逐件剔除核查'),('figures/wins.png','五件双基线对照'),('figures/fine.png','关键失败案例'),('summary.csv','原评分统计'),('rank_summary.csv','排名统计'),('REPRODUCE.md','复现说明')]
 lark.insert(0,'<p><b>第三章整理稿　｜　生成对照 26 件　·　深度主组 30 件</b></p>')
 lark.insert(1,'<p>'+art('figures/pipeline.png','先看流程图')+'　·　'+art('figures/compare.png','红框对照')+'　·　'+art('README.md','全部图册与数据')+'</p>')
 lark.extend(['<p>'+'　·　'.join(art(p,s) for p,s in assets[j:j+3])+'</p>' for j in range(0,len(assets),3)])
@@ -51,7 +51,7 @@ names=json.loads(read('test.json'))
 extra={'X082':'六柱椅背','X080':'四柱椅背','N10':'五灯支架','H13':'举臂玩偶','N24':'五齿工具'}
 people=json.loads(read('generation/samples.json'))
 groups=[('六视图生成 · 26 件',{'gen-'+i:people['names'][i] for i in (people['dev']+' '+people['scans']+' '+people['synth']).split()}),('几何评估 · 30 件',{i:r['name'] for i,r in names.items()}),('开发样本 · 5 件',extra)]
-options=[];md=['# '+title,'[完整章节与图表](chapter.md) · [离线阅读器](index.html) · [复现说明](REPRODUCE.md)','![方法](figures/pipeline.png)','![实测对照](figures/compare.png)','![逐例对应](figures/transfer.png)','## 数据索引',' · '.join('['+s+']('+p+')' for p,s in assets)]
+options=[];md=['# '+title,'[完整章节与图表](chapter.md) · [离线阅读器](index.html) · [复现说明](REPRODUCE.md)','![方法](figures/pipeline.png)','![实测对照](figures/compare.png)','![双基线](figures/dual.png)','![五例](figures/wins.png)','![逐例对应](figures/transfer.png)','## 数据索引',' · '.join('['+s+']('+p+')' for p,s in assets)]
 for label,g in groups:
     items=[];options.append('<optgroup label="'+label+'">')
     for key,s in g.items():

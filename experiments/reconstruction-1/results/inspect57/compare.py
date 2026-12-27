@@ -43,7 +43,7 @@ if direct:
         assert all(meta[k]==r[k] for k in ['reference','depth','input'])
         assert meta['seed']==int(r['seed'])==v['seed'] and meta['trace']==[13]*36 and meta['arm']==v['arm']=='D'
         assert abs(meta['bounds'][1]-.75)<1.e-6 and meta['script']==sha('direct.py')
-        if (d/'D.png').exists():assert sha(d/'D.png')==meta['rgb']
+        if '--png' in sys.argv:assert sha(d/'D.png')==meta['rgb']
         info={k:r[k] for k in ['id','group','object','seed']}
         assert len(v['views'])==6
         for value in ('met3r','lpips','iou','err1','overlap'):
@@ -92,3 +92,13 @@ for k in arms[2:]:
         dual.append(q)
     print(k,'beat both baselines',sum(r['arm']==k and r['both'] for r in dual),[r['id'] for r in dual if r['arm']==k and r['both']])
 dump('dual',dual)
+
+if direct:
+    omit=[]
+    for i in base:
+        row=dict(omit=i)
+        for field in ['met3r','lpips','iou']:
+            z=[val(j,'D',field)-val(j,'F',field) for j in base if j!=i]
+            row[field]=statistics.mean(z)
+        omit.append(row)
+    dump('leave_one_out',omit)

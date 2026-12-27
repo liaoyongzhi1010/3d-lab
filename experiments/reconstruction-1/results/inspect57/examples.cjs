@@ -59,17 +59,23 @@ box.X216={1:[130,130,143,91],2:[86,75,105,77],3:[46,145,131,62],5:[143,53,62,90]
 const config=JSON.parse(fs.readFileSync("generation/samples.json"))
 const name=i=>config.names[i.split('s')[0]]
 const ids=['dev','scans','synth','repeat'].flatMap(k=>config[k].split(' '))
-function resolve(file){return path.join(file.endsWith('/R')?'rankgen':root,file+'.png')}
+function resolve(file){return path.join(/\/[DR]$/.test(file)?'rankgen':root,file+'.png')}
 const pick=(i,m,v)=>[i+'/'+m,v-1,box[i.split('s')[0]]?.[v]]
+const direct=fs.existsSync('rankgen/H05/D.png')
 const items=[['H05',1],['H05',5],['X082',2],['X082',5]]
 function compare(list,dest){
- draw(dest,'空间分数对照    /    同一深度与随机种子','比较红框中的姿态与连接。F 全程固定，P 用原置信度分时，R 仅把 P 中的分数换成不透明度与深度集中程度的排名均值。',['输入原图','无引导 A','固定 F','原分数 P','排名均值 R','GT'],list.map(([i,v])=>[name(i),i+'  /  V'+v,[[i+'/input',-1],...['A','F','P','R','GT'].map(m=>pick(i,m,v))]]),201)
+ draw(dest,'空间分数对照    /    同一深度与随机种子','比较同一相机中的部件。F 全程固定，P 与 R 分时控制。'+(direct?'D 只根据排名均值调节空间强度，全程不变。':'')+'',['输入原图','无引导 A','固定 F','原分数 P','排名分时 R',...(direct?['直接调节 D']:[]),'GT'],list.map(([i,v])=>[name(i),i+'  /  V'+v,[[i+'/input',-1],...['A','F','P','R',...(direct?['D']:[]),'GT'].map(m=>pick(i,m,v))]]),201)
 }
 compare(items,'compare')
 if(!process.env.PREVIEW){
  compare([['N10',5],['N24',5],['X216',1]],'fine')
  for(let i of ids.filter(i=>!config.repeat.split(' ').includes(i))){
-  const labels={raw:'TGS 深度',A:'无引导 A',F:'固定 F',T:'纯分时 T',P:'原分数 P',R:'排名均值 R',GT:'GT 真值'}
+  const labels={raw:'TGS 深度',A:'无引导 A',F:'固定 F',T:'纯分时 T',P:'原分数 P',R:'排名分时 R',...(fs.existsSync('rankgen/'+i+'/D.png')?{D:'直接调节 D'}:{}),GT:'GT 真值'}
   draw('gen-'+i,name(i)+'    /    '+i+'     ·     随机种子 '+require('./rankgen/'+i+'/R.json').seed,'同一列为同一目标相机。先在每一行内核查可共见部件，再沿列比较不同引导。红框只用于定位。',['输入原图','V1','V2','V3','V4','V5','V6'],Object.keys(labels).map(m=>[labels[m],'',[[i+'/input',-1],...[1,2,3,4,5,6].map(v=>m==='raw'?[i+'/raw',v-1]:pick(i,m,v))]]),165)
  }
+}
+
+if(direct) {
+ const win=[['H05',5],['X214',2],['X206',1],['H14',5],['N12',5]]
+ draw('wins','同时超过两条基线的五件物体    /    26 件中选出','入选条件是六视图平均 MEt3R 和 LPIPS 都低于 A 与 F。每件展示一个相机，红框仅沿用已有观察位置，不代表部件已修复。',['输入','无引导 A','固定 F','直接调节 D','GT'],win.map(([i,v])=>[name(i),i+'  /  V'+v,[[i+'/input',-1],...['A','F','D','GT'].map(m=>pick(i,m,v))]]),186)
 }
