@@ -1,0 +1,92 @@
+[
+  {
+    "scene": "41bcd011f99bfb66",
+    "n": 0,
+    "new_pixels": [
+      37798,
+      39619,
+      42177
+    ],
+    "eligible": true
+  },
+  {
+    "scene": "f7c0fa5b81552d35",
+    "n": 1,
+    "new_pixels": [
+      25444,
+      26854,
+      29587
+    ],
+    "eligible": true
+  },
+  {
+    "scene": "17d9303ee77c3a3d",
+    "n": 2,
+    "new_pixels": [
+      0,
+      0,
+      0
+    ],
+    "eligible": false
+  },
+  {
+    "scene": "17f552ef56d85c55",
+    "n": 3,
+    "new_pixels": [
+      54176,
+      54553,
+      54897
+    ],
+    "eligible": true
+  },
+  {
+    "scene": "8b760ac05c93a6bb",
+    "n": 4,
+    "new_pixels": [
+      23960,
+      25123,
+      27282
+    ],
+    "eligible": true
+  },
+  {
+    "scene": "531e3acf16289429",
+    "n": 5,
+    "new_pixels": [
+      50432,
+      50908,
+      51345
+    ],
+    "eligible": true
+  },
+  {
+    "scene": "ed0c2aca14b99efa",
+    "n": 6,
+    "new_pixels": [
+      6307,
+      12302,
+      18102
+    ],
+    "eligible": false
+  },
+  {
+    "scene": "4e0e71a0930d359d",
+    "n": 7,
+    "new_pixels": [
+      74107,
+      74968,
+      75391
+    ],
+    "eligible": true
+  },
+  {
+    "scene": "bc143130c1842e4b",
+    "n": 8,
+    "new_pixels": [
+      24072,
+      24686,
+      25319
+    ],
+    "eligible": true
+  }
+]
