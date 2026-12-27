@@ -42,9 +42,9 @@ def guides(n):
     print(k,"flow maps ready",flush=True)
 
 def target(b,d,i,g):
-    if g in ("Trace","Lock","Contour","Support","Outline","Light","Glass","Patch","Fine","Blend","Direct","Hint","Luma","Vista","Joint","Bevel","Trim","Align","Taper"):
+    if g in ("Anchor","Trace","Lock","Contour","Support","Outline","Light","Glass","Patch","Fine","Blend","Direct","Hint","Luma","Vista","Joint","Bevel","Trim","Align","Taper"):
         from facade_recipe import complete
-        return complete(b,d,i,g)
+        return complete(b,d,i,"Trace" if g=="Anchor" else g)
     fn=f"{i:02}.png"
     v=rgb(b/"video"/fn)
     if g in ("B","Raw","Duo"):return v
@@ -231,14 +231,14 @@ def seed(pc,b,d,a,i,g,color):
     cf=np.load(d/f"conf{i:02}.npy")[y,x]
     alpha=.12+.46*cf
     if g=="Raw":alpha[:]=.64
-    if g in ("Trace","Lock","Contour","Support","Outline","Light","Glass","Patch","Fine","Blend","Direct"):alpha[:]=.49
-    if g in ("Trace","Lock","Contour","Support","Outline","Light","Glass","Patch","Fine","Blend","Direct","Hint","Luma","Vista","Joint","Bevel","Trim","Align","Taper") and g not in ("Trace","Lock","Contour","Support","Outline","Light","Glass","Patch","Fine","Blend","Direct"):alpha[:]=.10
+    if g in ("Anchor","Trace","Lock","Contour","Support","Outline","Light","Glass","Patch","Fine","Blend","Direct"):alpha[:]=.49
+    if g in ("Anchor","Trace","Lock","Contour","Support","Outline","Light","Glass","Patch","Fine","Blend","Direct","Hint","Luma","Vista","Joint","Bevel","Trim","Align","Taper") and g not in ("Anchor","Trace","Lock","Contour","Support","Outline","Light","Glass","Patch","Fine","Blend","Direct"):alpha[:]=.10
     if g in ("Fade","Smooth","Stable","Pair","Lean","Sharp","Arc","Beam"):alpha[:]=.14
     if g in ("Row","Wall","Band","Rim","Twin","Select","Cross","Line"):alpha[:]=.50
     if g in ("Local","Frame","Span","Plain"):alpha=.25+.48*cf
     if g in ("Edge","Soft","Strip","Tone"):alpha=.08+.22*cf
-    if g in ("Trace","Lock","Contour","Support","Outline","Light","Glass"):
-        amp={"Trace":.25,"Lock":.16,"Contour":.33,"Support":.23,"Outline":.60,"Light":.065,"Glass":.84}[g]
+    if g in ("Anchor","Trace","Lock","Contour","Support","Outline","Light","Glass"):
+        amp={"Anchor":.25,"Trace":.25,"Lock":.16,"Contour":.33,"Support":.23,"Outline":.60,"Light":.065,"Glass":.84}[g]
         v=rgb(b/"A"/f"{i:02}.png")
         salient=abs((color-v)-blur(color-v,4)).mean(2)
         alpha=.075+amp*np.minimum(1.,blur(salient,2)[y,x]/.035)
@@ -260,7 +260,7 @@ def fit(n,g):
     torch.cuda.empty_cache()
     t=start(g,12000)
     pc=torch.load(b/"layers.pt",weights_only=True,map_location="cuda")
-    if g in ("Trace","Lock","Contour","Support","Outline","Light","Glass","Patch","Fine","Blend","Direct","Hint","Luma","Vista","Joint","Bevel","Trim","Align","Taper","Lean","Sharp","Arc","Beam","Twin","Select","Pair","Cross","Line","Ponly","Duo") and n!=2:
+    if g in ("Anchor","Trace","Lock","Contour","Support","Outline","Light","Glass","Patch","Fine","Blend","Direct","Hint","Luma","Vista","Joint","Bevel","Trim","Align","Taper","Lean","Sharp","Arc","Beam","Twin","Select","Pair","Cross","Line","Ponly","Duo") and n!=2:
         from extend_fit import validate
         validate(b,a,gen)
     mode=g
@@ -276,6 +276,15 @@ def fit(n,g):
     opt=torch.optim.Adam([dict(params=[x.requires_grad_(True)],lr=settings["lr"][key]) for key,x in pc.items()],eps=1e-8)
     src=image(b/"source.png")
     colors={i:torch.from_numpy(x).cuda().permute(2,0,1) for i,x in colors.items()}
+    if g=="Anchor":
+        # Preserve stable contrast on the final generated view throughout fitting.
+        last=gen[-1]
+        src_pc=target(b,d,last,"Ponly")
+        new=np.load(d/f"{last:02}.npz")["new"]
+        from facade_trace import aligned
+        support=aligned(b,last,src_pc,new)[...,0]*new
+        edge=torch.from_numpy(support.astype("f")).cuda()
+        np.save(dest/"edge.npy",support)
     with (dest/"trace.csv").open("w") as fd:
         print("step,frame,source,aux",file=fd)
         for step,i in enumerate(seq,1):
@@ -288,10 +297,14 @@ def fit(n,g):
                 other=image(b.parent.with_name("facade15-frontpoints-v1")/b.name/"video"/f"{i:02}.png")
                 aux=.5*(aux+residual(pred,other).mean())
             loss=main+.5*aux
+            if g=="Anchor" and step%2==0:
+                endpoint=render(p,K[last],T[last])
+                hold=residual(endpoint,colors[last])
+                loss=loss+.05*(hold*edge).sum()/edge.sum().clamp_min(2300)
             assert torch.isfinite(loss)
             loss.backward()
             opt.step()
-            if g in ("Trace","Lock","Contour"):
+            if g in ("Anchor","Trace","Lock","Contour"):
                 with torch.no_grad():pc["xyz"][:original_count].lerp_(original[:original_count],.07)
             print(step,i,main.item(),aux.item(),sep=",",file=fd)
     with torch.no_grad():
