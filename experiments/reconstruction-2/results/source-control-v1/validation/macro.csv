@@ -1,0 +1,6 @@
+view,region,group,scenes,frames,psnr,ssim,lpips
+trajectory,full,A,3,72,21.7165892,0.8145711,0.1236837
+trajectory,full,S,3,72,21.6298927,0.808733,0.1227206
+trajectory,full,L,3,72,21.5942087,0.8027434,0.1414846
+trajectory,full,T,3,72,21.6404696,0.8084445,0.1240639
+trajectory,full,R,3,72,21.5960611,0.8074319,0.1235995
