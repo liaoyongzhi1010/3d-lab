@@ -44,7 +44,40 @@ def complete(b,d,i,g):
     bad=min(float(du[new].mean()),float(dw[new].mean()))
     gate=blur(new.astype("f"),2)[...,None]
     base=A+blur(spread*err*(row-A),12)*.84
-    if g in ("Patch","Fine","Blend","Direct"):
+    if g in ("Support","Outline","Light","Glass"):
+        # Maintain a smooth base wherever video colours cannot be trusted.
+        # Give isolated vertical lines support only when they cover a sizeable
+        # fraction of the new area's height and stay away from a colour collapse.
+        safe=blur((np.abs(v-p).mean(2)),12)[...,None]
+        reliable=np.exp(-np.square(safe/.21))
+        coverage=blur(np.maximum(conf1,conf2)[...,0],10)[...,None]
+        spread0=spread*err
+        context=np.exp(-np.square(blur(abs(row-A).mean(2),10)[...,None]/.125))
+        # Keep the low frequency extrapolation smooth even where shelf texture is strong.
+        prior=A+.84*blur(spread0*(row-A),16)
+        wc=quality*(.42+.58*reliable)
+        tgt=prior+.15*wc*lower+.13*wc*detail
+        def vertical(rgb):
+            z=np.zeros_like(new,dtype="f")
+            found=cv2.createLineSegmentDetector().detect(np.uint8(rgb.mean(2)*255))[0]
+            if found is not None:
+                for X,Y,U,V in found.reshape(-1,4):
+                    if not new[int((Y+V)/2),int((X+U)/2)]:continue
+                    if abs(X-U)>.2*abs(Y-V) or abs(Y-V)<60:continue
+                    cv2.line(z,(round(X),round(Y)),(round(U),round(V)),1.,21)
+            return blur(z,5)[...,None]
+        e1,e2=vertical(v),vertical(p)
+        # The second condition is preferred only near a well supported contour.
+        factor={"Support":.35,"Outline":.90,"Glass":1.22,"Light":.18}[g]
+        level=blur((e1*conf1**.28+e2*conf2**.28)[...,0],4)[...,None]
+        hr=(e1*conf1**.28*(h+.42*u)+e2*conf2**.28*(r+.42*w))/(.5+level)
+        area=float(new.mean())
+        # Unreliable late occluders move much of the frame at once.
+        fidelity=np.exp(-np.square(min(np.mean(du[new]),np.mean(dw[new]))/.18))
+        tgt+=factor*hr*(.25+.75*fidelity)*(.4+.6*coverage)
+        if g in ("Glass","Support"):
+            tgt+=.18*wc*detail
+    elif g in ("Patch","Fine","Blend","Direct"):
         # Keep only source-supported texture on strongly disputed surfaces.
         # Sample a reflected strip, prevent crossing object boundaries and
         # compensate broad colour shifts across the strip.

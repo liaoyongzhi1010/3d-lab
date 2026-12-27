@@ -42,7 +42,7 @@ def guides(n):
     print(k,"flow maps ready",flush=True)
 
 def target(b,d,i,g):
-    if g in ("Patch","Fine","Blend","Direct","Hint","Luma","Vista","Joint","Bevel","Trim","Align","Taper"):
+    if g in ("Support","Outline","Light","Glass","Patch","Fine","Blend","Direct","Hint","Luma","Vista","Joint","Bevel","Trim","Align","Taper"):
         from facade_recipe import complete
         return complete(b,d,i,g)
     fn=f"{i:02}.png"
@@ -231,12 +231,17 @@ def seed(pc,b,d,a,i,g,color):
     cf=np.load(d/f"conf{i:02}.npy")[y,x]
     alpha=.12+.46*cf
     if g=="Raw":alpha[:]=.64
-    if g in ("Patch","Fine","Blend","Direct"):alpha[:]=.49
-    if g in ("Patch","Fine","Blend","Direct","Hint","Luma","Vista","Joint","Bevel","Trim","Align","Taper") and g not in ("Patch","Fine","Blend","Direct"):alpha[:]=.10
+    if g in ("Support","Outline","Light","Glass","Patch","Fine","Blend","Direct"):alpha[:]=.49
+    if g in ("Support","Outline","Light","Glass","Patch","Fine","Blend","Direct","Hint","Luma","Vista","Joint","Bevel","Trim","Align","Taper") and g not in ("Support","Outline","Light","Glass","Patch","Fine","Blend","Direct"):alpha[:]=.10
     if g in ("Fade","Smooth","Stable","Pair","Lean","Sharp","Arc","Beam"):alpha[:]=.14
     if g in ("Row","Wall","Band","Rim","Twin","Select","Cross","Line"):alpha[:]=.50
     if g in ("Local","Frame","Span","Plain"):alpha=.25+.48*cf
     if g in ("Edge","Soft","Strip","Tone"):alpha=.08+.22*cf
+    if g in ("Support","Outline","Light","Glass"):
+        amp={"Support":.23,"Outline":.60,"Light":.065,"Glass":.84}[g]
+        v=rgb(b/"A"/f"{i:02}.png")
+        salient=abs((color-v)-blur(color-v,4)).mean(2)
+        alpha=.075+amp*np.minimum(1.,blur(salient,2)[y,x]/.035)
     size=.68*z/np.sqrt(K[0,0]*K[1,1])
     extra=dict(xyz=xyz[ok],opacity=alpha[:,None],scaling=np.repeat(size[:,None],3,axis=1),
         rotation=np.tile([1.,0,0,0],(N,1)),features_dc=((color[y,x]-.5)/.28209479177387814)[:,None,:],features_rest=np.zeros((N,3,3)))
@@ -255,7 +260,7 @@ def fit(n,g):
     torch.cuda.empty_cache()
     t=start(g,12000)
     pc=torch.load(b/"layers.pt",weights_only=True,map_location="cuda")
-    if g in ("Patch","Fine","Blend","Direct","Hint","Luma","Vista","Joint","Bevel","Trim","Align","Taper","Lean","Sharp","Arc","Beam","Twin","Select","Pair","Cross","Line","Ponly","Duo") and n!=2:
+    if g in ("Support","Outline","Light","Glass","Patch","Fine","Blend","Direct","Hint","Luma","Vista","Joint","Bevel","Trim","Align","Taper","Lean","Sharp","Arc","Beam","Twin","Select","Pair","Cross","Line","Ponly","Duo") and n!=2:
         from extend_fit import validate
         validate(b,a,gen)
     mode=g
