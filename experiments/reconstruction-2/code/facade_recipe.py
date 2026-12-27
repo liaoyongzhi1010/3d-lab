@@ -44,7 +44,7 @@ def complete(b,d,i,g):
     bad=min(float(du[new].mean()),float(dw[new].mean()))
     gate=blur(new.astype("f"),2)[...,None]
     base=A+blur(spread*err*(row-A),12)*.84
-    if g in ("Support","Outline","Light","Glass","Lock","Contour"):
+    if g in ("Support","Outline","Light","Glass","Trace","Lock","Contour"):
         # Maintain a smooth base wherever video colours cannot be trusted.
         # Give isolated vertical lines support only when they cover a sizeable
         # fraction of the new area's height and stay away from a colour collapse.
@@ -68,14 +68,14 @@ def complete(b,d,i,g):
             return blur(z,5)[...,None]
         e1,e2=vertical(v),vertical(p)
         # The second condition is preferred only near a well supported contour.
-        factor={"Support":.35,"Outline":.90,"Glass":1.22,"Light":.18,"Lock":.37,"Contour":.55}[g]
+        factor={"Trace":.0,"Support":.35,"Outline":.90,"Glass":1.22,"Light":.18,"Lock":.37,"Contour":.55}[g]
         level=blur((e1*conf1**.28+e2*conf2**.28)[...,0],4)[...,None]
         hr=(e1*conf1**.28*(h+.42*u)+e2*conf2**.28*(r+.42*w))/(.5+level)
         area=float(new.mean())
         # Unreliable late occluders move much of the frame at once.
         fidelity=np.exp(-np.square(min(np.mean(du[new]),np.mean(dw[new]))/.18))
         tgt+=factor*hr*(.25+.75*fidelity)*(.4+.6*coverage)
-        if g in ("Lock","Contour"):
+        if g in ("Trace","Lock","Contour"):
             # Suppress lines that the two videos place on opposite colour fields.
             # Penalise changes in near-uniform regions.
             pr=blur(err*spread*(row-A),18)
@@ -84,6 +84,16 @@ def complete(b,d,i,g):
             transfer=wc*lower
             tgt=A+.80*pr+.14*transfer+.135*wc*detail
             tgt+=factor*edge_ok*(ht+.08*wc*detail)
+        if g=="Trace":
+            # Keep a small residual on uncertain surfaces. Restore the contrast of
+            # long edges only when they persist after aligning another PC frame.
+            from facade_trace import aligned
+            keep=aligned(b,i,p,new)
+            lowpass=blur(tgt-A,5)
+            tgt=A+lowpass+.24*(tgt-A-lowpass)
+            # A single source prevents duplicated, spatially offset edges.
+            tgt+=keep*(.87*r+.45*w)
+            tgt+=.06*wc*detail*(1-keep)
         if g in ("Glass","Support"):
             tgt+=.18*wc*detail
     elif g in ("Patch","Fine","Blend","Direct"):
