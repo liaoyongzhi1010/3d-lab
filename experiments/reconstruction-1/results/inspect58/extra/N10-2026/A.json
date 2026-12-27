@@ -1,0 +1,11 @@
+{
+  "arm": "A",
+  "id": "N10",
+  "seed": 2026,
+  "steps": 36,
+  "rgb": "2b324fac0e633d4f5cf22d5dbbd91826e536a5631e21c39173d91e518fbe9917",
+  "input": "d8a6ec10043c82bcbf5576c0105b9a17fb27a9e7308792b8a0bdf29e65063f13",
+  "reference": "97cfe74c4a3c36b652f79503df93d44498f308c16e958022c677c0a0b21e2ff8",
+  "depth": null,
+  "strength": null
+}

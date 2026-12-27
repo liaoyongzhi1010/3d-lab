@@ -1,0 +1,11 @@
+{
+  "arm": "E",
+  "id": "N10",
+  "seed": 123,
+  "steps": 36,
+  "rgb": "21d68d2d14515eb1d55cc261871d168be4d3526ae72bd7adf6a475d2e2602cf8",
+  "input": "d8a6ec10043c82bcbf5576c0105b9a17fb27a9e7308792b8a0bdf29e65063f13",
+  "reference": "97cfe74c4a3c36b652f79503df93d44498f308c16e958022c677c0a0b21e2ff8",
+  "depth": "e80d9bd73685c1a216b031929e92333c4505b2aa87e37f865a3612101d0e11ba",
+  "strength": "0f73744fbd8700db02bf46d32e4edc7f519b1fb138f91dc2710146dc0f20dc97"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "X082",
+  "arm": "fixed",
+  "reference": "bcbe79a284019d623cfa9a0d2eb50b800db1b1ae785b90d868560e38fcb1c675",
+  "input": "90b74002335989d7e4d45900459c6869f303d92ae56d302edf9239b59863bd8f",
+  "depth": "9de4f6fe41cd5cf48365b635694520ec92d337097379b8a720e72b746bab35a7",
+  "seed": 42,
+  "steps": 36,
+  "code": "4f734326a848854948bd7add4084be3b5b6c06bf46cfc031b995aff6bd277e3a",
+  "prep": "6a29b45a20dc02a9fd9edc75fb16340e5a0b0b5dec8ca1a8e03b13e3fb229c39",
+  "device": "NVIDIA RTX A6000",
+  "rgb": "be6bb67deadf3c469117566f7d7352e66f181f39c715eb1f445f4a964458b408",
+  "seconds": 6.386753223836422,
+  "trace": [],
+  "diff": false
+}

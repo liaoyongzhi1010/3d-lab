@@ -1,0 +1,51 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>第三章 · 深度引导复核</title>
+<style>
+body{margin:0;color:#142f43;background:#f6f8fa;font:17px/1.65 system-ui,sans-serif}main{margin:auto;padding:26px 3vw 72px;max-width:1180px}header{padding:12px 0 24px}h1,h2{line-height:1.35}h1{font-size:clamp(25px,4vw,39px);margin:10px 0}h2{margin:42px 0 12px;font-size:24px}a{color:#006d74;text-underline-offset:3px}nav{display:flex;gap:12px 22px;flex-wrap:wrap;font-size:.93em}p{max-width:52em}figure,details,table{border:1px solid #dce4e9;background:white;border-radius:8px;margin:14px 0;padding:8px}img{max-width:100%;height:auto;display:block;margin:auto}figcaption{padding:10px 12px;font-size:16px}figure a img{cursor:zoom-in}summary{cursor:pointer;padding:5px 10px}th,td{padding:6px 12px;text-align:right;font-variant-numeric:tabular-nums}td:first-child,th:first-child{text-align:left}tr:last-child{background:#e1f4ef}table{width:100%;border-spacing:0;font-size:clamp(13px,2.3vw,17px)}.sl{overflow:auto}small{color:#436078}strong{color:#00675d}
+</style><main><header><small>第三章　/　18　　RTX A6000　·　26 件物体　·　每件六视图</small>
+<h1>固定引导何时会填错间隙？</h1>
+<p>当无引导预览中可见的空隙被共享深度填满时，用另一视角复核，再减弱局部深度引导。<strong>个别结构有改善，整体优势仍不稳定。</strong></p>
+<nav><a href="#fig">图例精选</a><a href="#repeat">重复采样</a><a href="#all">26 件逐个看</a><a href="README.md">实验分析</a><a href="REPRODUCE.md">复现步骤</a><a href="delta.csv">配对数据</a><a href="paired.csv">统计区间</a><a href="paper/">论文配图</a></nav></header>
+<div class="sl"><table><tr><th>方法</th><th>MEt3R ↓</th><th>LPIPS ↓</th><th>IoU ↑</th></tr>
+<tr><td>A　无引导</td><td>0.28347</td><td>0.21489</td><td>0.51977</td></tr>
+<tr><td>F　固定深度</td><td>0.27063</td><td>0.11027</td><td>0.69758</td></tr>
+<tr><td>D　原置信度加权</td><td>0.26953</td><td>0.10946</td><td>0.69793</td></tr>
+<tr><td>E　单视角检测</td><td>0.27362</td><td>0.10931</td><td>0.69845</td></tr>
+<tr><td>K　跨视角复核</td><td>0.26931</td><td>0.11000</td><td>0.69785</td></tr>
+</table></div><p>与 F 相比，K 的 MEt3R 有 14 件改善、3 件持平、9 件变差。8 件的 MEt3R 与 LPIPS 同时下降。两项均值差的配对区间均跨零。</p><h2 id="fig">精选对照　·　种子 42</h2><p>点击图看原尺寸。各方法共用相同裁剪。数字是给定截面上的可见区段，红框只用于读图。</p>
+<figure><a href="figures/plate-tool.png"><img loading="lazy" src="figures/plate-tool.png" alt="五齿工具。无引导在两视角中可辨认的齿数不同。固定引导补足五齿又连上横杆。复核后齿顶重新分离。"></a><figcaption>五齿工具。无引导在两视角中可辨认的齿数不同。固定引导补足五齿又连上横杆。复核后齿顶重新分离。　<a href="paper/plate-tool.svg">SVG</a></figcaption></figure>
+<figure><a href="figures/plate-table.png"><img loading="lazy" src="figures/plate-table.png" alt="玩具小桌。固定引导产生的短刺在复核后消失。此例说明共有伪影能减轻。"></a><figcaption>玩具小桌。固定引导产生的短刺在复核后消失。此例说明共有伪影能减轻。　<a href="paper/plate-table.svg">SVG</a></figcaption></figure>
+<figure><a href="figures/plate-chair.png"><img loading="lazy" src="figures/plate-chair.png" alt="椅背。固定引导中能分辨的立柱为 6 和 7，复核后为 6 和 6。整组六视图的两项分数仍变差。"></a><figcaption>椅背。固定引导中能分辨的立柱为 6 和 7，复核后为 6 和 6。整组六视图的两项分数仍变差。　<a href="paper/plate-chair.svg">SVG</a></figcaption></figure>
+<h2 id="repeat">重复采样与失败边界</h2>
+<figure><a href="figures/plate-lamp.png"><img loading="lazy" src="figures/plate-lamp.png" alt="五灯支架，追加种子 123。V2 和 V5 均可辨出五个灯头。种子 42 和 2026 仍有粘连。"></a><figcaption>五灯支架，追加种子 123。V2 和 V5 均可辨出五个灯头。种子 42 和 2026 仍有粘连。　<a href="paper/plate-lamp.svg">SVG</a></figcaption></figure>
+<p>追加种子的六视图　<a href="figures/rerun-N10.png">灯头</a>　<a href="figures/rerun-X082.png">椅背</a>　<a href="figures/rerun-N24.png">工具</a></p>
+<figure><a href="figures/robust.png"><img loading="lazy" src="figures/robust.png" alt="同一组参数使用三种种子复核。横杆减弱与齿数正确要分开判断。"></a><figcaption>同一组参数使用三种种子复核。横杆减弱与齿数正确要分开判断。　<a href="paper/robust.svg">SVG</a></figcaption></figure>
+<figure><a href="figures/focus.png"><img loading="lazy" src="figures/focus.png" alt="用相同位置对比两种检测方式。灯头在复核后仍有粘连。"></a><figcaption>用相同位置对比两种检测方式。灯头在复核后仍有粘连。　<a href="paper/focus.svg">SVG</a></figcaption></figure>
+<figure><a href="figures/effects.png"><img loading="lazy" src="figures/effects.png" alt="按 K 相对 F 的 MEt3R 变化排序。完整结果含退步样例。"></a><figcaption>按 K 相对 F 的 MEt3R 变化排序。完整结果含退步样例。　<a href="paper/effects.svg">SVG</a></figcaption></figure>
+<h2 id="all">全部 26 件　·　展开六视图</h2><p>每页从上至下依次为 TGS 深度、无引导、固定引导、原置信度、单视角检测、跨视角复核、GT。差值为 K 减 F，两个负值表示两项均改善。</p>
+<details><summary>H05　举手玩偶　<small>Δ MEt3R -0.00131　Δ LPIPS +0.00002</small></summary><a href="figures/all-H05.png"><img loading="lazy" src="figures/all-H05.png" alt="H05 全部视角"></a></details>
+<details><summary>X082　六柱椅背　<small>Δ MEt3R +0.04513　Δ LPIPS +0.00082</small></summary><a href="figures/all-X082.png"><img loading="lazy" src="figures/all-X082.png" alt="X082 全部视角"></a></details>
+<details><summary>X214　玩具马　<small>Δ MEt3R +0.06798　Δ LPIPS +0.00099</small></summary><a href="figures/all-X214.png"><img loading="lazy" src="figures/all-X214.png" alt="X214 全部视角"></a></details>
+<details><summary>H19　背面生眼　<small>Δ MEt3R +0.01371　Δ LPIPS -0.00158</small></summary><a href="figures/all-H19.png"><img loading="lazy" src="figures/all-H19.png" alt="H19 全部视角"></a></details>
+<details><summary>N24　五齿工具　<small>Δ MEt3R -0.02642　Δ LPIPS -0.00388</small></summary><a href="figures/all-N24.png"><img loading="lazy" src="figures/all-N24.png" alt="N24 全部视角"></a></details>
+<details><summary>X080　四柱椅背　<small>Δ MEt3R -0.00204　Δ LPIPS +0.00120</small></summary><a href="figures/all-X080.png"><img loading="lazy" src="figures/all-X080.png" alt="X080 全部视角"></a></details>
+<details><summary>X106　球头立柱　<small>Δ MEt3R -0.00912　Δ LPIPS -0.00352</small></summary><a href="figures/all-X106.png"><img loading="lazy" src="figures/all-X106.png" alt="X106 全部视角"></a></details>
+<details><summary>N18　七柱长椅　<small>Δ MEt3R -0.00285　Δ LPIPS -0.00039</small></summary><a href="figures/all-N18.png"><img loading="lazy" src="figures/all-N18.png" alt="N18 全部视角"></a></details>
+<details><summary>X212　双头龙玩具　<small>Δ MEt3R +0.04027　Δ LPIPS -0.00038</small></summary><a href="figures/all-X212.png"><img loading="lazy" src="figures/all-X212.png" alt="X212 全部视角"></a></details>
+<details><summary>X206　螺旋桨飞机　<small>Δ MEt3R +0.05760　Δ LPIPS +0.00119</small></summary><a href="figures/all-X206.png"><img loading="lazy" src="figures/all-X206.png" alt="X206 全部视角"></a></details>
+<details><summary>H01　正面挥手　<small>Δ MEt3R -0.01184　Δ LPIPS +0.00065</small></summary><a href="figures/all-H01.png"><img loading="lazy" src="figures/all-H01.png" alt="H01 全部视角"></a></details>
+<details><summary>H13　举臂玩偶　<small>Δ MEt3R +0.01185　Δ LPIPS -0.00013</small></summary><a href="figures/all-H13.png"><img loading="lazy" src="figures/all-H13.png" alt="H13 全部视角"></a></details>
+<details><summary>H14　伸手玩偶　<small>Δ MEt3R +0.02492　Δ LPIPS +0.01041</small></summary><a href="figures/all-H14.png"><img loading="lazy" src="figures/all-H14.png" alt="H14 全部视角"></a></details>
+<details><summary>H15　侧面举臂　<small>Δ MEt3R -0.00266　Δ LPIPS -0.00010</small></summary><a href="figures/all-H15.png"><img loading="lazy" src="figures/all-H15.png" alt="H15 全部视角"></a></details>
+<details><summary>X210　玩具小桌　<small>Δ MEt3R -0.06202　Δ LPIPS -0.00187</small></summary><a href="figures/all-X210.png"><img loading="lazy" src="figures/all-X210.png" alt="X210 全部视角"></a></details>
+<details><summary>X211　红色飞机　<small>Δ MEt3R -0.03576　Δ LPIPS -0.00030</small></summary><a href="figures/all-X211.png"><img loading="lazy" src="figures/all-X211.png" alt="X211 全部视角"></a></details>
+<details><summary>X216　剪刀　<small>Δ MEt3R +0.00000　Δ LPIPS +0.00000</small></summary><a href="figures/all-X216.png"><img loading="lazy" src="figures/all-X216.png" alt="X216 全部视角"></a></details>
+<details><summary>X217　C 形夹　<small>Δ MEt3R +0.00000　Δ LPIPS +0.00000</small></summary><a href="figures/all-X217.png"><img loading="lazy" src="figures/all-X217.png" alt="X217 全部视角"></a></details>
+<details><summary>X162　恐龙　<small>Δ MEt3R +0.00000　Δ LPIPS +0.00000</small></summary><a href="figures/all-X162.png"><img loading="lazy" src="figures/all-X162.png" alt="X162 全部视角"></a></details>
+<details><summary>X174　乌龟玩具车　<small>Δ MEt3R -0.09395　Δ LPIPS +0.00232</small></summary><a href="figures/all-X174.png"><img loading="lazy" src="figures/all-X174.png" alt="X174 全部视角"></a></details>
+<details><summary>N04　五柱长椅　<small>Δ MEt3R +0.01956　Δ LPIPS -0.01715</small></summary><a href="figures/all-N04.png"><img loading="lazy" src="figures/all-N04.png" alt="N04 全部视角"></a></details>
+<details><summary>N10　五灯支架　<small>Δ MEt3R -0.00971　Δ LPIPS -0.00359</small></summary><a href="figures/all-N10.png"><img loading="lazy" src="figures/all-N10.png" alt="N10 全部视角"></a></details>
+<details><summary>N12　六柱衣架　<small>Δ MEt3R -0.04327　Δ LPIPS +0.00647</small></summary><a href="figures/all-N12.png"><img loading="lazy" src="figures/all-N12.png" alt="N12 全部视角"></a></details>
+<details><summary>N15　三齿工具　<small>Δ MEt3R -0.01148　Δ LPIPS -0.00212</small></summary><a href="figures/all-N15.png"><img loading="lazy" src="figures/all-N15.png" alt="N15 全部视角"></a></details>
+<details><summary>H02　小狗　<small>Δ MEt3R -0.00674　Δ LPIPS +0.00116</small></summary><a href="figures/all-H02.png"><img loading="lazy" src="figures/all-H02.png" alt="H02 全部视角"></a></details>
+<details><summary>H04　机器人　<small>Δ MEt3R +0.00392　Δ LPIPS +0.00270</small></summary><a href="figures/all-H04.png"><img loading="lazy" src="figures/all-H04.png" alt="H04 全部视角"></a></details>
+</main></html>
