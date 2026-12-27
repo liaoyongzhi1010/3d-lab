@@ -44,7 +44,7 @@ def complete(b,d,i,g):
     bad=min(float(du[new].mean()),float(dw[new].mean()))
     gate=blur(new.astype("f"),2)[...,None]
     base=A+blur(spread*err*(row-A),12)*.84
-    if g in ("Support","Outline","Light","Glass"):
+    if g in ("Support","Outline","Light","Glass","Lock","Contour"):
         # Maintain a smooth base wherever video colours cannot be trusted.
         # Give isolated vertical lines support only when they cover a sizeable
         # fraction of the new area's height and stay away from a colour collapse.
@@ -68,13 +68,22 @@ def complete(b,d,i,g):
             return blur(z,5)[...,None]
         e1,e2=vertical(v),vertical(p)
         # The second condition is preferred only near a well supported contour.
-        factor={"Support":.35,"Outline":.90,"Glass":1.22,"Light":.18}[g]
+        factor={"Support":.35,"Outline":.90,"Glass":1.22,"Light":.18,"Lock":.37,"Contour":.55}[g]
         level=blur((e1*conf1**.28+e2*conf2**.28)[...,0],4)[...,None]
         hr=(e1*conf1**.28*(h+.42*u)+e2*conf2**.28*(r+.42*w))/(.5+level)
         area=float(new.mean())
         # Unreliable late occluders move much of the frame at once.
         fidelity=np.exp(-np.square(min(np.mean(du[new]),np.mean(dw[new]))/.18))
         tgt+=factor*hr*(.25+.75*fidelity)*(.4+.6*coverage)
+        if g in ("Lock","Contour"):
+            # Suppress lines that the two videos place on opposite colour fields.
+            # Penalise changes in near-uniform regions.
+            pr=blur(err*spread*(row-A),18)
+            ht=hr*(.24+.76*fidelity)*(.40+.60*coverage)
+            edge_ok=np.exp(-(np.maximum(0,safe-.14)/.17)**2)
+            transfer=wc*lower
+            tgt=A+.80*pr+.14*transfer+.135*wc*detail
+            tgt+=factor*edge_ok*(ht+.08*wc*detail)
         if g in ("Glass","Support"):
             tgt+=.18*wc*detail
     elif g in ("Patch","Fine","Blend","Direct"):

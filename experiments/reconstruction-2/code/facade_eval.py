@@ -42,7 +42,7 @@ def score(tag,groups):
     rows=[]
     for n in indices:
         k,b,d,a,gen,held=paths(n)
-        for i in [0]+(held if tag=="held" else gen[-6:]):
+        for i in [0]+(held if tag.startswith(("held","reserve_")) else gen[-6:]):
             gt=read(path(n,"GT",i))
             masks=regions(d,i)
             for g in groups:
@@ -56,7 +56,7 @@ def score(tag,groups):
                 for reg,m in masks.items():
                     if not m.any():continue
                     mse=np.square(im[m].astype(float)-gt[m]).mean()
-                    rows.append(dict(scene=k,view=tag if i else "source",frame=i,region=reg,group=g,pixels=int(m.sum()),
+                    rows.append(dict(scene=k,view=("held" if tag.startswith(("held","reserve_")) else tag) if i else "source",frame=i,region=reg,group=g,pixels=int(m.sum()),
                           psnr=float(10*np.log10(255**2/mse)),ssim=float(s if reg=="full" else ss[m].mean()),
                           lpips=float(dist if reg=="full" else mp[m].mean())))
     means=[dict(**key,views=len(rs),**avg(rs)) for key,rs in cuts(rows,["scene","view","region","group"])]
@@ -69,8 +69,8 @@ def score(tag,groups):
 
 def panel(tag,groups):
     thumb=tag.endswith("init")
-    labels=dict(src="输入首帧",depth="首层深度",A="Flash3D",video="生成视频",PC="点云条件视频",B="视频等权",GT="同机位实拍")
-    heldout=tag.startswith("held")
+    labels=dict(src="输入首帧",depth="首层深度",A="Flash3D",video="生成视频",PC="点云条件视频",B="视频等权",Ponly="点云视频等权",Duo="双视频等权",GT="同机位实拍")
+    heldout=tag.startswith(("held","reserve_"))
     if heldout:labels[groups[-2]]="本轮优化"
     step=252 if thumb else 302
     h=211 if thumb else 276

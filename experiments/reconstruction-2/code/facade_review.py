@@ -53,6 +53,11 @@ def final(chosen):
         macro=[dict(**key,scenes=len(rs),views=sum(int(t["views"]) for t in rs),**avg(rs))
                for key,rs in cuts(selected,["view","region","group"])]
         dump(reports/(part+"_macro.csv"),macro)
+    more=load(reports/"held_controls_scenes.csv")
+    for row in more:
+        if row["group"] in ["A","B",chosen]:
+            orig=next(r for r in s if all(r[f]==row[f] for f in ("scene","view","region","group")))
+            assert max(abs(float(orig[f])-float(row[f])) for f in ("psnr","ssim","lpips"))<1e-4
     dump(reports/"pairs.csv",pairs)
     costs=[]
     for n in indices:
@@ -62,6 +67,13 @@ def final(chosen):
             if g in ["B",chosen]:assert [int(r["frame"]) for r in load(d/g/"trace.csv")]==plan(n)
             costs.append(dict(scene=k,group=g,steps=row.get("steps",0),seconds=row["seconds"],peak_MiB=row["peak_alloc_MiB"],
                               added=row.get("added",0),sha=row.get("sha",row.get("sha256_inputs",""))))
+        if n!=2:
+            from extend_fit import validate
+            validate(b,a,gen)
+            other=b.parent.with_name("facade15-frontpoints-v1")/k
+            for g,file in [("points",other/"A.json"),("pc_video",other/"video/complete.json")]+[(g,d/g/"stats.json") for g in ("Duo","Ponly")]:
+                st=json.loads(file.read_text())
+                costs.append(dict(scene=k,group=g,steps=st.get("steps",0),seconds=st["seconds"],peak_MiB=st["peak_alloc_MiB"],added=st.get("added",0),sha=st.get("sha",st.get("sha256_inputs",""))))
         if n!=2:make_sheet("views"+str(n),chosen,[n])
     dump(reports/"cost.csv",costs)
     make_sheet("overview",chosen,main,True)
