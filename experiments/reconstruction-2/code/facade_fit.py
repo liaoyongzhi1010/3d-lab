@@ -116,6 +116,46 @@ def target(b,d,i,g):
             amp=(.8 if g=="Local" else .68)
             alt=A+.90*q*high+amp*q*(low-bias)
             t=t+strength*(alt-t)
+    elif g in ("Row","Wall","Band","Rim","Twin","Select","Cross","Line"):
+        # Continue local colour horizontally from the last visible strip.
+        # A smooth directional prior permits small texture, not sharp duplicated objects.
+        trusted=A
+        yy,xx=np.mgrid[:320,:512]
+        right=bool(new[:,256:].sum()>=new[:,:256].sum())
+        dist=np.where(visible,xx if right else 511-xx,0).max(1)
+        dist=cv2.medianBlur(dist.astype("f")[:,None],5).ravel()
+        side=dist[:,None]-(xx if right else 511-xx)
+        anchor=np.clip((dist[:,None]-9-np.abs(side)%48),0,511).astype("f")
+        if not right:anchor=511-anchor
+        row=cv2.remap(blur(A,2.0),anchor,yy.astype("f"),cv2.INTER_LINEAR)
+        mean=cv2.blur(row,(33,5))
+        ramp=np.clip((-side-2)/26,0,1)[...,None]*(dist[:,None,None]>55)
+        ring=np.exp(-np.square(abs(mean-A).mean(2,keepdims=True)/.31))
+        base=A+.75*ramp*ring*(mean-A)
+        # Reject unsupported occluders. Preserve a fraction of crisp high-pass change.
+        mismatch=abs(low-bias).mean(2,keepdims=True)
+        bad=(mismatch>.25)
+        sound=np.exp(-np.square(mismatch/.18))
+        stable=.25+.75*cf
+        if g=="Row":t=base+.26*stable*sound*high
+        elif g=="Wall":t=.36*A+.64*base+.38*stable*sound*(high+.6*(low-bias))
+        elif g=="Band":t=base+.60*stable*sound*high+.31*sound*(low-bias)
+        elif g=="Rim":t=base+.78*stable*sound*high+.30*sound*(low-bias)+.18*ramp*ring*(row-mean)
+        else:
+            p=rgb(b.parent.with_name("facade15-frontpoints-v1")/b.name/"video"/fn)
+            lo=blur(p-A,7)
+            diff=p-A-lo
+            pc_bias=np.median((p-A)[visible],axis=0)
+            support=np.exp(-np.square(abs(lo-pc_bias).mean(2,keepdims=True)/.22))
+            agree=np.exp(-np.square(blur(abs(p-v).mean(2),5)[...,None]/.16))
+            if g=="Twin":t=base+.65*support*diff+.36*support*(lo-pc_bias)
+            elif g=="Select":
+                mix=blur((support/(sound+support+.01))[...,0],4)[...,None]
+                t=base+.76*((1-mix)*sound*(high+.47*(low-bias))+mix*support*(diff+.47*(lo-pc_bias)))
+            elif g=="Cross":
+                t=base+.36*(1+agree)*(sound*high+support*diff)+.18*(sound*(low-bias)+support*(lo-pc_bias))
+            else:
+                t=base+.75*support*diff+.45*support*(lo-pc_bias)+.25*agree*sound*high
     else:raise ValueError(g)
     return np.clip((1-gate)*trusted+gate*t,0,1).astype("f")
 
@@ -148,6 +188,7 @@ def seed(pc,b,d,a,i,g,color):
     cf=np.load(d/f"conf{i:02}.npy")[y,x]
     alpha=.12+.46*cf
     if g=="Raw":alpha[:]=.64
+    if g in ("Row","Wall","Band","Rim","Twin","Select","Cross","Line"):alpha[:]=.50
     if g in ("Local","Frame","Span","Plain"):alpha=.25+.48*cf
     if g in ("Edge","Soft","Strip","Tone"):alpha=.08+.22*cf
     size=.68*z/np.sqrt(K[0,0]*K[1,1])
