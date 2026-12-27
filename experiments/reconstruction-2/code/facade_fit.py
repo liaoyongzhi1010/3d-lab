@@ -44,11 +44,13 @@ def guides(n):
 def target(b,d,i,g):
     fn=f"{i:02}.png"
     v=rgb(b/"video"/fn)
-    if g in ("B","Raw"):return v
+    if g in ("B","Raw","Duo"):return v
+    if g=="Ponly":return rgb(b.parent.with_name("facade15-frontpoints-v1")/b.name/"video"/fn)
     A=rgb(b/"A"/fn)
     with np.load(d/f"{i:02}.npz") as masks:
         new=masks["new"]
         visible=masks["visible"]
+    if not new.any() and g in ("Lean","Sharp","Arc","Beam","Ponly","Duo"):return A
     c=np.load(d/f"conf{i:02}.npy")
     # Correct global exposure and attenuate local low-frequency drift.
     delta=v-A
@@ -116,7 +118,7 @@ def target(b,d,i,g):
             amp=(.8 if g=="Local" else .68)
             alt=A+.90*q*high+amp*q*(low-bias)
             t=t+strength*(alt-t)
-    elif g in ("Row","Wall","Band","Rim","Twin","Select","Cross","Line","Fade","Smooth","Stable","Pair"):
+    elif g in ("Row","Wall","Band","Rim","Twin","Select","Cross","Line","Fade","Smooth","Stable","Pair","Lean","Sharp","Arc","Beam"):
         # Continue local colour horizontally from the last visible strip.
         # A smooth directional prior permits small texture, not sharp duplicated objects.
         trusted=A
@@ -137,7 +139,7 @@ def target(b,d,i,g):
         bad=(mismatch>.25)
         sound=np.exp(-np.square(mismatch/.18))
         stable=.25+.75*cf
-        if g in ("Fade","Smooth","Stable","Pair"):
+        if g in ("Fade","Smooth","Stable","Pair","Lean","Sharp","Arc","Beam"):
             # Steer the low frequencies using support near the frontier. Smooth the
             # extension along y, avoid tiling and use low opacity for uncertain birth.
             mean=cv2.blur(row,(67,13))
@@ -145,9 +147,26 @@ def target(b,d,i,g):
             reliable=np.exp(-(blur(abs(change).mean(2),10)/.22)**2)[...,None]
             extent=cv2.distanceTransform(new.astype("uint8"),cv2.DIST_L2,5)
             wt=blur((ramp*reliable*change),10)
-            amp={"Smooth":.54,"Fade":.82,"Stable":.75,"Pair":.80}[g]
+            amp={"Lean":.62,"Sharp":.78,"Arc":.65,"Beam":.80,"Smooth":.54,"Fade":.82,"Stable":.75,"Pair":.80}[g]
             smooth=A+amp*wt
-            if g=="Smooth":
+            if g in ("Lean","Sharp","Arc","Beam"):
+                alt=rgb(b.parent.with_name("facade15-frontpoints-v1")/b.name/"video"/fn)
+                lo=blur(alt-A,7)
+                local=alt-A-lo
+                # Use the second condition to discard contradictory silhouettes.
+                support=np.exp(-np.square(abs(lo).mean(2,keepdims=True)/.19))
+                agree=np.exp(-np.square(blur(abs(alt-v).mean(2),6)[...,None]/.12))
+                gate0=np.exp(-np.square(blur(abs(mean-A).mean(2),10)[...,None]/.115))
+                strength=.38+.62*gate0
+                smooth=A+amp*strength*wt
+                pick=stable*sound/(stable*sound+support+.0001)
+                detail=pick*high*sound+(1-pick)*local*support
+                lowder=pick*(low-bias)*sound+(1-pick)*lo*support
+                if g=="Lean":t=smooth+(.18+.36*agree)*detail+.14*lowder
+                elif g=="Sharp":t=smooth+(.40+.41*agree)*detail+.25*lowder
+                elif g=="Arc":t=smooth+(.14+.55*agree)*detail+.18*lowder
+                elif g=="Beam":t=smooth+.34*local*support+.20*high*sound+.25*lowder
+            elif g=="Smooth":
                 t=smooth+.29*sound*stable*high+.22*sound*(low-bias)
             elif g=="Fade":
                 t=smooth+.43*sound*stable*high+.18*sound*(low-bias)
@@ -209,7 +228,7 @@ def seed(pc,b,d,a,i,g,color):
     cf=np.load(d/f"conf{i:02}.npy")[y,x]
     alpha=.12+.46*cf
     if g=="Raw":alpha[:]=.64
-    if g in ("Fade","Smooth","Stable","Pair"):alpha[:]=.14
+    if g in ("Fade","Smooth","Stable","Pair","Lean","Sharp","Arc","Beam"):alpha[:]=.14
     if g in ("Row","Wall","Band","Rim","Twin","Select","Cross","Line"):alpha[:]=.50
     if g in ("Local","Frame","Span","Plain"):alpha=.25+.48*cf
     if g in ("Edge","Soft","Strip","Tone"):alpha=.08+.22*cf
@@ -231,8 +250,11 @@ def fit(n,g):
     torch.cuda.empty_cache()
     t=start(g,12000)
     pc=torch.load(b/"layers.pt",weights_only=True,map_location="cuda")
+    if g in ("Lean","Sharp","Arc","Beam","Twin","Select","Pair","Cross","Line","Ponly","Duo") and n!=2:
+        from extend_fit import validate
+        validate(b,a,gen)
     colors={i:target(b,d,i,g) for i in gen[1:]}
-    added=0 if g in ("B","Fix","Prior","Stable") else seed(pc,b,d,a,gen[-1],g,colors[gen[-1]])
+    added=0 if g in ("B","Ponly","Duo","Fix","Prior","Stable","Arc") else seed(pc,b,d,a,gen[-1],g,colors[gen[-1]])
     pc["opacity"]=torch.logit(pc["opacity"],eps=1e-6)
     pc["scaling"]=pc["scaling"].clamp_min(1e-8).log()
     opt=torch.optim.Adam([dict(params=[x.requires_grad_(True)],lr=settings["lr"][key]) for key,x in pc.items()],eps=1e-8)
@@ -246,6 +268,9 @@ def fit(n,g):
             main=residual(render(p,K[0],T[0]),src).mean()
             pred=render(p,K[i],T[i])
             aux=residual(pred,colors[i]).mean()
+            if g=="Duo":
+                other=image(b.parent.with_name("facade15-frontpoints-v1")/b.name/"video"/f"{i:02}.png")
+                aux=.5*(aux+residual(pred,other).mean())
             loss=main+.5*aux
             assert torch.isfinite(loss)
             loss.backward()
