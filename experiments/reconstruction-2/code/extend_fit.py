@@ -77,6 +77,9 @@ def prepare(n):
     print(n, "guide area",int((lines>.35).sum()),"agreement",float(agree[new].mean()),flush=True)
 
 
+def recurring(mode):
+    return mode not in ["Ray","Line","Fuse"]
+
 def signal(b,i,mode):
     f=f"{i:02}.png"
     a=rgb(b/"A"/f)
@@ -85,6 +88,8 @@ def signal(b,i,mode):
     p=rgb(pcdir(b)/"video"/f)
     score=guide["lines"][...,None]
     if mode=="Ray":score=score*0
+    if recurring(mode):
+        score=np.load(R/b.name/"guides"/f"pair{i:02}.npy")[...,None]
     low=blur(v-a,6)
     hp=v-a-low
     err=np.abs(low-np.median(low.reshape(-1,3),axis=0)).mean(2,keepdims=True)
@@ -94,6 +99,10 @@ def signal(b,i,mode):
         # Require appearance agreement to inject large brightness changes.
         agree=guide["agree"][...,None]
         target=a+(.8+.2*agree)*hp+(.5+.5*agree)*w*low
+    if mode in ["Focus","Sculpt","Retain"]:
+        # Keep contrast from V, but avoid transferring large smooth residuals.
+        gain=.89 if mode=="Retain" else .96
+        target=a+gain*hp+low*np.exp(-np.square(np.abs(low).mean(2,keepdims=True)/.11))
     # Preserve the target's broad colour, taking the edge contrast from the second clip.
     line=p-.4*blur(p-a,12)
     return np.clip((1-score)*target+score*line,0,1).astype("f")
@@ -108,6 +117,7 @@ def insert(b,d,a,gen,o,pc,mode):
     guide=np.load(o/"guides"/f"{i:02}.npz")
     lines=guide["lines"]
     if mode=="Ray":lines=lines*0
+    if recurring(mode):lines=np.load(o/"guides"/f"pair{i:02}.npy")
     agree=guide["agree"]
     # Only use near foreground if the two videos agree in a local neighbourhood.
     z0=np.load(b/"depth_layers.npy")[0]
@@ -115,6 +125,8 @@ def insert(b,d,a,gen,o,pc,mode):
     near=cv2.morphologyEx(near.astype("uint8"),cv2.MORPH_OPEN,np.ones((5,5),np.uint8))>0
     coherent=blur(agree,6)>.26
     foreground=near & coherent
+    if mode in ["Solid","Sculpt","Retain"]:
+        foreground=near & (blur(agree,8)>.12)
     shape=(lines>.12)&~foreground
     mask=meta["valid"]&(m["new"]|foreground|shape)
     mask=cv2.morphologyEx(mask.astype("uint8"),cv2.MORPH_OPEN,np.ones((3,3),np.uint8))>0
@@ -144,7 +156,27 @@ def insert(b,d,a,gen,o,pc,mode):
     colors[fg]=np.clip((v-.32*blur(v-a0,15))[mask][fg],0,1)
     colors[edge]=np.clip((p-.28*blur(p-a0,15))[mask][edge],0,1)
     alpha=np.where(fg,.9,np.where(edge,.8,.07))
-    size=np.where(fg,.61,.68)*z/np.sqrt(K[0,0]*K[1,1])
+    if recurring(mode):
+        alpha[edge]=.63
+    if mode in ["Solid","Sculpt","Retain"]:
+        # Preserve the actual generated rail colours and use a contiguous footprint.
+        colors[fg]=np.clip((v-.15*blur(v-a0,12))[mask][fg],0,1)
+        alpha[fg]=.95
+        pts=pc["xyz"].cpu().numpy()
+        q=(pts@T[:3,:3].T+T[:3,3])@K.T
+        X,Y=np.floor(q[:,:2]/np.maximum(q[:,2:],.01)).astype(int).T
+        inside=(X>=0)&(X<512)&(Y>=0)&(Y<320)&(q[:,2]>.05)
+        X=X.clip(0,511)
+        Y=Y.clip(0,319)
+        znew=np.zeros_like(D)
+        znew[y,x]=z
+        # Only attenuate points that compete with the new surface in the endpoint
+        # and expand strongly relative to their apparent size in the source.
+        scale=pts[:,2]/np.maximum(q[:,2],.01)
+        conflict=inside&foreground[Y,X]&(znew[Y,X]>0)&(scale>1.8)&(q[:,2]<1.08*znew[Y,X])
+        pc["opacity"][torch.from_numpy(np.flatnonzero(conflict)).cuda()]*=.1
+
+    size=np.where(fg,.74 if mode in ["Solid","Sculpt","Retain"] else .61,.68)*z/np.sqrt(K[0,0]*K[1,1])
     N=len(z)
     extra=dict(xyz=xyz,opacity=alpha[:,None],scaling=np.repeat(size[:,None],3,axis=1),
          rotation=np.tile([1.,0,0,0],(N,1)),features_dc=((colors-.5)/.28209479177387814)[:,None,:],
