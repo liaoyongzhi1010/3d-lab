@@ -116,7 +116,7 @@ def target(b,d,i,g):
             amp=(.8 if g=="Local" else .68)
             alt=A+.90*q*high+amp*q*(low-bias)
             t=t+strength*(alt-t)
-    elif g in ("Row","Wall","Band","Rim","Twin","Select","Cross","Line"):
+    elif g in ("Row","Wall","Band","Rim","Twin","Select","Cross","Line","Fade","Smooth","Stable","Pair"):
         # Continue local colour horizontally from the last visible strip.
         # A smooth directional prior permits small texture, not sharp duplicated objects.
         trusted=A
@@ -137,7 +137,28 @@ def target(b,d,i,g):
         bad=(mismatch>.25)
         sound=np.exp(-np.square(mismatch/.18))
         stable=.25+.75*cf
-        if g=="Row":t=base+.26*stable*sound*high
+        if g in ("Fade","Smooth","Stable","Pair"):
+            # Steer the low frequencies using support near the frontier. Smooth the
+            # extension along y, avoid tiling and use low opacity for uncertain birth.
+            mean=cv2.blur(row,(67,13))
+            change=mean-A
+            reliable=np.exp(-(blur(abs(change).mean(2),10)/.22)**2)[...,None]
+            extent=cv2.distanceTransform(new.astype("uint8"),cv2.DIST_L2,5)
+            wt=blur((ramp*reliable*change),10)
+            amp={"Smooth":.54,"Fade":.82,"Stable":.75,"Pair":.80}[g]
+            smooth=A+amp*wt
+            if g=="Smooth":
+                t=smooth+.29*sound*stable*high+.22*sound*(low-bias)
+            elif g=="Fade":
+                t=smooth+.43*sound*stable*high+.18*sound*(low-bias)
+            elif g=="Stable":
+                t=smooth+.21*stable*sound*high+.15*sound*(low-bias)
+            else:
+                alt=rgb(b.parent.with_name("facade15-frontpoints-v1")/b.name/"video"/fn)
+                lo=blur(alt-A,7)
+                support=np.exp(-np.square(abs(lo).mean(2,keepdims=True)/.15))
+                t=smooth+.24*stable*sound*high+.33*support*(alt-A-lo)+.18*sound*(low-bias)
+        elif g=="Row":t=base+.26*stable*sound*high
         elif g=="Wall":t=.36*A+.64*base+.38*stable*sound*(high+.6*(low-bias))
         elif g=="Band":t=base+.60*stable*sound*high+.31*sound*(low-bias)
         elif g=="Rim":t=base+.78*stable*sound*high+.30*sound*(low-bias)+.18*ramp*ring*(row-mean)
@@ -188,6 +209,7 @@ def seed(pc,b,d,a,i,g,color):
     cf=np.load(d/f"conf{i:02}.npy")[y,x]
     alpha=.12+.46*cf
     if g=="Raw":alpha[:]=.64
+    if g in ("Fade","Smooth","Stable","Pair"):alpha[:]=.14
     if g in ("Row","Wall","Band","Rim","Twin","Select","Cross","Line"):alpha[:]=.50
     if g in ("Local","Frame","Span","Plain"):alpha=.25+.48*cf
     if g in ("Edge","Soft","Strip","Tone"):alpha=.08+.22*cf
@@ -210,7 +232,7 @@ def fit(n,g):
     t=start(g,12000)
     pc=torch.load(b/"layers.pt",weights_only=True,map_location="cuda")
     colors={i:target(b,d,i,g) for i in gen[1:]}
-    added=0 if g in ("B","Fix","Prior") else seed(pc,b,d,a,gen[-1],g,colors[gen[-1]])
+    added=0 if g in ("B","Fix","Prior","Stable") else seed(pc,b,d,a,gen[-1],g,colors[gen[-1]])
     pc["opacity"]=torch.logit(pc["opacity"],eps=1e-6)
     pc["scaling"]=pc["scaling"].clamp_min(1e-8).log()
     opt=torch.optim.Adam([dict(params=[x.requires_grad_(True)],lr=settings["lr"][key]) for key,x in pc.items()],eps=1e-8)
