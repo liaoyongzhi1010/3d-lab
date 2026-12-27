@@ -1,0 +1,9 @@
+{
+  "id": "H16",
+  "sha": "fc7b96bd2f4571e6087b5c5a4d1e65367a2e6dd5608286f0754765fccda5c450",
+  "archive": "0978b488ce21e2160ed91b5aac4ba761f3b85be41e755f7313a8b39e9a8d4452",
+  "input": "06254b35602db96c8d75a715f0ba0c703b67a6766b3655fc71b82aa4dd19c178",
+  "gs": "5ed04daae70639a3708818cb5e26f19d825a7d107773ed043b4bb789402a375e",
+  "max_delta": 0.0,
+  "device": "NVIDIA RTX A6000"
+}

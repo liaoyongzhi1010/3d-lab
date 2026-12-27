@@ -1,0 +1,9 @@
+{
+  "id": "N02",
+  "sha": "ef3e3fc18956fe9c47d0b3838b6968a87e74bb72be74ca9eb4767dae9af78560",
+  "archive": "15159b8647f223d1f84197d98be71fef08f0dfa29bb1d1cf85f6b262c920f4ea",
+  "input": "fb4a02d8edbf1184888e2307d411a24bc4daefcd6ff30d2b5fd007a14658a841",
+  "gs": "77e67d69e9e67e2603613d16165406538956427c53354372574ba64bfc0dea23",
+  "max_delta": 0.0,
+  "device": "NVIDIA RTX A6000"
+}

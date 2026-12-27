@@ -1,0 +1,47 @@
+{
+  "H08": {
+    "name": "挥手玩偶"
+  },
+  "N03": {
+    "name": "四灯支架"
+  },
+  "H16": {
+    "name": "伸手玩偶"
+  },
+  "N02": {
+    "name": "四齿工具"
+  },
+  "H17": {
+    "name": "举臂玩偶"
+  },
+  "N30": {
+    "name": "六灯支架"
+  },
+  "H20": {
+    "name": "侧伸手玩偶"
+  },
+  "N05": {
+    "name": "梳齿架"
+  },
+  "H07": {
+    "name": "小狗"
+  },
+  "N01": {
+    "name": "球头支架"
+  },
+  "G06": {
+    "name": "仙人掌",
+    "path": "parts2/BALANCING_CACTUS",
+    "alias": "X118"
+  },
+  "G09": {
+    "name": "拼装机器人",
+    "path": "repairpool/BUILD_A_ROBOT",
+    "alias": "X128"
+  },
+  "G08": {
+    "name": "玩具秋千",
+    "path": "repairpool/3D_Dollhouse_Swing",
+    "alias": "X127"
+  }
+}

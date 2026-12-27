@@ -1,0 +1,9 @@
+{
+  "id": "H17",
+  "sha": "344a4999ff3b33a142222bedd33d0a94b628e8b6a2a48a8c387f7a9fbb8f2d7a",
+  "archive": "f97a6f04cc1b3879527fce870305c8ed6bb762f4f0c8f6fd03ba1c29e50dcabf",
+  "input": "8442dd1f1a9ba7252240b684aa1431cdd6a57708e7d40d0fa93e38841d791d81",
+  "gs": "45bb18788138afd9a4a67c07022ace8ed7fc94a6437bdbdbe8313dc8cdc7261a",
+  "max_delta": 0.0,
+  "device": "NVIDIA RTX A6000"
+}

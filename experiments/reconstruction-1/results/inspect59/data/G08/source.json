@@ -1,0 +1,9 @@
+{
+  "ID": "X127",
+  "split": "repairpool",
+  "object": "3D_Dollhouse_Swing",
+  "seed": 42,
+  "input_sha": "433e464fd8f184ddb0636110dfbeace400db53686d0a0c898d4bdc84ad4d9970",
+  "reference_sha": "a7a41a740a0fdd209818d4ae80e7cbd805271f41fe963bde617a15fd8902884c",
+  "baseline": "1d01aee010c31ad29809a4db95236c201dae6444f0622bf6fd90893ecd2eb73f"
+}

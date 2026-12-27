@@ -1,0 +1,10 @@
+{
+  "object": "N03",
+  "shape": [
+    "lamp",
+    4,
+    42
+  ],
+  "origin": "procedural, source pixel match",
+  "rgb": "624bb4872b319e95d1316991bd4c26d9534c5fbdc749c399d2c8c50cd2f7a1ff"
+}

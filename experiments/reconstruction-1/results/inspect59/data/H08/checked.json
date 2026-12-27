@@ -1,0 +1,9 @@
+{
+  "seed": 42,
+  "id": "H08",
+  "gt": "fa34f6393e93ddd5941487239efd8b92dcbd3db407e5eff5c71f42aa288b2bc8",
+  "mask": "12cb973b89dcc1531f0744298f645ab10834e16e37e661b3678fbd7cf3b2d896",
+  "input": "311720a0f8abc3919da63332d81b07cc868b40f7d4f22d8180ac623477788dac",
+  "A": "fad13f039b15a2aaf5fae41c78a29b7ad394c831a2232e1418dca3c0308da1d0",
+  "reference": "a1d1ac78cdaa9f740870be787e29bc02f502aa91d9fbdfafef1a4dbfb5ae7a07"
+}

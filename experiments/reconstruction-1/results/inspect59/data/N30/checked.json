@@ -1,0 +1,9 @@
+{
+  "seed": 42,
+  "id": "N30",
+  "gt": "ddd75ad07a4423b3a3a1cde8e629c6e8ea4c8d17886d43e5ab21229a8832a436",
+  "mask": "dd96aec791fa7b89cbbf4ee174aefac972969595d5b0a29681c43895be7dd11f",
+  "input": "de4eb9efc60799295e0383272e461eaeb1ccc29b5c21d650c8ae9baa8b4e97d7",
+  "A": "c4031e643e99f57e542dc8df77a964203a97adc61264be8fcf642aad64f97e4e",
+  "reference": "a6fe53d5e34b3bcdc1c87986f5bb63a47506a1fb02da39c82574d95c32ee3be7"
+}

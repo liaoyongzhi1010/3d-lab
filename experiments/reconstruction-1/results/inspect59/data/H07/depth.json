@@ -1,0 +1,9 @@
+{
+  "id": "H07",
+  "sha": "7d32848edf8fadd168f8f34edba7ee49247197817bf91c4b90984904d21264b1",
+  "archive": "8df0a8a4a2bbbc9b312d649ed5dcbcbff6c332c5378692583ce96143b17cafef",
+  "input": "29559b07c08b7d9301a4cc5372fb2f03f29ee867295dbd6f6661d30f8251910d",
+  "gs": "ca722b6e46610cca85346241abbb4ebe50bfe36a457eb1308b84a856b59e280d",
+  "max_delta": 0.0,
+  "device": "NVIDIA RTX A6000"
+}

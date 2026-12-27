@@ -1,0 +1,9 @@
+{
+  "id": "N30",
+  "sha": "0506ff3925094b9fa657d7eca868c4918271204edbe7955faf1042ede0778e1d",
+  "archive": "7ed1aae262c774170145dac95a72b60dd62563e2f897caf8f7955d6e3a2b729b",
+  "input": "de4eb9efc60799295e0383272e461eaeb1ccc29b5c21d650c8ae9baa8b4e97d7",
+  "gs": "d021c593c5ebc5bc27b5929bd582e83a76be741e4c03af70e1473b131f1967aa",
+  "max_delta": 0.0,
+  "device": "NVIDIA RTX A6000"
+}

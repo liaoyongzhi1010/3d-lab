@@ -1,0 +1,9 @@
+{
+  "id": "N05",
+  "sha": "e5eac9661785ba4121e4ad3596c8f6350ee362c0dc1604121a796c0b89ce4a11",
+  "archive": "6b88cf6bb6b7e85a44a88cc0388efdbe194260b50fb6959d44b818d6ba9f4efd",
+  "input": "5719421da62d4a76011d6d02d74cc71558d0ab8c8b97679c081b9815f746d264",
+  "gs": "ed252e670a771c7434c1824d77428c7498c6f1acf4c9895755918ae27af42c21",
+  "max_delta": 0.0,
+  "device": "NVIDIA RTX A6000"
+}

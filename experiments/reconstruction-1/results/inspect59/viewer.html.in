@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第三章　局部结构与多种子复测</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f8f9;color:#19354a;font:16px/1.6 -apple-system,"PingFang SC",sans-serif}main{max-width:1450px;margin:auto;padding:30px 3vw 65px}h1,h2{line-height:1.35}h1{margin:.25em 0;font-size:clamp(24px,3vw,34px)}h2{margin-top:1.8em;font-size:24px}p{max-width:65em}small{color:#506b7b}.links,.ctrl{display:flex;align-items:center;gap:8px 18px;flex-wrap:wrap}.ctrl{margin:24px 0 12px;padding:11px 15px;background:white;border-radius:10px;border:1px solid #dce5e9}a{color:#006761;text-underline-offset:4px}select,button{font:inherit;border:1px solid #c1d0d5;padding:6px 9px;border-radius:6px;background:white;color:inherit;cursor:pointer}button.active{background:#075d58;color:white}#views{display:flex;gap:3px}#single{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}figure{margin:0;min-width:0}figcaption{font-size:16px;font-weight:600;padding:7px 4px}canvas{width:100%;display:block;background:#808080}.small{width:100%;height:auto;display:block}#extra{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:760px}summary{cursor:pointer;padding:.7em 0;font-weight:600;color:#015950}.wide{overflow:auto}table{font-variant-numeric:tabular-nums;border-collapse:collapse;background:white;min-width:690px;width:100%}td,th{text-align:right;padding:9px 12px;border-bottom:1px solid #e1e9ed}td:first-child,th:first-child{text-align:left}th{background:#e4efee}#scores{padding:9px 0 3px;font-size:15px;font-variant-numeric:tabular-nums}details{border-bottom:1px solid #d4e0e6}.note{padding:10px 15px;border-left:3px solid #08796b;background:#e9f4f1}img{max-width:100%}@media(max-width:760px){#single{grid-template-columns:1fr 1fr}.ctrl{gap:9px}figcaption{font-size:14px}}
+</style></head>
+<body><main>
+<small>第三章　/　19　　单图生成六视图　·　RTX A6000</small>
+<h1>同一个部件，换个角度还在吗？</h1>
+<nav class="links"><a href="figures/plate-success.png">四灯示例</a><a href="figures/plate-selected.png">正文对照</a><a href="figures/plate-fresh.png">新种子 5903</a><a href="figures/plate-sockets.png">四灯复测</a><a href="figures/angle-summary.png">两种方法</a><a href="#table">多种子结果</a><a href="figures/plate-bulbs.png">灯头分离</a><a href="figures/old-five.png">五种子复测</a><a href="figures/plate-count.png">五齿对照</a><a href="figures/cause.png">复核位置</a><a href="figures/plate-tail.png">悬空尾巴</a><a href="figures/plate-occlusion.png">正常遮挡</a><a href="figures/plate-reference.png">历史手臂冲突</a><a href="pairs.csv">逐组明细</a><a href="paper/">论文用图</a><a href="REPRODUCE.md">复现步骤</a></nav>
+<div class="ctrl"><label>对象 <select id="obj"></select></label><label>种子 <select id="seed"></select></label><div id="views"></div><label><input id="box" type="checkbox" checked> 标注观察区</label><a id="full" href="#">六视图原图</a></div>
+<div id="single"></div><div id="scores"></div><p class="note" id="room"></p>
+<details open><summary>输入、深度和控制区域</summary><div id="extra"></div><p><small>黄色表示通过复核的候选区，青色越亮表示周围引导减弱越多，深蓝表示保留固定强度。未标红的机位也可自由对照。</small></p></details>
+<details><summary>展开当前样本的所有视角</summary><img id="complete" class="small" alt="全部视角"></details>
+<h2 id="table">固定引导 → 跨视角复核</h2>
+<div class="wide"><table><thead><tr><th>样本组</th><th>物体</th><th>配对数</th><th>MEt3R ↓</th><th>LPIPS ↓</th><th>两项均改善</th></tr></thead><tbody>__TABLE__</tbody></table></div>
+<p class="note">复测中的种子 42 已在首轮出现，旧例五个种子包含本次追加的两个。各行不可直接相加。点击 V1 至 V6 检查露出、遮挡与连接，整体分数只作辅助。</p>
+<img class="small" alt="三种子与五种子对照" src="figures/seeds.png">
+<details><summary>查看首轮 13 件逐物体差值</summary><img class="small" src="figures/overview.png" alt="逐物体差值"></details>
+<script>
+const rows=__ROWS__,boxes=__BOXES__
+const $=k=>document.getElementById(k)
+let v=5,revision=0
+const ids=[...new Set(rows.map(r=>r.id))]
+for(const i of ids)$('obj').add(new Option(i+'  '+rows.find(r=>r.id===i).name,i))
+for(let i=1;i<=6;i++){
+ const b=document.createElement('button');b.textContent='V'+i;b.onclick=()=>{v=i;render()};$('views').appendChild(b)
+}
+const draw=(r,j,label,dest,rev)=>{
+ const f=document.createElement('figure'),c=document.createElement('canvas'),t=document.createElement('figcaption')
+ c.width=c.height=640;t.textContent=label;f.append(t,c);$(dest).appendChild(f)
+ const img=new Image(),ctx=c.getContext('2d')
+ img.onload=()=>{
+  if(rev!==revision)return
+  ctx.fillStyle='#808080';ctx.fillRect(0,0,640,640)
+  if(!j){ctx.drawImage(img,0,0,640,640);return}
+  ctx.drawImage(img,320*((v-1)%2),320*Math.floor((v-1)/2),320,320,0,0,640,640)
+  const b=boxes[r.id]?.[v]
+  if($('box').checked&&b)for(const [co,w] of [['white',6],['#db1620',4]]){
+   ctx.strokeStyle=co;ctx.lineWidth=w;ctx.strokeRect(...b.map(n=>n*2))
+  }
+ }
+ img.src=r.links[j]
+}
+function render(){
+ const rev=++revision,r=rows.find(t=>t.id===$('obj').value&&t.seed===$('seed').value)
+ Array.from($('views').children).forEach((b,i)=>b.classList.toggle('active',v===i+1))
+ $('full').href=$('complete').src=r.links[7];$('single').replaceChildren();$('extra').replaceChildren()
+ const real=r.seed==='5903'
+ ;['无引导 A','固定引导 F',real?'方向性检查 R':'跨视角复核 K','同机位真值'].forEach((s,k)=>draw(r,k+2,s,'single',rev))
+ $('room').textContent=(real?'种子 5903 为锁定规则后实跑。':'此处对照原方法 K。方向性检查 R 在生成前的决定为')+(r.active?'启用局部减弱，输出与 K 相同。':'保留固定引导，输出与 F 相同。下图候选范围未用于 R。')
+ ;['输入图像','TGS 深度','候选区与作用范围'].forEach((s,k)=>draw(r,[0,1,6][k],s,'extra',rev))
+ const f=r.values[1],k=r.values[2]
+ $('scores').textContent='整组六视图　固定 → '+(real?'方向性检查':'复核')+'　'+['MEt3R ↓','LPIPS ↓','IoU ↑'].map((s,i)=>s+' '+f[i].toFixed(5)+' → '+k[i].toFixed(5)).join('　')
+}
+function prepare(){
+ $('seed').replaceChildren()
+ for(const r of rows.filter(t=>t.id===$('obj').value))$('seed').add(new Option(r.seed,r.seed))
+ if(!boxes[$('obj').value]?.[v])v=Number(Object.keys(boxes[$('obj').value]||{})[0]||1)
+ render()
+}
+$('obj').onchange=prepare;$('seed').onchange=render;$('box').onchange=render;prepare()
+</script></main></body></html>

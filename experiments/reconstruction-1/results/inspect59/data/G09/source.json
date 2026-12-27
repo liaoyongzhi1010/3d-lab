@@ -1,0 +1,9 @@
+{
+  "ID": "X128",
+  "split": "repairpool",
+  "object": "BUILD_A_ROBOT",
+  "seed": 42,
+  "input_sha": "0807419d041255155849b08e7720b8e526a24bc7238aec22bd542933b8ca360e",
+  "reference_sha": "990c20b1241cc713d59d1329351d93f2b5ee1390e370bcdbe93c56a9cb1d7ec1",
+  "baseline": "08eed1bc95753218e0a5119508bfab82795c04995ccce87dee9d62b2852db5da"
+}

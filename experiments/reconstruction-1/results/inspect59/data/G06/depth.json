@@ -1,0 +1,9 @@
+{
+  "id": "G06",
+  "sha": "982f223365a005b7c4069334ea3e7fd282bc7661761d0836677ea5b484412169",
+  "archive": "1c88ec3041d81a734322cea73ba02af4ebd291e9fccaf84ba070865fea29e2b2",
+  "input": "345546eb4a73a99561be32b18270e194d44a79ec3b2d4f042bd035d014313cd6",
+  "gs": "ec7e7bddb6d56c8316a6a0af7cdd78adaa3e481fa2e1b8ac36219e3344d58f17",
+  "max_delta": 0.0,
+  "device": "NVIDIA RTX A6000"
+}

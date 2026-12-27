@@ -1,0 +1,13 @@
+{
+  "device": "NVIDIA RTX A6000",
+  "trace": [],
+  "arm": "F",
+  "id": "H18",
+  "seed": 2026,
+  "steps": 36,
+  "rgb": "2706d918c5112d810788380e3a1e5fb3cbd6f6e969a5c1ff2b6322b0476d8293",
+  "input": "fc5811fef0563a35ae4ec8f8e831b71ef30d6ddff21d5188c3c2540dd01c2457",
+  "reference": "e3f9afc7f82d6693786933d67f17cd1b3c6a51b7c749296562414359a99704fb",
+  "depth": "c2adbec589e58333d9abde0eaa07d35cd5e2a1c12401f5422ca5acf755a24876",
+  "strength": null
+}

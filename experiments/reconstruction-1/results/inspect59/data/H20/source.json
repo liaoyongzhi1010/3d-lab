@@ -1,0 +1,13 @@
+{
+  "ID": "H20",
+  "split": "procedural",
+  "object": "reach",
+  "shape": [
+    "reach",
+    1,
+    -70
+  ],
+  "input_sha": "8eb6afa20de9af54aedf471de659971b07d0b65d8686f99557131149ce3c0bc9",
+  "reference_sha": "2728138b9ac35591f2188bf6631408ef5c22b937731753c1f68d9c257a04b2e9",
+  "seed": 42
+}
