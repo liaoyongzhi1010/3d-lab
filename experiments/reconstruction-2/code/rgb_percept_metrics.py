@@ -34,9 +34,9 @@ def tensor(img):
 
 
 @torch.no_grad()
-def evaluate(step):
+def evaluate(step, groups=LOSSES, reports=REPORTS):
     assert step in CHECKPOINTS
-    folder = REPORTS / str(step)
+    folder = reports / str(step)
     folder.mkdir(exist_ok=True, parents=True)
     torch.set_num_threads(2)
     net = lpips.LPIPS(net="alex", version="0.1", spatial=True, verbose=False).cpu().eval()
@@ -46,7 +46,7 @@ def evaluate(step):
         held, end = cases[c][3:5]
         models = {"A": base / "A"}
         control = None
-        for m in LOSSES:
+        for m in groups:
             run = ROOT / c / m
             sub = run / str(step)
             manifest = json.loads((run / "manifest.json").read_text())
@@ -61,7 +61,7 @@ def evaluate(step):
             stat = json.loads((sub / "stats.json").read_text())
             assert stat["step"] == step and stat["sha256"] == digest(sub / "layers.pt")
             costs.append(stat)
-            shutil.copyfile(run/"manifest.json",REPORTS/f"{c}-{m}.json")
+            shutil.copyfile(run/"manifest.json",reports/f"{c}-{m}.json")
             models[m] = sub
         for split, ids in [("source", [0]), ("video_fit", [end]), ("endpoint", [end]), ("holdout", held)]:
             for i in ids:
@@ -118,11 +118,11 @@ def evaluate(step):
     dump(folder/"macro.csv",macro)
     merged = []
     for n in CHECKPOINTS:
-        f = REPORTS / str(n) / "macro.csv"
+        f = reports / str(n) / "macro.csv"
         if f.exists():
             with f.open() as inp:
                 merged.extend(csv.DictReader(inp))
-    dump(REPORTS/"progress.csv",merged)
+    dump(reports/"progress.csv",merged)
     print("validated",step,len(rows),"region scores",flush=True)
 
 
