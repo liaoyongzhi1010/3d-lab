@@ -1,0 +1,12 @@
+{
+  "id": "X217",
+  "group": "generation",
+  "input": "666f49e8e4fc2aacfd3227206426e28cca9ccbbf7008dae5b7ead769846df976",
+  "gs": "cda6278f99763f2db1ead95dcbe3270447ef31d18b56a373aac5f8a5b2bde01b",
+  "archive": "5466433f5a0e182a0b6b37ac1aa4afaf93edc7e752e9b7678513e587e66349ea",
+  "result": "f0833fde826e63d7beae0caabf67edea055b44b32dbd6863e97d2f119173aec7",
+  "depth_diff": 0.0,
+  "confidence_diff": 0.0,
+  "device": "NVIDIA RTX A6000",
+  "code": "5a4e22d7f45b13009fb2b01eb6f0d542c13897ffa66b5e302d6a28f2405068b3"
+}

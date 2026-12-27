@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "groups": "Main 30 input checks + separate 5 older dev. Secondary 26 generation inputs (may overlap, match file hashes). Same definitions, never pool groups.",
+  "primary": "Relative uncalibrated confidence C from the unchanged chapter47 implementation = alpha * S * exp(-sigma/0.105). Alternatives alpha alone, depth concentration alone, source support alone, and previous local thickness negative. No GT for inference.",
+  "target": "Depth in camera Z, no rescaling or alignment. Main reliable definition = TGS FG present, GT FG present and abs(pred-GT)/GT <= 0.05. On TGS foreground an extra surface is unreliable. Missing TGS has no score, report GT coverage. Separate overlap-only diagnostic. Repeat at 0.025, 0.10.",
+  "metrics": "Compute AUROC per view (probability a reliable pixel outranks an unreliable pixel, ties 0.5). Also split by within-view confidence into quintiles, from low to high. Compare absolute relative deviation on overlap separately, count cases above chance. Average views per input then inputs equally. Red boxes keep original bridge regions; secondary boxes chosen only from error/confidence for illustration.",
+  "generation": "Recheck archived 26 input four-arm experiment, no image changes. Fixed depth remains reference. Do not infer 3D quality or new generation results from depth ranking."
+}

@@ -1,0 +1,106 @@
+{
+  "H03": {
+    "name": "树形架"
+  },
+  "H07": {
+    "name": "小狗"
+  },
+  "H08": {
+    "name": "挥手玩偶"
+  },
+  "H11": {
+    "name": "机器人"
+  },
+  "H12": {
+    "name": "正面玩偶"
+  },
+  "H16": {
+    "name": "伸手玩偶"
+  },
+  "H17": {
+    "name": "举臂玩偶"
+  },
+  "H20": {
+    "name": "侧伸手玩偶"
+  },
+  "N01": {
+    "name": "球头支架"
+  },
+  "N02": {
+    "name": "四齿工具"
+  },
+  "N03": {
+    "name": "四灯支架"
+  },
+  "N05": {
+    "name": "梳齿架"
+  },
+  "N07": {
+    "name": "四柱长椅"
+  },
+  "N09": {
+    "name": "三脚凳"
+  },
+  "N25": {
+    "name": "五柱长椅"
+  },
+  "N30": {
+    "name": "六灯支架"
+  },
+  "G01": {
+    "name": "三轮车",
+    "path": "bridge33/Lalaloopsy_Peanut_Big_Top_Tricycle"
+  },
+  "G02": {
+    "name": "挖掘机",
+    "path": "bridge33/MINI_EXCAVATOR"
+  },
+  "G03": {
+    "name": "提篮",
+    "path": "bridge33/Spritz_Easter_Basket_Plastic_Teal"
+  },
+  "G04": {
+    "name": "木制玩具",
+    "path": "cross32/PEEKABOO_ROLLER"
+  },
+  "G05": {
+    "name": "家具组",
+    "path": "cross32/KID_ROOM_FURNITURE_SET_1"
+  },
+  "G06": {
+    "name": "仙人掌",
+    "path": "parts2/BALANCING_CACTUS"
+  },
+  "G07": {
+    "name": "玩具小狗",
+    "path": "parts2/SIT_N_WALK_PUPPY"
+  },
+  "G08": {
+    "name": "玩具秋千",
+    "path": "repairpool/3D_Dollhouse_Swing"
+  },
+  "G09": {
+    "name": "拼装机器人",
+    "path": "repairpool/BUILD_A_ROBOT"
+  },
+  "G10": {
+    "name": "花园秋千",
+    "path": "repairpool/GARDEN_SWING"
+  },
+  "G11": {
+    "name": "直升机",
+    "path": "repairpool/HELICOPTER"
+  },
+  "G12": {
+    "name": "四腿桌",
+    "path": "thin/3D_Dollhouse_TablePurple"
+  },
+  "G13": {
+    "name": "双头龙",
+    "path": "thin/Animal_Planet_Foam_2Headed_Dragon"
+  },
+  "G14": {
+    "name": "剪刀",
+    "path": "thin/Diamond_Visions_Scissors_Red"
+  }
+}

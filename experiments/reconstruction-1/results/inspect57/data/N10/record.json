@@ -1,0 +1,12 @@
+{
+  "id": "N10",
+  "group": "dev",
+  "input": "d8a6ec10043c82bcbf5576c0105b9a17fb27a9e7308792b8a0bdf29e65063f13",
+  "gs": "a11adb4367cfefd460bcfb85d549023cc3f3a6676849521133bc55894cfee783",
+  "archive": "3c693e9cc64e8b477ec02d230f208f0dfaa67c96a3800563d58a35279a3d4de7",
+  "result": "f599cb7dc16ba999cfd6f15a015a58bb208648429966cda1e379f48d5858aac8",
+  "depth_diff": 0.0,
+  "confidence_diff": null,
+  "device": "NVIDIA RTX A6000",
+  "code": "5a4e22d7f45b13009fb2b01eb6f0d542c13897ffa66b5e302d6a28f2405068b3"
+}

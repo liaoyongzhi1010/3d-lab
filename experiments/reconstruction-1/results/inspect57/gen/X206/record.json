@@ -1,0 +1,12 @@
+{
+  "id": "X206",
+  "group": "generation",
+  "input": "ade4ee8b77a497af7ffdd3cb32eb13d96ad405150d4edb9d1af2e48a6a8463b3",
+  "gs": "9a7ff32251e00143a6d32919754aa6257e8545ab22109bdffb6b1d1092ef73dc",
+  "archive": "1bded414f3390408e56c919d0028a2bc83f90b629dee37a6a71555fc16618063",
+  "result": "3e45159995a342e2765a99049abbe6851663b1f87bcc818cc107f054f33da42d",
+  "depth_diff": 0.0,
+  "confidence_diff": 0.0,
+  "device": "NVIDIA RTX A6000",
+  "code": "5a4e22d7f45b13009fb2b01eb6f0d542c13897ffa66b5e302d6a28f2405068b3"
+}

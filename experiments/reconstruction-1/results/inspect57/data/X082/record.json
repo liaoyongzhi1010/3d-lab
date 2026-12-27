@@ -1,0 +1,12 @@
+{
+  "id": "X082",
+  "group": "dev",
+  "input": "90b74002335989d7e4d45900459c6869f303d92ae56d302edf9239b59863bd8f",
+  "gs": "63239372b4089fc13305edc859dc309c15aaa6919aa37d5ad5b77a9d64614a7f",
+  "archive": "2d26f4f212b6029b061d3035de4046a453647eb6a543397b937daf37eb5d0387",
+  "result": "f9af95ebd693ed9fd0c7cacade5c3ead8b323ed6e23cfd8d61527c9ee85335bd",
+  "depth_diff": 0.0,
+  "confidence_diff": null,
+  "device": "NVIDIA RTX A6000",
+  "code": "5a4e22d7f45b13009fb2b01eb6f0d542c13897ffa66b5e302d6a28f2405068b3"
+}

@@ -1,0 +1,111 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>第三章　共享三维先验引导的单图多视图生成</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f9;color:#183349;font:17px/1.95 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}article{max-width:1120px;background:white;margin:auto;padding:34px clamp(18px,5vw,80px) 80px}h1{font-size:clamp(26px,3.1vw,38px);line-height:1.45}p{margin:1em auto;max-width:840px;text-align:justify;overflow-wrap:anywhere}h2,h3{line-height:1.55;scroll-margin-top:80px}h2{font-size:26px;margin:56px 0 15px;border-top:2px solid #136e6c;padding-top:24px}h3{font-size:20px;margin:31px auto 14px;max-width:840px}figure{margin:30px auto}img{width:100%;display:block}figcaption{font-size:15px;color:#455e75;text-align:center;margin:6px 0}a{color:#006c75;text-underline-offset:4px}table{width:100%;border-collapse:collapse;line-height:1.5;font-size:15px;font-variant-numeric:tabular-nums}td,th{text-align:center;border-bottom:1px solid #d7e2e8;padding:10px 7px}td:first-child{text-align:left}th{color:#fff;background:#235264}tbody tr:nth-child(even){background:#f2f7f8}nav{display:flex;flex-wrap:wrap;gap:18px;position:sticky;top:0;background:#fff;border-bottom:1px solid #cedae6;padding:12px 0;z-index:1}nav a{font-size:15px;font-weight:bold;text-decoration:none}.links{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0;font-size:15px}select,button{padding:8px 12px;font:inherit;color:inherit;margin:6px;background:white;border:1px solid #a2bbc9;border-radius:5px}button{cursor:pointer}section{text-align:center;background:#f5f8fb;padding-top:10px}header{font-weight:600;color:#126d6e;letter-spacing:1px;font-size:14px}
+@media(max-width:700px){body{font-size:16px}table{font-size:13px;display:block;overflow-x:auto}h2{font-size:21px}td,th{min-width:66px}nav{gap:10px}}@media print{nav,section,.links,.extra{display:none}article{padding:0}body{font-size:12pt}figure,table,tr{break-inside:avoid}h2,h3{break-after:avoid}img{max-height:78vh;object-fit:contain}a{color:inherit;text-decoration:none}}
+</style>
+<article id="top"><header>单图多视图生成　/　实验与分析</header><h1>第三章　共享三维先验引导的单图多视图生成</h1><nav><a href="#s1">3.1</a><a href="#s2">3.2</a><a href="#s3">3.3</a><a href="#s4">3.4</a><a href="#s5">3.5</a><a href="#s6">3.6</a><a href="#gallery">逐件图册</a><a href="#data">数据</a><a href="#top">↑</a></nav><p>同一只玩偶的手，在正面举过头顶，转到另一侧却垂在身边。两张图单独看都合理，合在一起却要求同一条手臂处于两个位置。本文研究的问题是，能否利用单张图像预测一份共享几何，在生成六个视角时减少这类冲突，同时保留原物体的外观和形状。</p>
+<p>本章在推理阶段引入几何条件，所有网络权重保持冻结。首先将同一组三维高斯渲染为六张深度图，随后用与目标相机对应的深度约束联合生成。通过交换相机条件、改变控制时序和检验深度可靠性，本章分别考察对应关系、先验误差与引导强度的影响。</p>
+<h2 id="s1">3.1　多视图生成中的跨视图几何不一致问题</h2>
+<h3>3.1.1　同一物体能否解释六个视角</h3>
+<p>设输入图像为 I，目标相机为 Π₁ 至 Π₆，生成图像为 Î₁ 至 Î₆。对于静止物体，若一组三维表面和部件关系能够同时解释各个投影，则各图在几何上相容。视角改变会带来遮挡、透视缩短和可见区域变化。判断冲突时先确认部件身份，再检查当前相机能否看到该部件，最后比较数量、相对位置或连接关系。</p>
+<p>本章先查无引导的六视图，再借助真值图像（GT）核对遮挡。同一部件在不同可见视角中互相矛盾，记作跨视图冲突。若六张都画成相同的错误形状，记作共同形状偏差。二者都可能影响后续重建，但成因和判断方式不同。本章没有测量下游重建误差。</p>
+<figure><a href="figures/gallery.png"><img src="figures/gallery.png" alt="图 3-1　无引导生成中的候选冲突。红框标出比较位置，遮挡无法排除时不判作修复。"></a><figcaption>图 3-1　无引导生成中的候选冲突。红框标出比较位置，遮挡无法排除时不判作修复。</figcaption></figure>
+<h3>3.1.2　将一致性与保真度分开检验</h3>
+<p>六柱椅背提供了一个可计数的例子。观察横梁两端都能看见的 V2 和 V5，计入左右边柱。无引导输出分别出现 5 根和 4 根，固定引导后变成 6 根和 7 根，GT 为 6 根和 6 根。两视角平均绝对计数误差从 1.5 降到 0.5，视角间的计数差仍为 1。这说明更接近真值的输出仍然可能在视角之间发生冲突。</p>
+<figure><a href="figures/chair.png"><img src="figures/chair.png" alt="图 3-2　X082 椅背计数。编号对应实际可见的立柱，坐标随数据归档。"></a><figcaption>图 3-2　X082 椅背计数。编号对应实际可见的立柱，坐标随数据归档。</figcaption></figure>
+<p><b>表 3-1　局部判读规则与例子</b></p>
+<table><thead><tr><th>观察位置</th><th>需要核实的证据</th><th>归类</th></tr></thead><tbody><tr><td>H05 玩偶的手和肩</td><td>同一只手在 V1、V5 相对肩部的高度</td><td>姿态冲突</td></tr><tr><td>X082 椅背</td><td>被同一对边柱包围的支撑数量</td><td>数量冲突</td></tr><tr><td>T10 三脚凳</td><td>V2、V4 都画出四条腿</td><td>共同形状偏差</td></tr><tr><td>X212 双头龙</td><td>一侧的头可能被另一侧遮挡</td><td>证据不足，保留连续指标</td></tr></tbody></table>
+<p>红框用于复查，不能作为输入条件。局部案例未经独立盲评，后文报告的指标胜场只统计指标变化。</p>
+<h2 id="s2">3.2　由一组三维高斯构造六视角条件</h2>
+<h3>3.2.1　几何与外观沿两条路径传递</h3>
+<p><a href="https://arxiv.org/abs/2310.15110">Zero123++</a> 在一次扩散过程中联合生成多个视角。<a href="https://openaccess.thecvf.com/content/CVPR2024/papers/Zou_Triplane_Meets_Gaussian_Splatting_Fast_and_Generalizable_Single-View_3D_Reconstruction_CVPR_2024_paper.pdf">TGS</a> 可以从单张物体图像预测三维高斯。本文利用这一表示能够向不同相机投影的性质，将同一个几何估计用于全部视角。与为每个目标视角分别估深相比，这一构造显式共享三维位置。共享估计本身也有可能出错，错误会随投影传给多个视角。</p>
+<figure><a href="figures/pipeline.png"><img src="figures/pipeline.png" alt="图 3-3　实线为生成主流程，虚线为可靠性与控制时序实验。GT 仅用于评估。"></a><figcaption>图 3-3　实线为生成主流程，虚线为可靠性与控制时序实验。GT 仅用于评估。</figcaption></figure>
+<p>输入经过前景分割和源相机对齐。几何路径使用三通道复制的亮度图与前景掩码，TGS 一次预测 16,384 个高斯，保留中心、旋转、尺度和不透明度。外观路径将居中的彩色参考图直接送入生成器，为纹理、颜色和身份提供信息。由此，几何条件失准时仍可检查同一参考图在不同控制策略下的表现。实验依赖已知相机与前景，适用范围限于具有相应对齐条件的物体图像。</p>
+<h3>3.2.2　按相机渲染并编码深度</h3>
+<p>令 wᵢ 为某一像素处第 i 个高斯经前方遮挡衰减后的贡献，zᵢ 为其中心沿相机光轴的深度。累积不透明度 α 和期望深度 D 的计算如下。</p>
+<p><b>α = Σᵢ wᵢ　　D = Σᵢ wᵢ zᵢ / max(α, ε)　　　　　　　　　（3-1）</b></p>
+<p>取 ε = 10⁻⁶，保留 α 大于 0.5 的前景。六个相机的方位角依次为 30°、90°、150°、210°、270°、330°，仰角在 30° 和 −20° 之间交替。每张图为 320 × 320 像素。按行依次拼为三行两列，横向 640 像素、纵向 960 像素。</p>
+<p>生成时每张图分别按其前景最小值和最大值归一化。深度条件保留本视角的远近关系与共享形状的投影，绝对尺度不再直接可比。评估时使用归一化前的相机 Z 深度，与同一相机的 GT 比较，不进行事后尺度拟合。</p>
+<h2 id="s3">3.3　深度可靠性评估与控制策略</h2>
+<h3>3.3.1　射线上的信息能否反映真实误差</h3>
+<p>当多个深度不同的表面同时贡献于一个像素，期望深度可能落在表面之间。反过来，位于错误位置的一层密集高斯也能给出稳定的深度。为检验这两种情况，本文分别观察累积不透明度、深度离散程度和源视角支持度。沿射线衡量深度离散程度可参见<a href="https://arxiv.org/html/2612.15426v1">三维高斯不确定性研究</a>，用可靠性调节深度监督的相关工作可参见 <a href="https://arxiv.org/abs/2502.14684">CDGS</a>。本章在推理阶段读取已有高斯的投影量，不训练置信度网络。</p>
+<p><b>σ² = max(Σᵢ wᵢ zᵢ² / max(α, ε) − D², 0)　　　　　　　（3-2）</b></p>
+<p>原有综合分数 C 在不透明度上叠加源视角支持度 S 和深度集中程度。S 为各高斯源视角分数的投影加权平均。高斯中心投到输入掩码外时得 0.10，落在内部时得 0.42 + 0.58 αₛ exp[−0.5 (Δz / 0.06)²]，其中 Δz 是中心与源视角渲染表面的深度差。常数沿用此前实现。</p>
+<p><b>C = α S exp(−σ / 0.105)　　　　　　　　　　　　　　　　（3-3）</b></p>
+<p>源视角看不见的背面仍可能正确，多个分数相乘会使任何一个偏低的分量压低结果。为此，在原方案检验后追加一个简单对照 R。分别在单个视角的预测前景内对 α 和 −σ 排序，取两个百分位的均值。若前景像素数为 n，定义 r(x) = (rank(x) − 0.5) / n，秩从 1 开始，并列取平均。</p>
+<p><b>R = [r(α) + r(−σ)] / 2　　　　　　　　　　　　　　　　（3-4）</b></p>
+<p>R 无需按物体设阈值，也不需要源图颜色或部件布局规则。R 是相对排序，整张图都出错时依然会有高分区域。C 和 R 均未作概率校准，不能把 0.8 解读为 80% 正确率。</p>
+<h3>3.3.2　固定引导与控制强度消融</h3>
+<p>主流程用 <a href="https://github.com/SUDO-AI-3D/zero123plus">Zero123++ v1.1 配套的预训练 Depth ControlNet</a>，全程控制系数为 0.75。为分辨时序变化和空间权重各自的作用，在同一深度、同一参考图、同一随机种子下增加等平均强度的对照。</p>
+<p><b>表 3-2　同一生成器中的控制条件</b></p>
+<table><thead><tr><th>组别</th><th>前 18 步</th><th>后 18 步</th><th>检验内容</th></tr></thead><tbody><tr><td>A 无引导</td><td>关闭</td><td>关闭</td><td>原始六视图</td></tr><tr><td>F 固定引导</td><td>0.75</td><td>0.75</td><td>共享几何的净变化</td></tr><tr><td>T 仅分时</td><td>0.875</td><td>0.625</td><td>引导时间分配</td></tr><tr><td>P 原置信度分时</td><td>0.75 + a(C)</td><td>0.75 − a(C)</td><td>增加空间差异</td></tr><tr><td>R 双分量分时</td><td>0.75 + a(R)</td><td>0.75 − a(R)</td><td>只替换 P 的分数，事后追加</td></tr><tr><td>W 相机错位</td><td>0.75</td><td>0.75</td><td>仅交换 V2 和 V4 的深度</td></tr></tbody></table>
+<p>对分数图作 8 × 8 平均池化得到每视角 40 × 40 的 c，取该视角所有格子的均值 c̄。空间调幅为 a = 0.125 (1 + c − c̄)。先在各视角内缩放，再与 13 个控制残差的空间尺寸对应。高分位置在早期受更强约束，晚期约束相应减弱。同一位置跨 36 步的算术平均控制强度为 0.75。由于去噪过程非线性，平均系数一致仍可能产生不同的图像。</p>
+<p>这一对照只改变残差系数。所有实验保持高斯及渲染深度原样，不做局部补洞、形态修补、候选选优或参数训练。</p>
+<h2 id="s4">3.4　实验设置与评价方法</h2>
+<h3>3.4.1　数据来源与配对方式</h3>
+<p>生成实验选取 26 个物体。诊断组 14 件用于发现错误模式，另有 12 件补充样本，包括 6 件扫描资产的渲染图和 6 件合成物体。扫描资产具有真实物体的几何来源，实验输入仍为渲染图。9 件疑似冲突样本来自诊断组，仅用于附加错位实验。物体由既有素材池选取，部分无引导图在选样时已经观察过，因此不能用其估计自然图像中错误的发生率。</p>
+<p>几何可靠性单独考察 30 件物体，其中 14 件为扫描资产，16 件为合成物体。此前用于确定检查位置的 5 件开发样本单列，不纳入 30 件的均值。另在上述 26 个生成输入上复核相同分数。逐张对比输入文件的 SHA-256 后，生成组与几何主组重合 3 张，与开发组重合 5 张。不同用途的数据分别报告，不合并计数。</p>
+<p>生成实验在 NVIDIA RTX A6000 上使用半精度推理，Euler ancestral 采样 36 步。每件物体的参考裁剪、随机种子与相机顺序保持一致，主表除 X214 用 2026、X174 用 2718 外均用 42。沿用并校验 A、F、T、P 既有结果。重新从归档高斯渲染的深度与两批原始记录逐像素相同，26 件输入重算的 C 与 P 所用数值也完全相同。R 使用同一扩散模型重新生成，另将 H05 的 F 复跑一次，图像哈希与原记录一致。</p>
+<h3>3.4.2　六视图一致性和图像保真度</h3>
+<p><a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Asim_MET3R_Measuring_Multi-View_Consistency_in_Generated_Images_CVPR_2025_paper.pdf">MEt3R</a> 用图像对之间的几何对应比较共见区域的特征差异。本文在 256 分辨率使用 MASt3R、DINO16 和 FeatUp，按 V1 至 V6 首尾相连的顺序评估六对相邻视图，越低越好。指标依赖可匹配区域，可能漏掉消失的小部件。跨越多个机位的姿态冲突另由对应局部图核对。</p>
+<p><a href="https://openaccess.thecvf.com/content_cvpr_2018/papers/Zhang_The_Unreasonable_Effectiveness_CVPR_2018_paper.pdf">LPIPS</a> 采用 AlexNet v0.1，在 320 分辨率逐视角比较生成图和 GT，越低表示同机位感知差异越小。前景 IoU 计算生成掩码和 GT 掩码的交并比，越高越好。二者无法单独证明六张图互相一致。另以轮廓无支持率检查视角相容性，沿前景射线在相机深度 0.9 至 3.1 均匀采样 144 点，若找不到一个同时投到其他五张前景掩码内的位置，记为无支持。掩码容差为 1 像素，该项对分割误差敏感。</p>
+<h3>3.4.3　深度排序的检验方法</h3>
+<p>对 TGS 有预测的像素，若 GT 也有前景且绝对相对误差 |D − Dgt| / Dgt 不超过 5%，则记为可靠。GT 背景上多出的表面计为不可靠。GT 有前景而 TGS 缺失的像素没有可用分数，另报 GT 前景覆盖率。5% 是本文选取的操作阈值，并用 2.5% 和 10% 复查。30 件的平均覆盖率为 79.62%，预测前景中满足要求的比例为 62.07%。</p>
+<p>使用 AUROC 衡量正确像素排在错误像素之前的概率，并列计半分，0.5 对应随机排序。依次在全部预测前景、仅双方共有的前景、仅检查前景是否存在三种口径下计算。每个视角另分五个等量分组，比较最高分组和最低分组的可靠像素比例。并列跨组时按比例分配。所有主表先在物体内平均六个视角或相邻视图对，再对物体等权平均。配对差值采用后者减前者，以物体为单元进行 10,000 次有放回重采样，给出 95% 经验区间。区间描述当前样本的波动，无法纠正选样偏差。</p>
+<h2 id="s5">3.5　实验结果与分析</h2>
+<h3>3.5.1　共享深度缓解了哪些冲突</h3>
+<p>H05 的 V1 中手掌已到头部高度，V5 却垂至躯干旁。固定引导使这两个视角都表现出举手姿态。细看 V5，手掌与头部仍然相连，GT 中两者之间有空隙。因此可认定姿态矛盾得到缓解，不能判作局部形状完全恢复。X082 的计数结果进一步表明，当先验已经模糊了立柱间的间隙，改变控制系数的效果十分有限。</p>
+<figure><a href="figures/compare.png"><img src="figures/compare.png" alt="图 3-4　H05 和 X082。先纵向看同一方法能否解释两个视角，再横向看同机位与 GT 的差距。"></a><figcaption>图 3-4　H05 和 X082。先纵向看同一方法能否解释两个视角，再横向看同机位与 GT 的差距。</figcaption></figure>
+<p><b>表 3-3　生成主实验，26 个物体等权平均</b></p>
+<table><thead><tr><th>引导方式</th><th>MEt3R ↓</th><th>LPIPS ↓</th><th>前景 IoU ↑</th></tr></thead><tbody><tr><td>A 无引导</td><td>0.28347</td><td>0.21489</td><td>0.51977</td></tr><tr><td>F 固定</td><td>0.27063</td><td>0.11027</td><td>0.69758</td></tr><tr><td>T 仅分时</td><td>0.27033</td><td>0.11085</td><td>0.69730</td></tr><tr><td>P 原置信度分时</td><td>0.27537</td><td>0.11066</td><td>0.69635</td></tr><tr><td>R 双分量分时（追加）</td><td>0.27396</td><td>0.11090</td><td>0.69654</td></tr></tbody></table>
+<p>从 A 到 F，17/26 件的 MEt3R 降低，均值差为 −0.01284，区间为 [−0.03885, 0.01526]。LPIPS 在 24/26 件下降，均值差为 −0.10462，区间为 [−0.13293, −0.07698]。IoU 在 23/26 件升高，均值差为 0.17781，区间为 [0.12334, 0.22873]。当前数据对同机位保真度的支持更充分，跨视图指标的平均变化仍存在明显不确定性。</p>
+<p><b>表 3-4　分别检查诊断组与补充组，左侧为无引导，右侧为固定引导</b></p>
+<table><thead><tr><th>分组</th><th>MEt3R ↓</th><th>LPIPS ↓</th><th>前景 IoU ↑</th></tr></thead><tbody><tr><td>诊断 14 件</td><td>0.28746 → 0.25768</td><td>0.22022 → 0.10968</td><td>0.55141 → 0.73862</td></tr><tr><td>补充 12 件</td><td>0.27881 → 0.28573</td><td>0.20867 → 0.11095</td><td>0.48286 → 0.64969</td></tr></tbody></table>
+<p>补充组有 7 件 MEt3R 降低，平均值却升高。其中 6 件合成物体由 0.29489 降至 0.27825，6 件扫描资产由 0.26273 升至 0.29320。恐龙 X162 和玩具车 X174 分别增加约 0.1214 和 0.2053，同时 LPIPS 都下降。只展示举手玩偶会掩盖这种差异。</p>
+<figure><a href="figures/pairs.png"><img src="figures/pairs.png" alt="图 3-5　按物体查看固定引导前后的指标变化。负向变化表示相应距离减小。"></a><figcaption>图 3-5　按物体查看固定引导前后的指标变化。负向变化表示相应距离减小。</figcaption></figure>
+<h3>3.5.2　相机对应与引导时序</h3>
+<p>保持深度图集合不变，只交换仰角相同的 V2 与 V4。恢复正确对应后，相比错位组 W，9/9 件的轮廓无支持率下降，9/9 件的 IoU 上升，8/9 件的 LPIPS 降低，5/9 件的 MEt3R 降低。正确的相机对应主要改善了条件与目标投影之间的相容性。</p>
+<p><b>表 3-5　同一批 9 件候选冲突物体的错位对照</b></p>
+<table><thead><tr><th>条件</th><th>MEt3R ↓</th><th>LPIPS ↓</th><th>IoU ↑</th><th>无支持率 ↓</th></tr></thead><tbody><tr><td>A 无引导</td><td>0.30543</td><td>0.22866</td><td>0.52320</td><td>1.45%</td></tr><tr><td>W 交换相机</td><td>0.28970</td><td>0.11576</td><td>0.72237</td><td>9.80%</td></tr><tr><td>F 正确顺序</td><td>0.27604</td><td>0.09283</td><td>0.75864</td><td>2.84%</td></tr></tbody></table>
+<p>F 的无支持率仍高于 A。错位组是人为干预，只能验证相机对应的重要性，不能据此主张同一方法对无引导稳定占优。将前景提取器应用到 GT 彩图后，五齿工具 N24 的提取 IoU 仅约 0.402。剔除 GT 提取 IoU 低于 0.90 的物体作敏感性检查，剩余 8 件中 W 与 F 的无支持率分别为 6.27% 和 0.17%。主表保留所有样本。</p>
+<figure><a href="figures/swap.png"><img src="figures/swap.png" alt="图 3-6　相机错位对照。参考图、控制强度、种子与深度图集合均固定。"></a><figcaption>图 3-6　相机错位对照。参考图、控制强度、种子与深度图集合均固定。</figcaption></figure>
+<p>仅改变时序的 T 在 26 件上的平均 MEt3R 比 F 低 0.00030，差值区间为 [−0.00774, 0.00717]。加入空间分数的 P 仅有 10/26 件的 MEt3R 优于 F，且只有 4/26 件同时改善 MEt3R 与 LPIPS。为解释这一结果，下文回到生成之前，直接检验控制分数的可靠性。</p>
+<h3>3.5.3　分数能否区分可靠和不可靠的深度</h3>
+<p><b>表 3-6　30 件几何主组的排序结果。最后一列统计高分组可靠比例大于低分组的物体数</b></p>
+<table><thead><tr><th>排序依据</th><th>总体 AUROC</th><th>共有前景</th><th>轮廓存在性</th><th>低 20% → 高 20%</th><th>物体数</th></tr></thead><tbody><tr><td>原综合分数 C</td><td>0.5160</td><td>0.5947</td><td>0.4669</td><td>56.84% → 59.43%</td><td>16/30</td></tr><tr><td>不透明度 α</td><td>0.6085</td><td>0.5437</td><td>0.7129</td><td>48.94% → 67.05%</td><td>27/30</td></tr><tr><td>集中程度 −σ</td><td>0.5315</td><td>0.6050</td><td>0.4553</td><td>58.10% → 61.96%</td><td>19/30</td></tr><tr><td>源视角支持度 S</td><td>0.4593</td><td>0.5027</td><td>0.4375</td><td>61.99% → 54.91%</td><td>9/30</td></tr><tr><td>排名均值 R</td><td>0.5918</td><td>0.5975</td><td>0.6091</td><td>53.77% → 66.91%</td><td>25/30</td></tr></tbody></table>
+<p>C 的总体 AUROC 区间为 [0.4748, 0.5555]。其最高分组的可靠比例低于第二分组。拆开各项可以看出，α 对“此处该不该有物体”的区分能力更强，−σ 对“双方都有物体时，表面位置是否准确”更有用。S 单独排序时低于 0.5，说明源图投影支持与目标视角深度正确性在这批数据中未呈稳定正相关。</p>
+<figure><a href="figures/quintiles.png"><img src="figures/quintiles.png" alt="图 3-7　预测前景从低分到高分的可靠像素比例。每一组约占同一视角预测前景的五分之一。"></a><figcaption>图 3-7　预测前景从低分到高分的可靠像素比例。每一组约占同一视角预测前景的五分之一。</figcaption></figure>
+<p>R 的总体 AUROC 为 0.5918，区间为 [0.5593, 0.6246]。最高与最低分组之间相差 13.14 个百分点，区间为 [8.42, 17.44] 个百分点。总体排序仍低于只用 α，在共有前景中也未超过只用 −σ。分别将相对误差阈值改为 2.5%、5% 和 10%，R 的总体 AUROC 为 0.5701、0.5918、0.5965，C 为 0.5276、0.5160、0.4977。R 的变化方向在当前三种口径下一致，属于同一批数据上的探索性对照。</p>
+<p>在 16 件合成物体和 14 件扫描资产上，R 的 AUROC 分别为 0.6394 和 0.5374。对 26 个生成输入另行核验，C 和 R 分别为 0.5499 和 0.6433。后者与几何组有输入重合，不能当作独立的外部验证。</p>
+<h3>3.5.4　错误连接为何难以识别</h3>
+<p>在 GT 同行或同列的两个前景之间，若宽度至少 5 像素的空隙被 TGS 连续填满，且两端各有至少 2 个前景像素重合，则标为候选误填。去掉距 GT 边缘不超过 2 像素的区域，保留至少 60 像素的八连通区域，作为多余连接的核心。该定义只检验二维投影，可能受边缘错位影响。红框定位各视角最大的核心，GT 不参与置信度计算。</p>
+<figure><a href="figures/preview.png"><img src="figures/preview.png" alt="图 3-8　椅背与手臂的多余连接。紫红表示 GT 背景上的预测表面，灰蓝表示 GT 前景缺少预测。"></a><figcaption>图 3-8　椅背与手臂的多余连接。紫红表示 GT 背景上的预测表面，灰蓝表示 GT 前景缺少预测。</figcaption></figure>
+<figure><a href="figures/thin.png"><img src="figures/thin.png" alt="图 3-9　灯头和五齿工具的细小空隙。由左至右为输入、TGS 深度、GT 深度、真实误差和原综合分数。"></a><figcaption>图 3-9　灯头和五齿工具的细小空隙。由左至右为输入、TGS 深度、GT 深度、真实误差和原综合分数。</figcaption></figure>
+<p>汇总 30 件的 43,926 个连接核心像素，每视角取最低分的 20% 预测前景检查。C 仅覆盖 14.4% 的核心，α 覆盖 29.0%，R 覆盖 30.2%。即使采用 R，也会漏掉约七成核心。该统计按核心像素合并，与前述逐物体平均的 AUROC 口径不同。</p>
+<figure><a href="figures/local.png"><img src="figures/local.png" alt="图 3-10　H12 局部反例。选择同一物体中 24 × 24 的区域，只在双方共有前景计算框内均值。"></a><figcaption>图 3-10　H12 局部反例。选择同一物体中 24 × 24 的区域，只在双方共有前景计算框内均值。</figcaption></figure>
+<p>H12 的 V2 与 V3 红框平均分分别为 0.76 和 0.77，平均相对误差却分别为 0.5% 和 11.1%。在 V3，预测表面可以很密集，且高斯中心沿射线集中，但整片表面的位置仍然偏离 GT。该例由分数和误差共同选出，用于展示失败机制。分数能够提示风险，直接据此删除高斯或改写深度仍缺少依据。</p>
+<h3>3.5.5　更准确的风险排序能否改善生成</h3>
+<p>在 26 个生成物体上，将 P 中的 C 换成 R，其余条件不变。R 只在预测前景内排序，背景赋零。将逐物体的深度 AUROC 变化与生成 MEt3R 变化配对，21 件的 AUROC 提高，其中仅 9 件的 MEt3R 同时降低。六柱椅背的 AUROC 增加约 0.163，MEt3R 却由 0.41518 升至 0.42065。五齿工具的齿顶仍多出横杆，其 MEt3R 由 0.28431 降至 0.20653，仍高于无引导的 0.18790。</p>
+<figure><a href="figures/transfer.png"><img src="figures/transfer.png" alt="图 3-11　每点为同一输入。右上象限表示深度排序和六视图一致性同时改善。"></a><figcaption>图 3-11　每点为同一输入。右上象限表示深度排序和六视图一致性同时改善。</figcaption></figure>
+<p><b>表 3-7　逐物体对照。差值为新组减参照组，单项与同时改善均按严格小于计数</b></p>
+<table><thead><tr><th>参照 → 新组</th><th>MEt3R 变化</th><th>LPIPS 变化</th><th>MEt3R 改善</th><th>两项同时改善</th></tr></thead><tbody><tr><td>A → F</td><td>−0.01284</td><td>−0.10462</td><td>17/26</td><td>17/26</td></tr><tr><td>F → T</td><td>−0.00030</td><td>+0.00058</td><td>14/26</td><td>6/26</td></tr><tr><td>F → P</td><td>+0.00474</td><td>+0.00039</td><td>10/26</td><td>4/26</td></tr><tr><td>F → R</td><td>+0.00334</td><td>+0.00063</td><td>11/26</td><td>7/26</td></tr><tr><td>P → R</td><td>−0.00141</td><td>+0.00024</td><td>10/26</td><td>7/26</td></tr></tbody></table>
+<p>与 F 相比，R 的 MEt3R 差值区间为 [−0.00740, 0.01368]，LPIPS 差值区间为 [−0.00111, 0.00263]。R 在诊断组与补充组上的 MEt3R 分别为 0.26676 和 0.28237，相对 F 的变化方向相反。在当前样本与调度下，没有证据表明空间分时引导稳定超过固定引导。未预设非劣效界值，也不能用差值区间跨零来证明图像质量等价。</p>
+<p>若要求同一件物体的 MEt3R 和 LPIPS 均同时严格低于 A 与 F，T、P 和 R 分别只有 4、2 和 4 件满足。R 的四件为 H05、H13、X210 和 N10。N10 依然存在灯头粘连。指标胜出不能代替对目标部件的核验。</p>
+<p>几何排序与生成结果之间存在两个限制。第一，AUROC 衡量所有预测前景的排序，大面积表面变准并不保证细小空隙可识别。第二，分数先经过 8 × 8 池化，再改变控制时间分配，深度图中已被填平的空隙仍然保留。这些机制与观察到的现象相符，现有实验无法单独量化各自的影响。</p>
+<figure><a href="figures/fine.png"><img src="figures/fine.png" alt="图 3-12　灯头、工具与剪刀。红框核对细小间隙，整体距离下降时仍可能出现局部粘连。"></a><figcaption>图 3-12　灯头、工具与剪刀。红框核对细小间隙，整体距离下降时仍可能出现局部粘连。</figcaption></figure>
+<h3>3.5.6　局部失败与重复采样</h3>
+<p>五灯支架 N10 的无引导 V5 能区分灯头，固定引导后相邻灯头粘连。该例的 MEt3R 从 0.31689 降至 0.29559，LPIPS 从 0.18056 降至 0.06267。两个距离同时降低仍不能证明部件修复，判读时必须回到对应观察位置。图 3-13 中的深度条件已缺少清晰的局部边界。</p>
+<figure><a href="figures/detail.png"><img src="figures/detail.png" alt="图 3-13　由几何条件追溯到彩色输出，比较灯头之间的间隙及剪刀双孔。"></a><figcaption>图 3-13　由几何条件追溯到彩色输出，比较灯头之间的间隙及剪刀双孔。</figcaption></figure>
+<p>另用 123、2026 复测 H05 与 H14，并单列三脚凳 T10 的 42 和 2718 两个种子。H05 在种子 123 下恢复了举手姿态，但固定和原置信度分时的 V5 可见背面眼睛。T10 的 V4 在两个种子下均出现四腿变回三腿的现象，属于共同形状偏差的改善。上述复测未计入 26 件主表，也未用于推断任意随机种子下的成功率。</p>
+<figure><a href="figures/repeat.png"><img src="figures/repeat.png" alt="图 3-14　换种子复核玩偶姿态、外观与凳腿数量。"></a><figcaption>图 3-14　换种子复核玩偶姿态、外观与凳腿数量。</figcaption></figure>
+<h2 id="s6">3.6　本章小结</h2>
+<p>本章用单张图像预测一组三维高斯，将其投影到六个目标相机，通过预训练深度控制网络参与联合生成。本文的工作集中在相机对应的条件构造、等平均强度的引导对照，以及从像素深度误差到六视图结果的逐物体检验。整个过程无需额外训练。</p>
+<p>共享深度能够缓解部分可见的姿态冲突，固定引导在 26 个样例中使 24 件的同机位感知距离下降、23 件的轮廓交并比提高。六视图的一致性仍取决于物体结构和先验质量。对椅背、灯头等细小间隙，错误几何可能同时影响多个视角。</p>
+<p>不透明度较适合判断前景是否存在，深度集中程度对共有表面的误差更敏感。两者的排名均值比原综合分数更能区分高低风险区域，但尚不足以精确定位多余连接，作为分时权重也未稳定优于固定引导。因此，本章采用固定强度的共享深度引导作为主流程，将可靠性评估作为解释成功与失败的诊断手段。结论限于当前小样本、多视角渲染输入和二维输出。</p>
+<h2 class="extra" id="gallery">逐件图册</h2><section><button id="prev">上一件</button><select id="sample" aria-label="选择物体"><optgroup label="六视图生成 · 26 件"><option value="figures/gen-H05.png">H05 举手玩偶</option><option value="figures/gen-X082.png">X082 六柱椅背</option><option value="figures/gen-X214.png">X214 玩具马</option><option value="figures/gen-H19.png">H19 背面生眼</option><option value="figures/gen-N24.png">N24 五齿工具</option><option value="figures/gen-X080.png">X080 四柱椅背</option><option value="figures/gen-X106.png">X106 球头立柱</option><option value="figures/gen-N18.png">N18 七柱长椅</option><option value="figures/gen-X212.png">X212 双头龙玩具</option><option value="figures/gen-X206.png">X206 螺旋桨飞机</option><option value="figures/gen-H01.png">H01 正面挥手</option><option value="figures/gen-H13.png">H13 举臂玩偶</option><option value="figures/gen-H14.png">H14 伸手玩偶</option><option value="figures/gen-H15.png">H15 侧面举臂</option><option value="figures/gen-X210.png">X210 玩具小桌</option><option value="figures/gen-X211.png">X211 红色飞机</option><option value="figures/gen-X216.png">X216 剪刀</option><option value="figures/gen-X217.png">X217 C 形夹</option><option value="figures/gen-X162.png">X162 恐龙</option><option value="figures/gen-X174.png">X174 乌龟玩具车</option><option value="figures/gen-N04.png">N04 五柱长椅</option><option value="figures/gen-N10.png">N10 五灯支架</option><option value="figures/gen-N12.png">N12 六柱衣架</option><option value="figures/gen-N15.png">N15 三齿工具</option><option value="figures/gen-H02.png">H02 小狗</option><option value="figures/gen-H04.png">H04 机器人</option></optgroup><optgroup label="几何评估 · 30 件"><option value="figures/H03.png">H03 树形架</option><option value="figures/H07.png">H07 小狗</option><option value="figures/H08.png">H08 挥手玩偶</option><option value="figures/H11.png">H11 机器人</option><option value="figures/H12.png">H12 正面玩偶</option><option value="figures/H16.png">H16 伸手玩偶</option><option value="figures/H17.png">H17 举臂玩偶</option><option value="figures/H20.png">H20 侧伸手玩偶</option><option value="figures/N01.png">N01 球头支架</option><option value="figures/N02.png">N02 四齿工具</option><option value="figures/N03.png">N03 四灯支架</option><option value="figures/N05.png">N05 梳齿架</option><option value="figures/N07.png">N07 四柱长椅</option><option value="figures/N09.png">N09 三脚凳</option><option value="figures/N25.png">N25 五柱长椅</option><option value="figures/N30.png">N30 六灯支架</option><option value="figures/G01.png">G01 三轮车</option><option value="figures/G02.png">G02 挖掘机</option><option value="figures/G03.png">G03 提篮</option><option value="figures/G04.png">G04 木制玩具</option><option value="figures/G05.png">G05 家具组</option><option value="figures/G06.png">G06 仙人掌</option><option value="figures/G07.png">G07 玩具小狗</option><option value="figures/G08.png">G08 玩具秋千</option><option value="figures/G09.png">G09 拼装机器人</option><option value="figures/G10.png">G10 花园秋千</option><option value="figures/G11.png">G11 直升机</option><option value="figures/G12.png">G12 四腿桌</option><option value="figures/G13.png">G13 双头龙</option><option value="figures/G14.png">G14 剪刀</option></optgroup><optgroup label="开发样本 · 5 件"><option value="figures/X082.png">X082 六柱椅背</option><option value="figures/X080.png">X080 四柱椅背</option><option value="figures/N10.png">N10 五灯支架</option><option value="figures/H13.png">H13 举臂玩偶</option><option value="figures/N24.png">N24 五齿工具</option></optgroup></select><button id="next">下一件</button>
+<a id="original" href="figures/gen-H05.png"><img id="panel" src="figures/gen-H05.png" alt="逐件结果"></a></section><h2 id="data" class="extra">数据与复现</h2><div class="links"><a href="chapter.md">第三章正文</a><a href="figures/pipeline.png">流程图</a><a href="generation/complete.csv">全部均值</a><a href="generation/comparisons.csv">配对差值</a><a href="generation/dual.csv">逐例双基线核对</a><a href="generation/transfer.csv">深度与生成对照</a><a href="summary.csv">原评分统计</a><a href="rank_summary.csv">排名统计</a><a href="REPRODUCE.md">复现说明</a></div></article>
+<script>
+const s=document.querySelector('#sample')
+function change(step){s.selectedIndex=(s.selectedIndex+step+s.options.length)%s.options.length;document.querySelector('#original').href=document.querySelector('#panel').src=s.value}
+s.onchange=()=>change(0);document.querySelector('#prev').onclick=()=>change(-1);document.querySelector('#next').onclick=()=>change(1)
+</script></html>

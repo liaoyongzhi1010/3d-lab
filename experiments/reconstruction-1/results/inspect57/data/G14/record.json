@@ -1,0 +1,12 @@
+{
+  "id": "G14",
+  "group": "test",
+  "input": "7bf8a45ccaf86a569c62fa561a386fc2f64607aac862cb0052d8e1d278b2d11d",
+  "gs": "b468707f4cffcdec2486b4041dd841059f5ce1428f5117a1700baefee3e2474c",
+  "archive": "2505e30a76f2de9d34e60a380245ecab235f66b3ecca8acfc04ba2a6d5ffe38a",
+  "result": "e63de47954225c318ae3677b1d7543fe7ff762d4aefeba2ab2063e92d9799f90",
+  "depth_diff": 0.0,
+  "confidence_diff": null,
+  "device": "NVIDIA RTX A6000",
+  "code": "5a4e22d7f45b13009fb2b01eb6f0d542c13897ffa66b5e302d6a28f2405068b3"
+}

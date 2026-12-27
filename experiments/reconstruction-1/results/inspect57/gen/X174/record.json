@@ -1,0 +1,12 @@
+{
+  "id": "X174",
+  "group": "generation",
+  "input": "d0c95fa22ff8903dc0f9de4d592f7441fd67c0047d08c79d59cc23e5d5248360",
+  "gs": "ed8f9edae525a4f0b0cd4e265388c6a70009db0171b51bf29c494c7c3400c5a2",
+  "archive": "50160f81e5cbf575600f66f1d0dcffe33da435fc1f828806ed127f264c0666f5",
+  "result": "ce4de25ada84dc31d77661706682db57bfd3a0639155242a5ae4116c7d3bbca3",
+  "depth_diff": 0.0,
+  "confidence_diff": 0.0,
+  "device": "NVIDIA RTX A6000",
+  "code": "5a4e22d7f45b13009fb2b01eb6f0d542c13897ffa66b5e302d6a28f2405068b3"
+}

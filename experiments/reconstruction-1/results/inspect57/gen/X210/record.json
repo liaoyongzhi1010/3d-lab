@@ -1,0 +1,12 @@
+{
+  "id": "X210",
+  "group": "generation",
+  "input": "f9bcf231b4663b02f0b846f8a271af4598afe722867bd010a7fc223d1f6f6085",
+  "gs": "9a1c05a4510e916effe208d7c699f02780281a26d62a735e665cdf782815a59f",
+  "archive": "763a5488164f6d25f93cb2bb8a62885f0c140ee88b570bc27c37294a9e20da7c",
+  "result": "5dd734cd850774db87e01d328fb8842b24b5bb48499cd8cd9970059766197dfe",
+  "depth_diff": 0.0,
+  "confidence_diff": 0.0,
+  "device": "NVIDIA RTX A6000",
+  "code": "5a4e22d7f45b13009fb2b01eb6f0d542c13897ffa66b5e302d6a28f2405068b3"
+}
