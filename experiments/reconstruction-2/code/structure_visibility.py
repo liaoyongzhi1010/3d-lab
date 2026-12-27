@@ -4,7 +4,7 @@ import scene as sc
 from region500_metrics import dump
 @torch.no_grad()
 def check():
-    start("transmission",46000)
+    start("transmission",12000)
     rows=[]
     for n in range(3):
         k,b,d,a,gen,held=paths(n)
@@ -18,7 +18,7 @@ def check():
         z=m["depth"]
         src=np.load(b/"depth_layers.npy")[0]
         near=z<.6*np.median(src)
-        for method in ["G","L"]:
+        for method in ["G","L","T2"]:
             pc=torch.load(R/k/method/"final.pt",weights_only=True,map_location="cuda")
             col=torch.zeros_like(pc["xyz"])
             col[:442368,0]=1
@@ -37,5 +37,5 @@ def check():
                 print(row,flush=True)
                 rows.append(row)
             cv2.imwrite(str(R/k/f"{method}_contribution.png"),np.uint8(255*added.clip(0,1)))
-    dump(R/"reports/visibility.csv",rows)
+    dump(R/"reports/contribution.csv",rows)
 check()
