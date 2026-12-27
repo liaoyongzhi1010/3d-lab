@@ -100,7 +100,7 @@ def fit(n,g,mode=None,insert=False,method=None):
     seq=validate(b,d,a,gen,held,120)
     K,T=a["K"],a["T"]
     torch.cuda.empty_cache()
-    t=start(g,46000)
+    t=start(g,12000)
     raw=torch.load(b/"layers.pt",weights_only=True,map_location="cuda")
     stats=seed(b,d,a,gen,o,raw,mode) if insert else dict(added=0)
     raw["opacity"]=torch.logit(raw["opacity"],eps=1e-6)
@@ -112,6 +112,9 @@ def fit(n,g,mode=None,insert=False,method=None):
     with (out/"trace.csv").open("w") as log:
         print("step,frame,source,aux",file=log)
         for step,i in enumerate(seq,1):
+            if step%12==0 and torch.cuda.mem_get_info()[0]<44000*2**20:
+                torch.cuda.synchronize()
+                time.sleep(.3)
             adam.zero_grad(set_to_none=True)
             pc=decode(raw)
             main=residual(render(pc,K[0],T[0]),src).mean()
@@ -141,7 +144,7 @@ def export(n,g,final=False):
         dest=R/k/g
         dest.mkdir(exist_ok=True,parents=True)
     else:dest=out
-    start(g,46000)
+    start(g,12000)
     pc=torch.load(out/"final.pt",weights_only=True,map_location="cuda")
     for i in (held if final else gen):
         save(render(pc,a["K"][i],a["T"][i]),dest/f"{i:02}.png")
