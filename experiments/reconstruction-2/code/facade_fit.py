@@ -91,6 +91,31 @@ def target(b,d,i,g):
         if g=="Tone":
             trusted=A+.45*limit*(v-A)
             t+=.23*texture*high
+    elif g in ("Frame","Local","Plain","Span"):
+        # Reject broad black failures. Emphasize long contrasts stable in adjacent frames.
+        trusted=A
+        lum=v.mean(2)
+        dark=float(np.mean((lum<.045)[new])) if new.any() else 0
+        invalid=float(np.mean((lum<.045)[visible]))
+        collapsed=dark>max(.18,2*invalid)
+        t=A+.25*(.2+.8*cf)*np.sqrt(limit)*high+.62*limit*(low-bias)
+        if not collapsed and new.any():
+            support=np.zeros_like(lum)
+            lines=cv2.createLineSegmentDetector().detect(np.uint8(lum*255))[0]
+            if lines is not None:
+                for x,y,X,Y in lines.reshape(-1,4):
+                    u,w=int((x+X)*.5),int((y+Y)*.5)
+                    if not new[w,u] or np.hypot(x-X,y-Y)<33:continue
+                    cv2.line(support,(round(x),round(y)),(round(X),round(Y)),1.,23)
+            f=blur(support,7)[...,None]
+            q=cf*.6+.4
+            strength=np.maximum(.12,f) if g=="Local" else np.maximum(.46,f)
+            if g=="Span":
+                strength=.20+.8*np.minimum(1.,blur(support,17)[...,None]*2)
+            if g=="Plain":strength=np.full_like(q,.75)
+            amp=(.8 if g=="Local" else .68)
+            alt=A+.90*q*high+amp*q*(low-bias)
+            t=t+strength*(alt-t)
     else:raise ValueError(g)
     return np.clip((1-gate)*trusted+gate*t,0,1).astype("f")
 
@@ -123,6 +148,7 @@ def seed(pc,b,d,a,i,g,color):
     cf=np.load(d/f"conf{i:02}.npy")[y,x]
     alpha=.12+.46*cf
     if g=="Raw":alpha[:]=.64
+    if g in ("Local","Frame","Span","Plain"):alpha=.25+.48*cf
     if g in ("Edge","Soft","Strip","Tone"):alpha=.08+.22*cf
     size=.68*z/np.sqrt(K[0,0]*K[1,1])
     extra=dict(xyz=xyz[ok],opacity=alpha[:,None],scaling=np.repeat(size[:,None],3,axis=1),
