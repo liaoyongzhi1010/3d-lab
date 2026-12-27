@@ -80,12 +80,15 @@ def prepare(n):
 def recurring(mode):
     return mode not in ["Ray","Line","Fuse"]
 
-def copied(mode):
-    return mode in ["Copy","Crisp","Front","Blend"]
+def anchored(mode):
+    return mode in ["Core","Sharp","Shade","Depth"]
 
-def period(b,i):
+def copied(mode):
+    return anchored(mode) or mode in ["Copy","Crisp","Front","Blend"]
+
+def period(b,i,mode):
     item=np.load(R/b.name/"guides"/f"copy{i:02}.npz")
-    return item["w"].astype("f")/255,item["color"].astype("f")/255
+    return item["core" if anchored(mode) else "w"].astype("f")/255,item["color"].astype("f")/255
 
 def signal(b,i,mode):
     f=f"{i:02}.png"
@@ -113,7 +116,7 @@ def signal(b,i,mode):
     # Preserve the target's broad colour, taking the edge contrast from the second clip.
     line=p-.4*blur(p-a,12)
     if copied(mode):
-        sw,texture=period(b,i)
+        sw,texture=period(b,i,mode)
         score=sw[...,None]
         line=texture
         if mode in ["Crisp","Front","Blend"]:
@@ -123,6 +126,11 @@ def signal(b,i,mode):
             target=a+.94*hp+wt*low
             if mode=="Blend":
                 target=a+.93*hp+(.5*w+.5*wt)*low
+    if anchored(mode):
+        if mode in ["Sharp","Shade"]:
+            target=a+.91*hp+w*low
+        if mode=="Shade":
+            target=a+.92*hp+low*(.6*w+.4*np.exp(-np.square(np.abs(low).mean(2,keepdims=True)/.115)))
     return np.clip((1-score)*target+score*line,0,1).astype("f")
 
 
@@ -136,7 +144,7 @@ def insert(b,d,a,gen,o,pc,mode):
     lines=guide["lines"]
     if mode=="Ray":lines=lines*0
     if recurring(mode):lines=np.load(o/"guides"/f"pair{i:02}.npy")
-    if copied(mode):lines,_=period(b,i)
+    if copied(mode):lines,_=period(b,i,mode)
     agree=guide["agree"]
     # Only use near foreground if the two videos agree in a local neighbourhood.
     z0=np.load(b/"depth_layers.npy")[0]
@@ -144,8 +152,11 @@ def insert(b,d,a,gen,o,pc,mode):
     near=cv2.morphologyEx(near.astype("uint8"),cv2.MORPH_OPEN,np.ones((5,5),np.uint8))>0
     coherent=blur(agree,6)>.26
     foreground=near & coherent
-    if mode in ["Solid","Sculpt","Retain","Copy","Crisp","Front","Blend"]:
+    if anchored(mode) or mode in ["Solid","Sculpt","Retain","Copy","Crisp","Front","Blend"]:
         foreground=near & (blur(agree,8)>.12)
+    if anchored(mode):
+        foreground=meta["near"] & (blur(agree,8)>.16)
+        foreground=cv2.morphologyEx(foreground.astype("uint8"),cv2.MORPH_OPEN,np.ones((7,7),np.uint8))>0
     shape=(lines>.12)&~foreground
     mask=meta["valid"]&(m["new"]|foreground|shape)
     mask=cv2.morphologyEx(mask.astype("uint8"),cv2.MORPH_OPEN,np.ones((3,3),np.uint8))>0
@@ -164,6 +175,12 @@ def insert(b,d,a,gen,o,pc,mode):
         use=(off|hidden)&(Q[:,2]>.05)&(proposal>.08)&((foreground|shape)[mask])
         if factor<.96:use &= foreground[mask]
         z[use]=proposal[use]
+    if anchored(mode):
+        # Where the observational tests disagree retain a soft prior, then let the
+        # true source reconstruction loss penalise any actual source-view leakage.
+        zs=D[mask]
+        close=foreground[mask]&(zs>.12)
+        z[close]=np.minimum(z[close],.9*zs[close])
     xyz=back(z)
     check=(xyz@T[:3,:3].T+T[:3,3])@K.T
     assert np.max(abs(check[:,:2]/check[:,2:]-np.stack([x+.5,y+.5],1)))<.001
@@ -175,12 +192,12 @@ def insert(b,d,a,gen,o,pc,mode):
     colors[fg]=np.clip((v-.32*blur(v-a0,15))[mask][fg],0,1)
     colors[edge]=np.clip((p-.28*blur(p-a0,15))[mask][edge],0,1)
     if copied(mode):
-        _,texture=period(b,i)
+        _,texture=period(b,i,mode)
         colors[edge]=texture[mask][edge]
     alpha=np.where(fg,.9,np.where(edge,.8,.07))
     if recurring(mode):
         alpha[edge]=.63
-    if mode in ["Solid","Sculpt","Retain","Copy","Crisp","Front","Blend"]:
+    if anchored(mode) or mode in ["Solid","Sculpt","Retain","Copy","Crisp","Front","Blend"]:
         # Preserve the actual generated rail colours and use a contiguous footprint.
         colors[fg]=np.clip((v-.15*blur(v-a0,12))[mask][fg],0,1)
         alpha[fg]=.95
@@ -204,7 +221,12 @@ def insert(b,d,a,gen,o,pc,mode):
         pc["opacity"][torch.from_numpy(np.flatnonzero(ix)).cuda()]*=.025
         colors[fg]=v[mask][fg]
         alpha[fg]=.975
-    size=np.where(fg,.74 if mode in ["Solid","Sculpt","Retain","Copy","Crisp","Front","Blend"] else .61,.68)*z/np.sqrt(K[0,0]*K[1,1])
+    if anchored(mode):
+        # The target colour of each new foreground sample is derived from video.
+        colors[fg]=v[mask][fg] if mode!="Depth" else colors[fg]
+        alpha[fg]=.9
+        alpha[edge]=.44
+    size=np.where(fg,.74 if anchored(mode) or mode in ["Solid","Sculpt","Retain","Copy","Crisp","Front","Blend"] else .61,.68)*z/np.sqrt(K[0,0]*K[1,1])
     N=len(z)
     extra=dict(xyz=xyz,opacity=alpha[:,None],scaling=np.repeat(size[:,None],3,axis=1),
          rotation=np.tile([1.,0,0,0],(N,1)),features_dc=((colors-.5)/.28209479177387814)[:,None,:],
@@ -218,7 +240,9 @@ def insert(b,d,a,gen,o,pc,mode):
 def go(n,g):
     k,b,d,a,gen,held=paths(n)
     validate(b,a,gen)
-    def aux(x,y):return 2*sf.residual(x,y)-(x-y).abs().mean(0)
+    def aux(x,y):
+        scale=2.7 if g in ["Sharp","Shade"] else 2.
+        return scale*sf.residual(x,y)-(scale-1)*(x-y).abs().mean(0)
     with patch.object(sf,"R",R),patch.object(sf,"transfer",signal),patch.object(sf,"seed",insert):
         sf.fit(n,g,mode=g,insert=True,method=Path(__file__),video_loss=aux)
 

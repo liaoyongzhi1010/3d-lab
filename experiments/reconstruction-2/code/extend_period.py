@@ -19,6 +19,7 @@ def make_maps(n):
         poss=cv2.dilate(m["new"].astype("uint8"),np.ones((11,11),np.uint8))>0
         ar=pairs(A)
         pr=pairs(P)
+        core=np.zeros_like(x)
         color=A.copy()
         weight=np.zeros_like(x)
         for l,c1,d1 in pr:
@@ -50,10 +51,12 @@ def make_maps(n):
             extend=abs(shift)*.58
             w=(np.abs(x-xx0)<extend)&(f0>-.28)&(f0<1.25)
             w=blur(w.astype("f"),2.5)*blur(poss.astype("f"),1)
+            narrow=(np.abs(x-xx0)<extend*.96)&(f0>-.17)&(f0<1.105)
+            core=np.maximum(core,blur(narrow.astype("f"),2.1)*blur(poss.astype("f"),1.2))
             color[w>weight]=texture[w>weight]
             weight=np.maximum(w,weight)
             if i==gen[-1]:print(k,"support",l,"repeat",same,"source",ref,"target",new,flush=True)
-        np.savez_compressed(R/k/"guides"/f"copy{i:02}.npz",w=np.uint8(weight*255),color=np.uint8(np.round(255*color)))
+        np.savez_compressed(R/k/"guides"/f"copy{i:02}.npz",w=np.uint8(weight*255),core=np.uint8(core*255),color=np.uint8(np.round(255*color)))
     print(k,"support pixels",int((weight>.5).sum()),flush=True)
     Image.fromarray(np.uint8(255*(A+(color-A)*weight[...,None]))).save(OUT/f"map{n}.jpg",quality=90)
 
