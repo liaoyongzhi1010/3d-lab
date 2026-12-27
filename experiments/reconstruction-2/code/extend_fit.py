@@ -80,6 +80,13 @@ def prepare(n):
 def recurring(mode):
     return mode not in ["Ray","Line","Fuse"]
 
+def copied(mode):
+    return mode in ["Copy","Crisp","Front","Blend"]
+
+def period(b,i):
+    item=np.load(R/b.name/"guides"/f"copy{i:02}.npz")
+    return item["w"].astype("f")/255,item["color"].astype("f")/255
+
 def signal(b,i,mode):
     f=f"{i:02}.png"
     a=rgb(b/"A"/f)
@@ -105,6 +112,17 @@ def signal(b,i,mode):
         target=a+gain*hp+low*np.exp(-np.square(np.abs(low).mean(2,keepdims=True)/.11))
     # Preserve the target's broad colour, taking the edge contrast from the second clip.
     line=p-.4*blur(p-a,12)
+    if copied(mode):
+        sw,texture=period(b,i)
+        score=sw[...,None]
+        line=texture
+        if mode in ["Crisp","Front","Blend"]:
+            # Prefer the full video luminance where offsets agree, attenuate isolated changes.
+            mag=np.abs(low).mean(2,keepdims=True)
+            wt=np.minimum(w,np.exp(-np.square(mag/.135)))
+            target=a+.94*hp+wt*low
+            if mode=="Blend":
+                target=a+.93*hp+(.5*w+.5*wt)*low
     return np.clip((1-score)*target+score*line,0,1).astype("f")
 
 
@@ -118,6 +136,7 @@ def insert(b,d,a,gen,o,pc,mode):
     lines=guide["lines"]
     if mode=="Ray":lines=lines*0
     if recurring(mode):lines=np.load(o/"guides"/f"pair{i:02}.npy")
+    if copied(mode):lines,_=period(b,i)
     agree=guide["agree"]
     # Only use near foreground if the two videos agree in a local neighbourhood.
     z0=np.load(b/"depth_layers.npy")[0]
@@ -125,7 +144,7 @@ def insert(b,d,a,gen,o,pc,mode):
     near=cv2.morphologyEx(near.astype("uint8"),cv2.MORPH_OPEN,np.ones((5,5),np.uint8))>0
     coherent=blur(agree,6)>.26
     foreground=near & coherent
-    if mode in ["Solid","Sculpt","Retain"]:
+    if mode in ["Solid","Sculpt","Retain","Copy","Crisp","Front","Blend"]:
         foreground=near & (blur(agree,8)>.12)
     shape=(lines>.12)&~foreground
     mask=meta["valid"]&(m["new"]|foreground|shape)
@@ -155,10 +174,13 @@ def insert(b,d,a,gen,o,pc,mode):
     colors=signal(b,i,mode)[mask]
     colors[fg]=np.clip((v-.32*blur(v-a0,15))[mask][fg],0,1)
     colors[edge]=np.clip((p-.28*blur(p-a0,15))[mask][edge],0,1)
+    if copied(mode):
+        _,texture=period(b,i)
+        colors[edge]=texture[mask][edge]
     alpha=np.where(fg,.9,np.where(edge,.8,.07))
     if recurring(mode):
         alpha[edge]=.63
-    if mode in ["Solid","Sculpt","Retain"]:
+    if mode in ["Solid","Sculpt","Retain","Copy","Crisp","Front","Blend"]:
         # Preserve the actual generated rail colours and use a contiguous footprint.
         colors[fg]=np.clip((v-.15*blur(v-a0,12))[mask][fg],0,1)
         alpha[fg]=.95
@@ -176,7 +198,13 @@ def insert(b,d,a,gen,o,pc,mode):
         conflict=inside&foreground[Y,X]&(znew[Y,X]>0)&(scale>1.8)&(q[:,2]<1.08*znew[Y,X])
         pc["opacity"][torch.from_numpy(np.flatnonzero(conflict)).cuda()]*=.1
 
-    size=np.where(fg,.74 if mode in ["Solid","Sculpt","Retain"] else .61,.68)*z/np.sqrt(K[0,0]*K[1,1])
+    if mode in ["Front","Blend"]:
+        # Reduce competition from enlarged original splats, not the base wall.
+        ix=inside & foreground[Y,X] & (znew[Y,X]>0) & (scale>1.3) & (q[:,2]<1.3*znew[Y,X])
+        pc["opacity"][torch.from_numpy(np.flatnonzero(ix)).cuda()]*=.025
+        colors[fg]=v[mask][fg]
+        alpha[fg]=.975
+    size=np.where(fg,.74 if mode in ["Solid","Sculpt","Retain","Copy","Crisp","Front","Blend"] else .61,.68)*z/np.sqrt(K[0,0]*K[1,1])
     N=len(z)
     extra=dict(xyz=xyz,opacity=alpha[:,None],scaling=np.repeat(size[:,None],3,axis=1),
          rotation=np.tile([1.,0,0,0],(N,1)),features_dc=((colors-.5)/.28209479177387814)[:,None,:],
