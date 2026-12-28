@@ -1,0 +1,132 @@
+[
+  {
+    "n": 0,
+    "scene": "cdf439b17a6a98d4",
+    "new_pixels": [
+      65341,
+      67615,
+      68763
+    ],
+    "ok": true
+  },
+  {
+    "n": 1,
+    "scene": "3b6d8db52c54b174",
+    "new_pixels": [
+      30490,
+      31600,
+      32291
+    ],
+    "ok": true
+  },
+  {
+    "n": 2,
+    "scene": "e124dfa7e996a414",
+    "new_pixels": [
+      27495,
+      30698,
+      32418
+    ],
+    "ok": true
+  },
+  {
+    "n": 3,
+    "scene": "1f0e06e4388dd600",
+    "new_pixels": [
+      44486,
+      46507,
+      49597
+    ],
+    "ok": true
+  },
+  {
+    "n": 4,
+    "scene": "9490f1219dbbb6ce",
+    "new_pixels": [
+      23574,
+      24956,
+      25961
+    ],
+    "ok": true
+  },
+  {
+    "n": 5,
+    "scene": "de45926738229f67",
+    "new_pixels": [
+      61356,
+      61873,
+      62832
+    ],
+    "ok": true
+  },
+  {
+    "n": 6,
+    "scene": "aa91dfdd5f4ad32b",
+    "new_pixels": [
+      18631,
+      18608,
+      18538
+    ],
+    "ok": true
+  },
+  {
+    "n": 7,
+    "scene": "30fc5fc78c5a716e",
+    "new_pixels": [
+      28441,
+      31260,
+      33930
+    ],
+    "ok": true
+  },
+  {
+    "n": 8,
+    "scene": "674dabef8f53b566",
+    "new_pixels": [
+      23829,
+      24375,
+      24629
+    ],
+    "ok": true
+  },
+  {
+    "n": 9,
+    "scene": "a348013b922a1d67",
+    "new_pixels": [
+      2541,
+      3990,
+      4746
+    ],
+    "ok": false
+  },
+  {
+    "n": 10,
+    "scene": "59636f39d067119d",
+    "new_pixels": [
+      7997,
+      10051,
+      12162
+    ],
+    "ok": false
+  },
+  {
+    "n": 11,
+    "scene": "b70c3d4dcc51f866",
+    "new_pixels": [
+      4454,
+      5669,
+      6536
+    ],
+    "ok": false
+  },
+  {
+    "n": 12,
+    "scene": "5f8e6b91cb78aa9f",
+    "new_pixels": [
+      85286,
+      87615,
+      88826
+    ],
+    "ok": true
+  }
+]

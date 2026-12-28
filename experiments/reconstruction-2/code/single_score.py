@@ -10,7 +10,7 @@ from prepare import root
 rep=root/"results/single15/reports"
 rep.mkdir(exist_ok=True,parents=True)
 def groups(level):
-    return [f"{g}_{level}" for g in ("B","C","NoSrc","NoNei","NoBase","Prior","Self","D")]
+    return [f"{g}_{level}" for g in ("B","C","NoSrc","NoNei","NoBase","Prior","Self","NoFlow","NoColor","D")]
 
 def prepare_eval(test,nums,variants):
     assigned=fit.paths

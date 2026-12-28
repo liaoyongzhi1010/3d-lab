@@ -23,7 +23,7 @@ if __name__=="__main__":
     ids=list(map(int,(reports/"chosen.txt").read_text().split()))
     assert len(ids)==10 and not (reports.parents[2]/"data/evaluation/single15").exists()
     files=[reports/x for x in ["chosen.txt","coverage.json","scenes.json","held_dev_macro.csv"]]
-    files+=[Path(__file__).with_name(f) for f in ["single_fit.py","single_score.py","single_freeze.py","final_video.py"]]
+    files+=[Path(__file__).with_name(f) for f in ["single_fit.py","single_extra.py","single_score.py","single_freeze.py","final_video.py"]]
     out=dict(level=level,indices=ids,scores=scores,
           primary="held/new",secondary=["held/full","held/visible","held/edge","source/full"],
           sha256={f.name:hashlib.sha256(f.read_bytes()).hexdigest() for f in files})
