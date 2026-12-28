@@ -1,0 +1,14 @@
+{
+  "id": "X214",
+  "mode": "joint",
+  "inputs": {
+    "input": "c9163dae6a976a237ac0e0bcc3cf435d6803166454116d2ee7407aab95fed0a0",
+    "F": "5ceac6b7d4f8d514fae3531d0a252807e865d79663bfa3be2fb341debbd845c9",
+    "D": "1ec99427c04d91d8544c579cb6eb93c9020bda641d2b888eaa697ef417b1516c"
+  },
+  "code": "0c9996a38ddac79ff60561bb68659a14ba61662fdd0fc2210739ae0ed6950217",
+  "rgb": "25f4e5f15f267aa4561b1a3840757cd7ca80a8e1d8be0f93a4a885569c9b1a3e",
+  "coverage": 0.9925775978407557,
+  "seconds": 7.2379844188690186,
+  "volume": 192
+}

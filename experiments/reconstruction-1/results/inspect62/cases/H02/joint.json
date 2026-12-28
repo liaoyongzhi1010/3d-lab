@@ -1,0 +1,14 @@
+{
+  "id": "H02",
+  "mode": "joint",
+  "inputs": {
+    "input": "9f2e1701f92cf3cb4cf8992d8519fc7b115aadffb5885f564f3a3f8e85711a1b",
+    "F": "a84ef6333d8ab3df7d7527686c537e80caff07192cd87d7e75a16128ded92a4e",
+    "D": "75daee3fa8cd0d6d3f61f1dd6bb0c47ee2c1e8e6187f458c7923fdff98239f39"
+  },
+  "code": "0c9996a38ddac79ff60561bb68659a14ba61662fdd0fc2210739ae0ed6950217",
+  "rgb": "0b9277c4a1eb9b3a534e090b6e1b042ba422220d25972aa57bd3ca84f9d71d14",
+  "coverage": 1.002843332385556,
+  "seconds": 4.313343286514282,
+  "volume": 192
+}

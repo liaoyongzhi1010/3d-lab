@@ -1,0 +1,14 @@
+{
+  "src": "0bc9ddf34b57e6beeeda2f0f0ecc6b8a10a5dbf82059620d1367a0825026105d",
+  "A": "c0051564d615b492e0d3e1e1fd13f129e5da2579ced15ac2db952ed32190f5b1",
+  "archive": "7f20b6024453f7965df4dfea03efdba29d83de1d902d6c362e900b04144345a4",
+  "code": "7cad12a533e4fa1960e08c38674e6d6b07761d2bca7c7a1b8cc2ebbe89e498fe",
+  "n": 173152,
+  "mean_color_shift": 0.0518234521150589,
+  "opacity_retained": 0.9762147068977356,
+  "outputs": {
+    "prior": "fe03335e140ea658e2d2e5a48c12cc34ef6d74e6174484641940fa20795281eb",
+    "bound": "89be7e6e9b8ec60a5e7dd34c5be9662a0cdc9ff085955e75f496f69a48fc594e",
+    "merge": "c09faae5ff95a57a9af2cb4a8ca3663d559cad7203ed3582c0ada58b3a3792ed"
+  }
+}

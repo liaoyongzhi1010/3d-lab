@@ -1,0 +1,14 @@
+{
+  "id": "G09",
+  "mode": "joint",
+  "inputs": {
+    "input": "0807419d041255155849b08e7720b8e526a24bc7238aec22bd542933b8ca360e",
+    "F": "8d6a008973e38d1b3e614254e143b77ebf1d47779698c49cc16b28e7117210a9",
+    "D": "1a6e66ae30065bc95c76cebedce45e867da139fb8e593feaf350a56c1f74973c"
+  },
+  "code": "0c9996a38ddac79ff60561bb68659a14ba61662fdd0fc2210739ae0ed6950217",
+  "rgb": "db28c47e0ef949f1ee95fbcb5e8362cf673b687ac624331ca2f527a8d69e4d1e",
+  "coverage": 0.9937570942111237,
+  "seconds": 3.4266276359558105,
+  "volume": 192
+}

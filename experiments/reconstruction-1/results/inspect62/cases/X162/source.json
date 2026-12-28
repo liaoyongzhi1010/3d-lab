@@ -1,0 +1,22 @@
+{
+  "id": "X162",
+  "seed": 42,
+  "scale": 0.75,
+  "steps": 36,
+  "origin": "chapter47",
+  "reference": "96a56a3a566d6657293b559ed4ed7794572d4014a35be29fe6adfea3eb538a62",
+  "paths": {
+    "A": "chapter47/raw/X162/A.png",
+    "F": "chapter47/raw/X162/F.png",
+    "input": "chapter47/raw/X162/input.png",
+    "D": "chapter47/raw/X162/raw.png",
+    "GT": "chapter47/raw/X162/GT.png"
+  },
+  "sha": {
+    "A": "597ba19193f4372086114c0d51e1fdc123426ac4823bdf0e2515692255e6bf31",
+    "F": "5e071986aca84f66d41454864669ec49f6de9fdc05eb3e9c1731aa03e1826443",
+    "input": "d032cbd6e0e1cc4fe7896a4b1cc1695e30454c85e84171a753d110e23f069a7a",
+    "D": "a82776370996216c03321751e9f51597106f582c9cd7fae717d5cdb63b03707e",
+    "GT": "c6808c961e37ad1bbc402cf432ccabe8144c284c60ba9a475121ae6906a91ea2"
+  }
+}

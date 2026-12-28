@@ -1,0 +1,14 @@
+{
+  "id": "T10",
+  "mode": "joint",
+  "inputs": {
+    "input": "f10c86cffee7b9d4c027a27f3626eded396f1afa709e289b64b057817b5a0766",
+    "F": "b1f02968544607f864461adc44568e6fedce60e5ce9c84fab70129bf790baad1",
+    "D": "3cbea6bdadc8fd72d116febb32cd891a475fd2fe28870f023a5841c8bc389ee2"
+  },
+  "code": "0c9996a38ddac79ff60561bb68659a14ba61662fdd0fc2210739ae0ed6950217",
+  "rgb": "00679cd277e08f38be246105b6de547480c8c70a414a4cbd0dc2fff5ba51bf52",
+  "coverage": 1.0098488318827301,
+  "seconds": 2.86493182182312,
+  "volume": 192
+}

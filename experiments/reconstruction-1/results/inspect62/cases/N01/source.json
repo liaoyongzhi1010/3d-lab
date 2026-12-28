@@ -1,0 +1,22 @@
+{
+  "id": "N01",
+  "seed": 42,
+  "scale": 0.75,
+  "steps": 36,
+  "origin": "inspect59",
+  "reference": "e57ad2a3fb353732c4313f6b84d8fc393430d606b35360ac275693c49b5d046e",
+  "paths": {
+    "A": "inspect59/data/N01/A.png",
+    "F": "inspect59/runs/N01-42/F.png",
+    "input": "inspect59/data/N01/input.png",
+    "D": "inspect59/data/N01/raw.png",
+    "GT": "inspect59/data/N01/GT.png"
+  },
+  "sha": {
+    "A": "413214c8c7ad4ac46324f01b4bf05a436cc41820b31053762078cce4f1e6bcf3",
+    "F": "951efa357afb58c8da6f80da8e074d200fbcc3a62b42e8ee6a4031d3dbae9e95",
+    "input": "7cc56887a2a569adef1d2798beccd50af3c061290a8398379e153fe7dae121ef",
+    "D": "745034ef258c82aa69ed33439e701620037efdb520535555ad1e41d66a9760ad",
+    "GT": "729d31fee61bafc17818069b6704f355125fb7ca20dc0df262bad27542944c9e"
+  }
+}

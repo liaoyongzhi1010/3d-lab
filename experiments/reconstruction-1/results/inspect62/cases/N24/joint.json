@@ -1,0 +1,14 @@
+{
+  "id": "N24",
+  "mode": "joint",
+  "inputs": {
+    "input": "441ff2d9957478f6184cf80c9eef6da5b87a4bb2de84ca44f9faa8677ab721fe",
+    "F": "1827137478a69a0298951245fbfc9d06a1b412f86cd9bc958be4e2eb9a805ac5",
+    "D": "f4aa544d3ae86b4f3ff3c1c8af8c6b106f43b9a0ca8b57cf55ec5facbbd3d013"
+  },
+  "code": "0c9996a38ddac79ff60561bb68659a14ba61662fdd0fc2210739ae0ed6950217",
+  "rgb": "d8effd102704ad8cb99b66f85626c71ab6ed479740134fae9b8147b7e86dfc03",
+  "coverage": 0.9869543401906673,
+  "seconds": 2.818779468536377,
+  "volume": 192
+}

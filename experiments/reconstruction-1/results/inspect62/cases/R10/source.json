@@ -1,0 +1,22 @@
+{
+  "id": "R10",
+  "seed": 42,
+  "scale": 0.5,
+  "steps": 36,
+  "origin": "real38",
+  "reference": "1b9416b16bb2e58a32275b98fdf754c34152fb3ed07d1c4c58dd50ba0adef47a",
+  "paths": {
+    "A": "real38/g10/A42.png",
+    "F": "real38/g10/B42.png",
+    "input": "real38/g10/input.png",
+    "D": "real38/g10/raw.png",
+    "GT": "real38/g10/GT.png"
+  },
+  "sha": {
+    "A": "5a721e60bd90923f537beb3ee7ef3fb07972f5d4084ab38f3b93bf39771ef6eb",
+    "F": "6fd6970300f9063bf26e4926f58a34c18cd210f671ca934a60bb8e23b20a5a3b",
+    "input": "1b9416b16bb2e58a32275b98fdf754c34152fb3ed07d1c4c58dd50ba0adef47a",
+    "D": "cacdf4cd48a7abf792642cd9f6e6bfa05875f7ac927651f6871178080f4f8978",
+    "GT": "da97e56c7dc02984163fe2f89a04254e01b2332e842f33104ab69129e3d16f39"
+  }
+}

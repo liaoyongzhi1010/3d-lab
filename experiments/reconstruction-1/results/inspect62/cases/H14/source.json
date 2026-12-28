@@ -1,0 +1,22 @@
+{
+  "id": "H14",
+  "seed": 42,
+  "scale": 0.75,
+  "steps": 36,
+  "origin": "chapter47",
+  "reference": "0ace7caf801035595756ff482e307f512e5b5b3a519ae33bddb38e1ddd955211",
+  "paths": {
+    "A": "chapter47/raw/H14/A.png",
+    "F": "chapter47/raw/H14/F.png",
+    "input": "chapter47/raw/H14/input.png",
+    "D": "chapter47/raw/H14/raw.png",
+    "GT": "chapter47/raw/H14/GT.png"
+  },
+  "sha": {
+    "A": "917665384cb41c4d146c7ee1d84e9a62e634f6c937e5feee3b55565bc29b30f3",
+    "F": "430b9de01cba150c3820353346f964cac2c6ebca6c61e42115344f7400551c4c",
+    "input": "2f69ccac6ca80287809c0da4e6c93f965fb0743885234054b52fd5c603fbedbb",
+    "D": "e920854f9c4bbccf296c9a0edf7f3e31d8c4ef37187dc168360f56fb4201ffb4",
+    "GT": "eb63558baa4cf20ba5a49740396dd8a3725b5164c348445263f0dd07f85d2b75"
+  }
+}

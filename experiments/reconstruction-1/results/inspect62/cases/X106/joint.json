@@ -1,0 +1,14 @@
+{
+  "id": "X106",
+  "mode": "joint",
+  "inputs": {
+    "input": "0bc9ddf34b57e6beeeda2f0f0ecc6b8a10a5dbf82059620d1367a0825026105d",
+    "F": "31dc332270282539c7bfcb1c7a2fa28c8b78a5d2d2882c15a09601ab1880b8c2",
+    "D": "82cb8617063ff9337079915cddde66626e41dd7ca98544ec78f5a5742ab8abf4"
+  },
+  "code": "0c9996a38ddac79ff60561bb68659a14ba61662fdd0fc2210739ae0ed6950217",
+  "rgb": "ac988d7f4bfb4e7dc3e10fe10c9e64686def5b5dc35fedee6ab38657b8591578",
+  "coverage": 1.0078560567663457,
+  "seconds": 13.31068468093872,
+  "volume": 192
+}
