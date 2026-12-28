@@ -1,0 +1,5 @@
+held_dev 7 groups 7 scenes 637 rows verified
+held_recheck 9 groups 10 scenes 1170 rows verified
+held_outer 9 groups 9 scenes 405 rows verified
+held_gray 2 groups 10 scenes 260 rows verified
+cameras, optimizer hash, mask areas, macro averages, pair means, win counts, edge summaries and scene split verified

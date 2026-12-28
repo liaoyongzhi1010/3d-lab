@@ -1,0 +1,16 @@
+{
+  "sha": "11e46e4d649811df6a1eb63a0a49283955c4d1f500c9376ca0ac801187fbfcd5",
+  "primary": "Detail_50",
+  "scores": {
+    "Low": 3.288701366666663,
+    "Detail": 2.0244313999999957,
+    "Strong": 4.784893099999998
+  },
+  "groups": [
+    "Detail",
+    "OnlyA",
+    "Raw",
+    "Low"
+  ],
+  "cameras": "7dcba039c4848a0bf760c7d1397ab4c6516aeadff2e90ee944c42633be28f39a"
+}

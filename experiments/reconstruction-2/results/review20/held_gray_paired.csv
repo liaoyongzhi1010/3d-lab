@@ -1,0 +1,16 @@
+view,region,method,reference,metric,scenes,mean,low,high,wins
+source,full,RGB_60,D_60,psnr,10,0.04334658,-0.01727305,0.10655012,6
+source,full,RGB_60,D_60,ssim,10,3e-07,-1.09e-06,1.93e-06,5
+source,full,RGB_60,D_60,lpips,10,-1.5e-06,-3.51e-06,8.3e-07,7
+held,full,RGB_60,D_60,psnr,10,0.00019428,-0.00018047,0.0005404,6
+held,full,RGB_60,D_60,ssim,10,3.88e-06,-1.817e-05,2.687e-05,7
+held,full,RGB_60,D_60,lpips,10,-8.468e-05,-0.00019513,1.203e-05,7
+held,visible,RGB_60,D_60,psnr,10,2.012e-05,-0.00014154,0.0001785,5
+held,visible,RGB_60,D_60,ssim,10,2.16e-06,-9.9e-06,1.542e-05,4
+held,visible,RGB_60,D_60,lpips,10,-2.162e-05,-8.707e-05,5.145e-05,6
+held,new,RGB_60,D_60,psnr,10,0.00032582,-0.00045459,0.00103081,7
+held,new,RGB_60,D_60,ssim,10,-9.8e-06,-8.406e-05,6.698e-05,6
+held,new,RGB_60,D_60,lpips,10,-0.00018506,-0.00040504,3.811e-05,7
+held,edge,RGB_60,D_60,psnr,10,-0.0004942,-0.00153172,0.0001601,5
+held,edge,RGB_60,D_60,ssim,10,2.68e-06,-3.353e-05,3.887e-05,5
+held,edge,RGB_60,D_60,lpips,10,-6.461e-05,-0.00018579,5.681e-05,6
