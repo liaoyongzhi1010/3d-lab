@@ -1,0 +1,11 @@
+{
+  "case": "rotor",
+  "seed": 777,
+  "arm": "A",
+  "steps": 36,
+  "reference": "75c13a31fbbc4876798787ce4d69bb2fc8e93b832abbed03b2db0a60dfd8e1f0",
+  "depth": null,
+  "rgb": "79fb234b38619c86f1149e7e8dfb5dc41c980df753230ad6c9e8597792468cf8",
+  "gain": [],
+  "seconds": 14.10128478705883
+}

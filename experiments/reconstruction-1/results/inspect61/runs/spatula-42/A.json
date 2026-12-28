@@ -1,0 +1,11 @@
+{
+  "case": "spatula",
+  "seed": 42,
+  "arm": "A",
+  "steps": 36,
+  "reference": "ff805e845e6343d5e3c59fcf347c148214249cba2978b4c2da823dec87e5acec",
+  "depth": null,
+  "rgb": "d7144cb1727da7d281f0345a4b1271b9ba5ebd1bb0cf0ea5733551ae8830a781",
+  "gain": [],
+  "seconds": 9.332675151526928
+}

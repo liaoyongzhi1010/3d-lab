@@ -1,0 +1,11 @@
+{
+  "case": "plane",
+  "seed": 42,
+  "arm": "A",
+  "steps": 36,
+  "reference": "0f7107b81d56c706f3ce3d75b00ce5e77194c7534a4201244da236e35d324ba0",
+  "depth": null,
+  "rgb": "df2da15d843012dc5d8d9ad97a0a852f0e1a9bcf4ba03136ba49bc117cc61ff2",
+  "gain": [],
+  "seconds": 10.172774724662304
+}

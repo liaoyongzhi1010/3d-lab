@@ -1,0 +1,10 @@
+{
+  "ID": "X215",
+  "split": "thin",
+  "object": "Breyer_Horse_Of_The_Year_2015",
+  "seed": 777,
+  "input_sha": "c9163dae6a976a237ac0e0bcc3cf435d6803166454116d2ee7407aab95fed0a0",
+  "reference_sha": "ce6fb1e7241563550035f3f5124c666b88335318576ad2fdf69629280e2200af",
+  "baseline": "625a62a830adbefd5a6bedbacd89fb42042b949efa575134dac495280dafa246",
+  "collection": "GSO"
+}

@@ -1,0 +1,10 @@
+{
+  "ID": "X230",
+  "split": "validation",
+  "object": "Cole_Hardware_Mug_Classic_Blue",
+  "seed": 42,
+  "input_sha": "e37695c6a7e9b44fc5a1ce12939509a91ee265feef3e11635f045080309125cf",
+  "reference_sha": "b747f11929f3bdc662e6d2a58e4c7a1c1f8b5d675b9200d41f0497d91e9b980d",
+  "baseline": "e5cc76cdebc38828c2557bfab989ab3e38d33b0be413b8d76d080ec09013a7b0",
+  "collection": "GSO"
+}

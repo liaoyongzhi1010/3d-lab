@@ -1,0 +1,29 @@
+group,method,baseline,n,n_obj,n_gt,n_obj_gt,both,stable_count,stable
+real,F,A,33,11,21,7,11,3,X124 X215 X230
+real,K,A,33,11,21,7,11,2,X124 X230
+real,K,F,33,11,21,7,4,0,
+real,K,J,33,11,21,7,4,0,
+real,J,F,33,11,21,7,3,0,
+real,R,F,33,11,21,7,3,0,
+real,R,K,33,11,21,7,0,0,
+synthetic,F,A,9,3,9,3,5,1,X106
+synthetic,K,A,9,3,9,3,4,1,X106
+synthetic,K,F,9,3,9,3,5,1,N24
+synthetic,K,J,9,3,9,3,1,0,
+synthetic,J,F,9,3,9,3,3,1,N24
+synthetic,R,F,9,3,9,3,4,0,
+synthetic,R,K,9,3,9,3,0,0,
+GSO,F,A,21,7,21,7,11,3,X124 X215 X230
+GSO,K,A,21,7,21,7,11,2,X124 X230
+GSO,K,F,21,7,21,7,4,0,
+GSO,K,J,21,7,21,7,4,0,
+GSO,J,F,21,7,21,7,3,0,
+GSO,R,F,21,7,21,7,3,0,
+GSO,R,K,21,7,21,7,0,0,
+YCB,F,A,12,4,0,0,0,0,
+YCB,K,A,12,4,0,0,0,0,
+YCB,K,F,12,4,0,0,0,0,
+YCB,K,J,12,4,0,0,0,0,
+YCB,J,F,12,4,0,0,0,0,
+YCB,R,F,12,4,0,0,0,0,
+YCB,R,K,12,4,0,0,0,0,

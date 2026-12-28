@@ -1,0 +1,11 @@
+{
+  "case": "g06",
+  "seed": 42,
+  "arm": "A",
+  "steps": 36,
+  "reference": "d9a9829a77942b993c89b4ebadb37e588067d23b19b90cbd974b2c9cdf18b6ef",
+  "depth": null,
+  "rgb": "bb945cb82632e83440d4a656447c650fcdd9f27c9b2fc22909caafadfb6e8659",
+  "gain": [],
+  "seconds": 9.434035554528236
+}

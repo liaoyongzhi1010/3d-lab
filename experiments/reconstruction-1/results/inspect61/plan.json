@@ -1,0 +1,35 @@
+{
+ "first": [
+  {
+   "ids": [
+    "peg",
+    "spatula",
+    "plane",
+    "rotor",
+    "g07",
+    "g06",
+    "g08"
+   ],
+   "seeds": [
+    42
+   ]
+  }
+ ],
+ "repeat": [
+  {
+   "ids": [
+    "peg",
+    "spatula",
+    "plane",
+    "rotor",
+    "g07",
+    "g06",
+    "g08"
+   ],
+   "seeds": [
+    123,
+    777
+   ]
+  }
+ ]
+}

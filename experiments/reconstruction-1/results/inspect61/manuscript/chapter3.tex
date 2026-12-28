@@ -1,0 +1,35 @@
+\documentclass[UTF8,zihao=-4,fontset=none,oneside,openany]{ctexrep}
+\usepackage[a4paper,top=26mm,bottom=26mm,left=25mm,right=25mm,headheight=16pt]{geometry}
+\usepackage{booktabs,amsmath,amssymb,graphicx,xcolor,hyperref,fancyhdr}
+\setCJKmainfont[BoldFont=Hiragino Sans GB W6]{Songti SC}
+\setCJKsansfont[BoldFont=Hiragino Sans GB W6]{Hiragino Sans GB}
+\setCJKmonofont{Hiragino Sans GB}
+\setCJKfamilyfont{zhhei}{Hiragino Sans GB W6}
+\providecommand{\heiti}{\CJKfamily{zhhei}}
+\definecolor{ink}{HTML}{15344A}
+\definecolor{sea}{HTML}{006D67}
+\hypersetup{colorlinks=true,urlcolor=sea,linkcolor=ink,citecolor=sea,pdftitle={基于共享三维先验的多视图生成与跨视图几何一致性}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}第三章\quad 多视图生成中的几何一致性}
+\fancyhead[R]{\small\color{ink}单图条件生成}
+\fancyfoot[C]{\small\thepage}
+\ctexset{chapter={format=\raggedright\heiti\color{ink}\zihao{3},beforeskip=0pt,afterskip=12pt},section={format=\heiti\zihao{4}\color{ink},beforeskip=13pt,afterskip=6pt},subsection={format=\heiti\zihao{-4}\color{ink},beforeskip=9pt,afterskip=4pt}}
+\setlength{\parskip}{2pt}
+\setlength{\textfloatsep}{10pt}
+\setlength{\intextsep}{10pt}
+\setlength{\abovecaptionskip}{5pt}
+\setlength{\belowcaptionskip}{5pt}
+\renewcommand{\arraystretch}{1.17}
+\raggedbottom
+\setlength{\emergencystretch}{2em}
+\graphicspath{{art/}}
+\newcommand{\plotfig}[4][1]{\begin{figure}[!htbp]\centering\includegraphics[width=#1\linewidth]{#2}\caption{\small #3}\label{#4}\end{figure}}
+\newcommand{\met}{\textnormal{MEt3R}}
+\setcounter{chapter}{2}
+\begin{document}
+\input{problem}
+\input{experiments}
+\input{results}
+\input{conclusion}
+\input{references}
+\end{document}

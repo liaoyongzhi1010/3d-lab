@@ -1,0 +1,11 @@
+{
+  "case": "peg",
+  "seed": 42,
+  "arm": "A",
+  "steps": 36,
+  "reference": "0375301cf6b33cf7b078f266500ac7d305c6923900d75d97be59c4d21e357e83",
+  "depth": null,
+  "rgb": "b608d97559e0243e2e130a4a6568b0a5835c0357a4c92a8501e49f05ad7d4846",
+  "gain": [],
+  "seconds": 9.219941444694996
+}
