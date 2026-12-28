@@ -1,0 +1,4 @@
+2be98cc80e64dfc0bc2d20773c02565daf66ff6e77ea6995185a02a61218ac61  /home/3d-lab/checkpoints/FreeSplatter/freesplatter-object.safetensors
+78c0833592559452fa7910a83a55241cb9a95065e5378c71cfcfdac4ff0d146e  /home/3d-lab/repos/FreeSplatter/configs/freesplatter-object.yaml
+8d10d2f3bb75ae3b6d527c77944fc5e7dcd94b29809d47a739a7a728a912b491  /home/3d-lab/checkpoints/rembg/u2net.onnx
+6d4f8b04a847d7ab84cc5678e848345a27f86106cb932c11d9c5c5063c5dae48  /home/3d-lab/chapter3/pipeline.py
