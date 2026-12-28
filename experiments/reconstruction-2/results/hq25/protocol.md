@@ -37,6 +37,8 @@ bash "$P/hq25_audit.sh"
 bash "$P/hq25_support.sh"
 CUDA_VISIBLE_DEVICES="" python "$P/hq25_extra.py"
 bash "$P/hq25_pack.sh"
+CUDA_VISIBLE_DEVICES="" python "$P/hq25_local.py"
+CUDA_VISIBLE_DEVICES="" python "$P/hq25_density.py"
 ```
 
 服务器保存权重、模型配置、各帧图像和位姿。代码和表格在第四章独立分支，视频和带照片的图册仅保存在用户空间。
