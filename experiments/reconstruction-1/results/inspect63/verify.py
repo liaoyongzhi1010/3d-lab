@@ -60,11 +60,14 @@ def test():
     assert len(rows('interior.csv'))==1540
     assert len(rows('slots.csv'))==1080
     assert len(list(Path('audit_masks').glob('*.png')))==77
+    assert len(list(Path('diagnosis').glob('*/J.json')))==8
     for p in Path('diagnosis').glob('*/J.json'):
         t=read(p);assert sha(p.with_suffix('.png'))==t['rgb']
         assert sha(p.parent/'J-strength.npy')==t['strength']
         assert sha(p.parent/'A.png')==t['A'] and sha(p.parent/'F.png')==t['F']
-        assert t['steps']==36
+        assert t['steps']==36 and t['trace']==[13]*36
+        assert t['reference']==sha(p.parent/'reference.png') and t['depth']==sha(p.parent/'D.png')
+        assert (Path('figures')/(p.parent.name+'.png')).is_file()
     gallery=Path('index.html').read_text()
     items=json.loads(gallery.split('const results=')[1].split(',el=id')[0])
     assert len(items)==42 and sum(x['field'] for x in items)==6
