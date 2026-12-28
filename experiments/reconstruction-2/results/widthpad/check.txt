@@ -1,0 +1,6 @@
+dev 924 rows 28 cameras 48 means
+test 2160 rows 49 cameras 120 means
+side_dev 462 rows 28 cameras 24 means
+side_test 810 rows 49 cameras 45 means
+blind18 360 rows 9 cameras 40 means
+PASS: scene split, plate counts, protocol, code hash, pixels, macro and paired validation
