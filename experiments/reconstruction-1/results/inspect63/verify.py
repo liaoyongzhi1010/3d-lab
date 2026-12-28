@@ -36,6 +36,13 @@ def test():
             assert len(ids)==int(r['pairs'])
             for k in 'AF':assert abs(mean(float(lookup[i,k][m]) for i in ids)-float(r[k]))<1e-7
             assert sum(float(lookup[i,'F'][m])<float(lookup[i,'A'][m])-1.e-7 for i in ids)==int(r['lower'])
+    data=read('additional.json')
+    assert len(data)==35 and len(rows('additional_pairs.csv'))==35
+    assert len(set(x['source'] for x in rows('additional_pairs.csv')))==27
+    assert len({x['input'] for x in data.values()})==35
+    lib=Path('../inspect61') if Path('../inspect61/data').is_dir() else Path('../21-真实物体跨视图复测')
+    if lib.is_dir():assert not ({x['input'] for x in data.values()} & {sha(lib/'data'/i/'input.png') for i in set(t['id'] for t in pairs)})
+    for k in ['paired.pdf','additional.pdf']:assert Path(k).read_bytes()[:5]==b'%PDF-'
     seen=0;stored=0
     for f in sorted(Path('fields').glob('*/*-field.json')):
         case=f.parent.name;key=f.stem.split('-')[0];d=read(f)

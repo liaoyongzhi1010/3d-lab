@@ -47,3 +47,7 @@ tectonic chapter3.tex
 ```
 
 另有 [探索记录](diagnostics.md)。local.py 在 CPU 上核对之前 42 组空间权重，slots.py 和 audit.py 为事后定位分析。可见性分析依赖服务器已有的相机和缓存，包含 35 个附加输入。原始记录见 visibility.csv 和 interior.csv，离线重算用 evidence.py 与 margin.py。它们不改变生成图像。
+
+## 追加的跨类别样例
+
+[additional.json](additional.json) 从已有结果提取逐视角分数，以 A、F、GT 的文件散列、种子、控制强度和步数核对来源。用 `python3 -B extended.py` 复算，每个标识的来源在 [additional_inputs.csv](additional_inputs.csv)。[additional.cjs](additional.cjs) 由归档 inspect62/cases 读取原图、两种输出和真值生成 18 页图册。原始对应目录在服务器同级 inspect62 与本地第三章第 22 子目录。该图册只列共享深度主消融，不包含其他几何重渲染试验。
