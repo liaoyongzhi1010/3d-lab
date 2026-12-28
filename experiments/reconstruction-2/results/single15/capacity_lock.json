@@ -1,0 +1,16 @@
+{
+  "primary": "unchanged, see lock.json",
+  "secondary": "capacity, exploratory",
+  "contrasts": [
+    "DenseD vs D",
+    "DenseD vs DenseB",
+    "DenseD vs DenseC",
+    "DenseD vs DensePrior"
+  ],
+  "added": "one point per admissible new terminal pixel at the rendered depth",
+  "colour": "initial Flash3D terminal image",
+  "alpha": 0.35,
+  "radius": 0.68,
+  "seed": 123,
+  "sha": "9694535900ec8d3b712f949e6cf06a4f3c1dbfb542f94de5531125a58f7a7f7d"
+}

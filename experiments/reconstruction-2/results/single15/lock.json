@@ -1,0 +1,65 @@
+{
+  "level": "60",
+  "indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    12
+  ],
+  "scores": {
+    "A": [
+      15.5494949,
+      0.6184563,
+      0.5944229
+    ],
+    "D_12": [
+      15.8792569,
+      0.6209385,
+      0.5881859
+    ],
+    "D_32": [
+      15.9514214,
+      0.6214162,
+      0.5863595
+    ],
+    "D_60": [
+      15.9941673,
+      0.6195755,
+      0.585183
+    ],
+    "Prior_32": [
+      15.8210785,
+      0.6195095,
+      0.5886645
+    ],
+    "B_32": [
+      15.7551874,
+      0.6034928,
+      0.5737154
+    ]
+  },
+  "primary": "held/new",
+  "secondary": [
+    "held/full",
+    "held/visible",
+    "held/edge",
+    "source/full"
+  ],
+  "sha256": {
+    "chosen.txt": "f4ff573ac951375a1eeb6fc68e74d4eac5ca4bf0ef7e8be9252258787afd06b8",
+    "coverage.json": "c5e5d30ef787144de0887775dfc4997ebca966697e8f721ba449e3597461545e",
+    "scenes.json": "83602564d5905b84d51c519f8d64e277c2b759c89d3d4459fbe2ed41df7a9b34",
+    "held_dev_macro.csv": "2ee5f7dc2c722bfe775c2c6f154dc9266527af418654c493151970f1d9f69b6a",
+    "single_fit.py": "e2b58feecbdb846d9cc93b5ce46be6656ac47303a42f35ff4e04973f0c0c8dec",
+    "single_extra.py": "acacc24cd6fe963ffdb77430fb4515c5f4060797c9481ffad0b10dd91db3ca59",
+    "single_score.py": "9d4908ef0ed5b5208afd55dfa8ae6dfaf7c4be5dc81088afde835b21fb8d79bb",
+    "single_freeze.py": "c85ee31dee8143615fc42506cabf71416bfe44d3949826bb8c2734cf5cb4ee3f",
+    "final_video.py": "77ee771090bc6cdcd6b2a27a05a5ec7134b2225eff1bfba1a67dabd8a7b78793"
+  }
+}

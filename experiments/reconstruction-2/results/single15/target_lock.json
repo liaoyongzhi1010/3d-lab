@@ -1,0 +1,22 @@
+{
+  "sha": "17db84fbf8d4eca89bfcadaf3e48d59e313aee8d5871e92800f019287582d9ca",
+  "key": {
+    "mode": "single endpoint, no photographic references",
+    "sha": "992f526a0e1185799973fd74ca18d6e7ec095388cb018610a3871f4bf0cee188",
+    "alpha": 0.9,
+    "width": 0.58,
+    "depth_ratio": 0.72,
+    "lowpass": 10.0,
+    "variants": [
+      "KBase",
+      "KVideo",
+      "KBand",
+      "KHalf"
+    ]
+  },
+  "initials": "D_target",
+  "targets": {
+    "KTarget": "D"
+  },
+  "comparison": "no separate high-frequency transfer"
+}

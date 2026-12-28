@@ -1,0 +1,24 @@
+{
+  "spec": {
+    "mode": "single endpoint, no photographic references",
+    "sha": "992f526a0e1185799973fd74ca18d6e7ec095388cb018610a3871f4bf0cee188",
+    "alpha": 0.9,
+    "width": 0.58,
+    "depth_ratio": 0.72,
+    "lowpass": 10.0,
+    "variants": [
+      "KBase",
+      "KVideo",
+      "KBand",
+      "KHalf"
+    ]
+  },
+  "groups": [
+    "KBase",
+    "KVideo",
+    "KBand",
+    "KHalf"
+  ],
+  "main": "KHalf",
+  "evaluation": "Supplementary, all scenes; D supervision throughout. KBase controls geometry, KVideo and KBand bound the colour correction."
+}
