@@ -1,0 +1,119 @@
+{
+  "hashes": {
+    "key20_sweep.py": "e06cd2735cb1b445e9edcd9ad9fb02e1f0d40c84415321b8f8753dabed717ede",
+    "key20_data.py": "1fbeadf7164b556a2bfdffe86137067aa83ec754cd5dc4e42128484d825099e1",
+    "key20_fit.py": "27aaec576c9bac6917dd3f947def2b5d0b47710c924c83f16d8e4c47c266c6f5",
+    "key20_size.py": "3fa7748f3f32290948d1f523ba42839db39acb1a4d9a27292c5302ee10f450d3",
+    "key20_polish.py": "17c51a69bc9b056cb4974a23a5a2cf2fc62f3a30aee2aea6dcfe6277046eeb87",
+    "key20_color.py": "07d22b1d4c9279759cc39305bc6ebd3eb57153e44cb772d15c4c66998bb3aa8e",
+    "key20_video.py": "ce40fe960c908a021413177615b1eaab9d585e7f2b09b00c8ca3474af2ad11f9",
+    "key20_trust.py": "0e592762a3b5b3c9db295ceb9c2a2b2e3e517a1bed0155a26f1ae986719a59a6",
+    "key20_score.py": "f841e50ec56e9bd4a0f78fd00b66a76e77523c0bc8dc7270582150eb3d34a7d4",
+    "key20_cohort.py": "f239553c85ab6c9cbace5b40d74b47a322a861b9d273b4a1713f714d631a9c34",
+    "key20_fresh.py": "efc9e643e298f3b31320eec497c38524528616a9553ae8475a49aa6f8b97fd66",
+    "sf18.json": "63a59238a049c8bbdc166f4a3e78924483678d2846f8871e5c70d319b78af72f",
+    "structure.json": "a4ae349f532b9a5756472fe7a72eb851781e4b0d796da284981196bc7f10dfec",
+    "dev20.json": "633fc69f16b7fa883cb743864fc235be583efe660f2048fb18418497707a83fa",
+    "cameras.json": "7dcba039c4848a0bf760c7d1397ab4c6516aeadff2e90ee944c42633be28f39a"
+  },
+  "controls": [
+    "W",
+    "Uniform",
+    "Zone",
+    "Blend",
+    "Key"
+  ],
+  "primary": "Ours",
+  "from_dev": [
+    "Short"
+  ],
+  "groups": {
+    "Ours": [
+      0.16,
+      0.75,
+      "scale",
+      2
+    ],
+    "NoPrior": [
+      0,
+      0.75,
+      "scale",
+      2
+    ],
+    "NoDetail": [
+      0.16,
+      0,
+      "scale",
+      2
+    ],
+    "Fixed": [
+      0.16,
+      0.75,
+      "static",
+      2
+    ],
+    "NoFlow": [
+      0.16,
+      0.75,
+      "noflow",
+      2
+    ],
+    "NoAgree": [
+      0.16,
+      0.75,
+      "noagree",
+      2
+    ],
+    "NoSize": [
+      0.16,
+      0.75,
+      "noscale",
+      2
+    ],
+    "Copy": [
+      0,
+      0,
+      "copy",
+      2
+    ],
+    "Paste": [
+      0,
+      1,
+      "raw",
+      2
+    ]
+  },
+  "region": "unseen",
+  "additional": [
+    "original",
+    "visible",
+    "edge",
+    "full"
+  ],
+  "protocol": "Four development scenes, nine known scenes, six disjoint source videos selected from initial geometry.",
+  "dev": [
+    "8b760ac05c93a6bb",
+    "41bcd011f99bfb66",
+    "f7c0fa5b81552d35",
+    "bc143130c1842e4b"
+  ],
+  "review": [
+    "cdf439b17a6a98d4",
+    "3b6d8db52c54b174",
+    "e124dfa7e996a414",
+    "1f0e06e4388dd600",
+    "9490f1219dbbb6ce",
+    "de45926738229f67",
+    "30fc5fc78c5a716e",
+    "674dabef8f53b566",
+    "5f8e6b91cb78aa9f"
+  ],
+  "structure": [
+    "8d5163de9ea4d851",
+    "800ea72b6988f63e",
+    "252a24d25a1ea81d",
+    "afe4e799a94e06b3",
+    "34766105ea9d7a2b",
+    "bc95e5c7e357f1b7"
+  ]
+}

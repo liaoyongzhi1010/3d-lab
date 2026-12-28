@@ -1,0 +1,156 @@
+[
+ {
+  "shard": 0,
+  "scene": "bc95e5c7e357f1b7",
+  "frame": 60,
+  "angle": 20.135266734335076,
+  "timestamp": 219385833
+ },
+ {
+  "shard": 1,
+  "scene": "c48f19e2ffa52523",
+  "frame": 24,
+  "angle": 20.201774366426037,
+  "timestamp": 33433400
+ },
+ {
+  "shard": 1,
+  "scene": "f7d916b43193c181",
+  "frame": 43,
+  "angle": 20.189398004597674,
+  "timestamp": 124257467
+ },
+ {
+  "shard": 1,
+  "scene": "6771a51bf0cfce7f",
+  "frame": 95,
+  "angle": 20.042210968076077,
+  "timestamp": 56456400
+ },
+ {
+  "shard": 3,
+  "scene": "8d5163de9ea4d851",
+  "frame": 48,
+  "angle": 19.867880705124893,
+  "timestamp": 80647233
+ },
+ {
+  "shard": 3,
+  "scene": "81be42df6ccae760",
+  "frame": 79,
+  "angle": 19.908244748448823,
+  "timestamp": 174707867
+ },
+ {
+  "shard": 4,
+  "scene": "79ce50fb7b021e1d",
+  "frame": 145,
+  "angle": 19.89639979380649,
+  "timestamp": 163296467
+ },
+ {
+  "shard": 4,
+  "scene": "62bcb465bb03d34f",
+  "frame": 54,
+  "angle": 19.951365558447772,
+  "timestamp": 117016900
+ },
+ {
+  "shard": 5,
+  "scene": "afe4e799a94e06b3",
+  "frame": 101,
+  "angle": 19.912522504093463,
+  "timestamp": 142720000
+ },
+ {
+  "shard": 5,
+  "scene": "ab4c269f8d523d02",
+  "frame": 74,
+  "angle": 20.022890719830453,
+  "timestamp": 203503300
+ },
+ {
+  "shard": 5,
+  "scene": "14f477e7d5af5b91",
+  "frame": 81,
+  "angle": 19.708384150680615,
+  "timestamp": 172972639
+ },
+ {
+  "shard": 6,
+  "scene": "88d9ba3324f2ec21",
+  "frame": 49,
+  "angle": 19.855241842825382,
+  "timestamp": 32165467
+ },
+ {
+  "shard": 6,
+  "scene": "800ea72b6988f63e",
+  "frame": 98,
+  "angle": 20.064859576068116,
+  "timestamp": 48582000
+ },
+ {
+  "shard": 7,
+  "scene": "252a24d25a1ea81d",
+  "frame": 132,
+  "angle": 20.174215967368593,
+  "timestamp": 37404033
+ },
+ {
+  "shard": 7,
+  "scene": "10c8e54590f715f7",
+  "frame": 78,
+  "angle": 20.09535237321428,
+  "timestamp": 260293367
+ },
+ {
+  "shard": 7,
+  "scene": "365fc12b4f33ada3",
+  "frame": 97,
+  "angle": 19.991409332782556,
+  "timestamp": 125458667
+ },
+ {
+  "shard": 7,
+  "scene": "34766105ea9d7a2b",
+  "frame": 148,
+  "angle": 19.8813373376787,
+  "timestamp": 59359000
+ },
+ {
+  "shard": 8,
+  "scene": "3c44f7a30e0ad967",
+  "frame": 28,
+  "angle": 20.158307618367235,
+  "timestamp": 62562500
+ },
+ {
+  "shard": 8,
+  "scene": "60bf89b196577c8c",
+  "frame": 60,
+  "angle": 19.9285530027836,
+  "timestamp": 92492400
+ },
+ {
+  "shard": 9,
+  "scene": "d6cd62354e99289f",
+  "frame": 29,
+  "angle": 20.021999886491496,
+  "timestamp": 167800967
+ },
+ {
+  "shard": 10,
+  "scene": "82afd7cd03ef7111",
+  "frame": 60,
+  "angle": 19.88201377651747,
+  "timestamp": 155455300
+ },
+ {
+  "shard": 10,
+  "scene": "00e8df74b6805da7",
+  "frame": 71,
+  "angle": 20.079110594644828,
+  "timestamp": 205438605
+ }
+]

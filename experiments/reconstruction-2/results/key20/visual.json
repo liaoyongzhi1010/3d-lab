@@ -1,0 +1,23 @@
+{
+  "sha": "dcbe74c2f02b09166e64edd813fd9745062c11f1149fa6bc14007d94edb445ce",
+  "variants": [
+    "Direction",
+    "Shape",
+    "Rail"
+  ],
+  "direction": "Concur",
+  "choice": [
+    0.22,
+    0.5,
+    1.1,
+    1.0
+  ],
+  "strength": [
+    0.4,
+    0.85,
+    10.0,
+    0.2,
+    "taper"
+  ],
+  "purpose": "Exploratory edge comparison. No replacement of the main method or change to the primary cohort."
+}

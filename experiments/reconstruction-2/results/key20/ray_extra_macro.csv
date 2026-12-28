@@ -1,0 +1,16 @@
+view,region,group,scenes,views,psnr,ssim,lpips
+outer,full,RayLocal,6,6,17.0159808,0.6243225,0.3887851
+outer,unseen,RayLocal,6,6,15.1725173,0.5691661,0.6067718
+outer,original,RayLocal,6,6,15.2385992,0.5694301,0.5978787
+outer,visible,RayLocal,6,6,19.3052736,0.6730819,0.2885321
+outer,edge,RayLocal,6,6,15.2920554,0.4435506,0.4751624
+outer,full,RaySharp,6,6,16.4843407,0.5935315,0.3810024
+outer,unseen,RaySharp,6,6,14.2770622,0.4987164,0.587579
+outer,original,RaySharp,6,6,14.3685398,0.5024332,0.5799353
+outer,visible,RaySharp,6,6,19.326696,0.6659628,0.2898993
+outer,edge,RaySharp,6,6,15.2285913,0.4297816,0.4756775
+outer,full,RayFull,6,6,15.9130519,0.5816992,0.3868934
+outer,unseen,RayFull,6,6,13.4500141,0.4742359,0.602373
+outer,original,RayFull,6,6,13.5511464,0.4781847,0.594839
+outer,visible,RayFull,6,6,19.2909284,0.662864,0.292204
+outer,edge,RayFull,6,6,15.0713325,0.4204073,0.4817063
