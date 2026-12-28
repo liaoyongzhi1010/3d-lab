@@ -1,0 +1,24 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>六视图内部的数量冲突 · 第三章</title>
+<style>
+body{font:16px/1.7 -apple-system,"PingFang SC",sans-serif;color:#153149;margin:0 auto;padding:2.5vw;max-width:1540px}h1{margin:4px 0;font-size:clamp(24px,3vw,36px)}p{margin:10px 0}a{color:#08685f;text-underline-offset:4px}nav{display:flex;gap:12px 23px;flex-wrap:wrap}header{border-bottom:1px solid #d6dee3;padding-bottom:16px}small{letter-spacing:.07em;color:#516777}section{padding:18px 0;border-bottom:1px solid #ccd8df}h2{font-size:22px;margin:3px 0 5px}img{width:100%;display:block}summary{cursor:pointer;font-weight:600;color:#00665b;padding:10px;background:#eef6f5}details{margin:8px 0 10px}details img{max-width:1050px;margin:auto}footer{margin-top:20px}strong{color:#00665b}nav a{text-decoration:none}article{max-width:960px}
+</style>
+<header><small>第三章　 / 　六视图复核　 · 　种子 42　 · 　36 步</small>
+<h1>同一个物体，换个角度会多出一个部件吗？</h1>
+<p>横看每一行的 V2 与 V5，纵看不同引导条件。红框中的编号按画面从左到右排列。点击完整图可单独查看，展开局部图可逐个核对。</p>
+<nav><a href="#X106">01　球头立柱</a><a href="#X082">02　六柱椅背</a><a href="#N24">03　五齿工具</a><a href="#H05">补充　举臂玩偶</a><a href="counts.csv">计数坐标 ↗</a><a href="metrics.csv">全图指标 ↗</a><a href="README.md">复现说明 ↗</a></nav></header>
+<main></main>
+<footer>从 42 个输入、72 组已有结果中挑选的定性示例。红框外存在遮挡的角度只供观察。四灯支架的两个视角都少一个灯头，归为共同错误。<p><a href="audit.csv">所有归档组的图像哈希</a>　·　<a href="paper/">双倍分辨率 PNG 与可编辑 SVG</a></p></footer>
+<script>
+const cases=[
+['X106','01　球头立柱','6 / 7 → 6 / 6','最清楚的数量修复。全图 MEt3R 从固定深度的 0.29206 降至 0.28294，LPIPS 从 0.08635 降至 0.08283。'],
+['X082','02　六柱椅背','5 / 4 → 6 / 6','立柱数量恢复，整组六视图的 MEt3R 和 LPIPS 相比固定深度均变差。'],
+['N24','03　五齿工具','4 / 5 → 5 / 5','固定引导已补足五齿。本文方法进一步去掉了固定引导在齿尖间产生的横杆，整组指标仍逊于无引导。'],
+['H05','补充　举臂玩偶','姿态观察','头旁可能有遮挡，两种深度引导均恢复举臂。这一组单独展示。']]
+for(const [id,title,summary,note] of cases){
+ const panel=document.createElement('section');panel.id=id
+ const photo=tag=>'<a href="figures/'+tag+'.png"><img src="figures/'+tag+'.png" alt="'+title+' '+tag+'"></a>'
+ panel.innerHTML='<h2>'+title+'　<strong>'+summary+'</strong></h2><p>'+note+'</p>'+photo(id)+(id==='H05'?'':'<details><summary>展开 V2 与 V5 的逐个编号图</summary>'+photo(id+'-detail')+'</details>')+'<nav>'+[['input','输入'],['raw','TGS 深度'],['A','无引导'],['F','固定引导'],['K','本文方法'],['GT','真值']].map(([k,label])=>'<a href="raw/'+id+'/'+k+'.png">'+label+'原图</a>').join('')+'<a href="paper/'+id+'@2x.png">高清图</a><a href="paper/'+id+'.svg">SVG</a></nav>'
+ document.querySelector('main').append(panel)
+}
+</script></html>
