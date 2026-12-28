@@ -1,0 +1,45 @@
+{
+  "main": "Joint",
+  "secondary": "Ray",
+  "gallery": [
+    "Joint",
+    "Ray",
+    "Clean",
+    "NoInsert"
+  ],
+  "methods": [
+    "W",
+    "Uniform",
+    "Equal144",
+    "Plane",
+    "Ray",
+    "Direct",
+    "Bound",
+    "Soft",
+    "Band",
+    "Low",
+    "Coherent",
+    "Simple",
+    "Rich",
+    "Clean",
+    "Mild",
+    "SoftGate",
+    "NoInsert",
+    "Deblur",
+    "Joint"
+  ],
+  "hashes": {
+    "choices.json": "88c492c0e8948f3067aa10290be484042ec147185d9fe1943bda5710f4bfda07",
+    "aux.json": "c05bcb98fea2bf14497d275c3d70be93b04d29da48069dc17755e9108bea5281",
+    "detail20_run.py": "7473668a0e4caca729b56d150de8b8c6c9001e444fed976b7723b0574d2c006a",
+    "detail20_anchor.py": "ab5c7b4943bbd2125c8be30359bd3336f821c65392bdad04b4068c976d9f019a",
+    "detail20_lift.py": "8f7f71e434c62df2e778c28d9b2c3107dc8af0967bfdd7bed8398f0127a6c0d1",
+    "detail20_ref.py": "eec4e6fce2c0c7fdf92e952b95febad6d6d4badfa4803451d911eafad4e47f71",
+    "detail20_score.py": "f9c02c4a1d54cc4e82873f75bbfa49d9001bdd7094c023eb97bf3ad993d719c3",
+    "detail20_summary.py": "b58941569283649becae4215622f005cebc6a8a823b35fc721fad810d23f676b",
+    "detail20_prior.py": "f8c273cc0b80b25ee2ab3950b2a59123358909cdb40d88ce8c77fc753f54ddef",
+    "detail20_plates.py": "03eaf3870c78a152d2f06aff6a728e5f3725cb11e12c6608cd40c051751c30ca",
+    "detail20_final.py": "fce0442e06af7a8f699f62c73c134925e0cad86ad49a96c5583174ad66164f72"
+  },
+  "note": "10 pilot cases used to design variants. Joint tests restoration of structure with 24 extra steps, Equal144 controls step count. Ray is the conservative colour control. All 6 cases must be reported."
+}
