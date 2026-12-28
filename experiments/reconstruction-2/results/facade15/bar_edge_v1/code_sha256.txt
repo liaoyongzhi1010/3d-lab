@@ -1,0 +1,3 @@
+22b0072f2ffcc5f9e700fd67fa21445af30ae40696915d00dce3d576e9adb7f2  code/ch4/code/bar_edge.py
+cba6017ad1b866072353b7b6c8164c917f556265f6a93bc7cb66e4b3a9ef37e5  code/ch4/code/bar_edge_review.py
+ee18c6dda7eb5d8472b9630816f6f8afbdb9b2824bec5c6cea1a26b29709a624  code/ch4/code/bar_edge.sh
