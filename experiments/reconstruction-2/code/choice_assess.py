@@ -13,6 +13,7 @@ methods=['flash','view','genrec']+(['gen3c'] if len(sys.argv)>1 and sys.argv[1]=
 trial='_'.join(methods)
 dst=base/('twelve_'+trial)
 folders=[base/'tables'/trial,base/'extra/tables'/trial]
+hashfile=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
 for folder in folders:
     assert (folder/'compare.html').is_file()
 if (dst/'extra/manifest.json').exists():
@@ -23,7 +24,6 @@ if (dst/'extra/manifest.json').exists():
 else:
     build(dst,*folders)
 read=lambda p:json.loads(p.read_text())
-hashfile=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
 rows=read_csv(dst/'scenes.csv')
 by={(a['name'],a['method'],a['region']):a for a in rows}
 keys={**COHORTS['first'],**COHORTS['extra']}

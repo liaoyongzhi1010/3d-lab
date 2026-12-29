@@ -28,6 +28,15 @@ COHORT = {
 }
 
 
+# Offline captions describe what is actually inside the locked boxes at t=1.
+# The selection ledger retains the original source-based hypotheses.
+ENDPOINT_CAPTIONS = {
+    "211": "越过扶手后的客厅与壁炉",
+    "069": "白色柜体下方的抽屉与地面",
+    "224": "壁挂电视、绿植与壁炉",
+}
+
+
 def plans():
     rows = json.loads((EXTRA / "choices.json").read_text())
     ts = [dict(r, tag="high", name=f"{int(r['n']):03d}") for r in rows]
@@ -38,7 +47,7 @@ def plans():
         x, y = t["x"], t["y"]
         if not (0 <= x <= 312 and panel.TOP <= y <= panel.BOTTOM - 124):
             raise ValueError(f"{t['name']}: box outside the common field")
-        focus[t["name"]] = (t["title"], t["focus"], x, y)
+        focus[t["name"]] = (t["title"], ENDPOINT_CAPTIONS.get(t["name"], t["focus"]), x, y)
     return ts, focus
 
 
