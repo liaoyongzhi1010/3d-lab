@@ -72,7 +72,9 @@ def checked(g):
 
 def load_model(repo, config):
     require(repo and config and config.is_file(), 'Provide authorized local --repo and --config pipeline.yaml')
-    repo, config = repo.resolve(), config.resolve()
+    # A Hub snapshot can use symlinks into the blob cache. The other model
+    # files live next to the snapshot path, not next to the underlying blob.
+    repo, config = repo.resolve(), config.expanduser().absolute()
     api = repo/'notebook'/'inference.py'
     require(api.is_file() and (repo/'sam3d_objects').is_dir(), 'Missing official SAM 3D Objects checkout')
     os.environ.update(HF_HUB_OFFLINE='1', TRANSFORMERS_OFFLINE='1', GRADIO_ANALYTICS_ENABLED='False')
@@ -82,6 +84,7 @@ def load_model(repo, config):
     require(Path(inference.__file__).resolve() == api.resolve(), 'Wrong inference module')
     require(torch.cuda.is_available(), 'SAM 3D Objects requires a CUDA device')
     model = inference.Inference(str(config), compile=False)
+    model._pipeline.decode_formats = ['gaussian']
     provenance = dict(config=core.sha(config), config_path=str(config), inference=core.sha(api),
                       torch=str(torch.__version__), device=torch.cuda.get_device_name())
     return model, inference.make_scene, provenance

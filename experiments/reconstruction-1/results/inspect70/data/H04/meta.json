@@ -1,0 +1,25 @@
+{
+ "id": "H04",
+ "raw": "4b857beba6f9a58557c30f85604a272a0662b9f98acd910d9dd20a11fc30613c",
+ "input": "d06c63b59aae306bef3da906ac53e6403aeb4990d6e927028ae7a00837f08c49",
+ "base": "b0049b7cdfb7da9de284614bc93fb3346a75241d46e736ff21894bd859c271e3",
+ "script": "c0208f7367dfe34f67192b0643c23fa809e3a854ed6737081d02c49723e3801d",
+ "device": "NVIDIA RTX A6000",
+ "seed": 42,
+ "F_fit": {
+  "t": 0.5,
+  "before": 0.9660584813959047,
+  "after": 0.9660584813959047
+ },
+ "replay_max": 0,
+ "replay_pixels": 0,
+ "F": "b0049b7cdfb7da9de284614bc93fb3346a75241d46e736ff21894bd859c271e3",
+ "K": "b0049b7cdfb7da9de284614bc93fb3346a75241d46e736ff21894bd859c271e3",
+ "C_fit": {
+  "t": 0.5,
+  "before": 0.9671335349355403,
+  "after": 0.9671335349355403
+ },
+ "C": "42b4dabb398f8d5248be97360f8fe201b9f2012279aeb9c3ffa861228b2ba5b0",
+ "B": "42b4dabb398f8d5248be97360f8fe201b9f2012279aeb9c3ffa861228b2ba5b0"
+}
