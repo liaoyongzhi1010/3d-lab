@@ -1,0 +1,15 @@
+{
+ "id": "H05",
+ "arm": "G",
+ "seed": 2026,
+ "reference": "1a97582487ead3b518773e38035772fbe370bf3020afe4e8090369ae65d5e15c",
+ "depth": "b760b496551e5f7e41697570025e8b367c1ba6bee5cb7d3786d8f72da020483e",
+ "rgb": "c35bab28a6bb5da48306cffd45ac141b8a9af34205524e01311ea56b6f6b577e",
+ "steps": 36,
+ "scale": 0.75,
+ "script": "082560e825a76510da0cf908b429d61997180d9df55df194e270716ff01f6259",
+ "device": "NVIDIA RTX A6000",
+ "F_sha": "a38b04d1259744eededadc53b337644102b71fbbd05321ee9fece6483ae20c90",
+ "seconds": 19.09,
+ "peakMiB": 7152
+}

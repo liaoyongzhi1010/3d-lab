@@ -1,0 +1,15 @@
+{
+ "id": "N24",
+ "arm": "G",
+ "seed": 42,
+ "reference": "47354693fea6ca90c9c36d6bd184857fd148ef7c87f106ed50be169772ca67b0",
+ "depth": "8c7ee4fbf502942045414deb459c0e5857bb074d61f0dd42acba88a9266a481e",
+ "rgb": "1863052965f5c3b246bd41066ca65f362c439d5ba86459d32c66ece8abee7523",
+ "steps": 36,
+ "scale": 0.75,
+ "script": "082560e825a76510da0cf908b429d61997180d9df55df194e270716ff01f6259",
+ "device": "NVIDIA RTX A6000",
+ "F_sha": "1827137478a69a0298951245fbfc9d06a1b412f86cd9bc958be4e2eb9a805ac5",
+ "seconds": 20.05,
+ "peakMiB": 7150
+}
