@@ -1,0 +1,41 @@
+{
+  "calibrated": true,
+  "seed": 42,
+  "method": "Splatter Image multi-category v1",
+  "n": 16384,
+  "angles": [
+    [
+      30,
+      30
+    ],
+    [
+      90,
+      -20
+    ],
+    [
+      150,
+      30
+    ],
+    [
+      210,
+      -20
+    ],
+    [
+      270,
+      30
+    ],
+    [
+      330,
+      -20
+    ]
+  ],
+  "area": [
+    14124,
+    11074,
+    10042,
+    14124,
+    14254,
+    8700
+  ],
+  "input_sha256": "fdd3606be0516ac790aea35381e0caffcd2da2b11d500f7c0bc9bfad93d0241c"
+}

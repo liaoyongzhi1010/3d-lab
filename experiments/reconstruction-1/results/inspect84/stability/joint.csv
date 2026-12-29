@@ -1,0 +1,7 @@
+﻿scope,metrics,objects,pairs,n_pairs_all_better,n_objects_means_all_better,n_objects_3of3_all_better
+all,rgb_met3r+rgb_lpips,26,78,52,17,13
+all,all_five,26,78,48,16,13
+GSO,rgb_met3r+rgb_lpips,9,27,18,5,4
+GSO,all_five,9,27,14,4,4
+synthetic,rgb_met3r+rgb_lpips,17,51,34,12,9
+synthetic,all_five,17,51,34,12,9

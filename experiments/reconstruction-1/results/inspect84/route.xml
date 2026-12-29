@@ -1,0 +1,10 @@
+<whiteboard type="mermaid">flowchart LR
+I["单张输入图"] --> G["TGS 初始三维高斯"]
+G --> D["六机位深度"]
+D --> C["Depth ControlNet 0.75"]
+C --> Z["Zero123++ 联合生成"]
+I -->|彩色参考| Z
+Z --> V["六张 RGB 视图"]
+V --> M["U²-Net 分割"]
+M --> L["GeoLRM 重建"]
+L --> O["最终 3DGS"]</whiteboard>
