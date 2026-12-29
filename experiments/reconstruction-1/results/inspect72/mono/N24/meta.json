@@ -1,0 +1,9 @@
+{
+ "id": "N24",
+ "model": "microsoft/moge-vitl",
+ "source": "441ff2d9957478f6184cf80c9eef6da5b87a4bb2de84ca44f9faa8677ab721fe",
+ "script": "9ec112e8c9a72fbee0cdf4bf4327252872be0a0b516bf768c4baf5a0e651d798",
+ "device": "cpu",
+ "seconds": 16.94,
+ "sha": "ddba6b0efa73da1d7193c40add3e50e0f9b0a03fecf0a25bf417be196d6be24c"
+}

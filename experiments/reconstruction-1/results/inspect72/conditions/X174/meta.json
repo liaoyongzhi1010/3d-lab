@@ -1,0 +1,58 @@
+{
+ "id": "X174",
+ "reference": "42db9ed054c058ce36c01c4c453fea87689744d479399d9f1fbb8aa67ae12d22",
+ "depth": "542b5c71066c02a0f9ef8d087fa99d2f8288e17b62276540c35fc1aa8a70aa95",
+ "raw": "50160f81e5cbf575600f66f1d0dcffe33da435fc1f828806ed127f264c0666f5",
+ "gs": "ed8f9edae525a4f0b0cd4e265388c6a70009db0171b51bf29c494c7c3400c5a2",
+ "mono": "ec8db3f6f89af711dca4b61231f334c8cead4a6e8a393fcd70dd329948a22cbf",
+ "code": "07d5ef14714549f70d423adf81890d7d37a295202b905d13d1a27410ee01b5ac",
+ "cpu_replay_mae": 2.1158854166666667e-05,
+ "affine": [
+  [
+   1.7431778893043528,
+   -1.9116435998622472
+  ],
+  [
+   1.740084149413227,
+   -1.8403695618351603
+  ]
+ ],
+ "evidence_pixels": 1059,
+ "visible_candidates": 536,
+ "B": "06e208d618a08c32d196e7da67b7775bf86c98d96510dc06250837d9fd2d0f2a",
+ "B_stats": {
+  "factor": 1.0,
+  "count": 536,
+  "max_delta": 0.04358504340052605,
+  "support_drift": 0.0,
+  "changed": 36142,
+  "moved_over_8px": 0
+ },
+ "P": "d9743bae14a976982c5b94257d2ad81e3d633626dd57714726e4716e2ef06c8e",
+ "P_stats": {
+  "factor": 1.0,
+  "count": 536,
+  "max_delta": 0.0633845329284668,
+  "support_drift": 0.0,
+  "changed": 36283,
+  "moved_over_8px": 0
+ },
+ "U": "6b25d4d3d6cc68ab83aeccd4a7641efe5936e8367a5ab4970c13384e11fdb608",
+ "U_stats": {
+  "factor": 1.0,
+  "count": 1032,
+  "max_delta": 0.06487050652503967,
+  "support_drift": 0.0,
+  "changed": 46063,
+  "moved_over_8px": 0
+ },
+ "G": "d4e3dd84d7ba92b533da6ba5dd1cda513503ea74bb9e341d46d80fb37e2caa4b",
+ "G_stats": {
+  "factor": 1.0,
+  "count": 1032,
+  "max_delta": 0.04358504340052605,
+  "support_drift": 0.0,
+  "changed": 45946,
+  "moved_over_8px": 0
+ }
+}

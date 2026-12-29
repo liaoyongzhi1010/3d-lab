@@ -1,0 +1,9 @@
+{
+ "id": "X080",
+ "model": "microsoft/moge-vitl",
+ "source": "fdd3606be0516ac790aea35381e0caffcd2da2b11d500f7c0bc9bfad93d0241c",
+ "script": "9ec112e8c9a72fbee0cdf4bf4327252872be0a0b516bf768c4baf5a0e651d798",
+ "device": "cpu",
+ "seconds": 17.52,
+ "sha": "dc06568657c8cad4f204cee2db86b29b9cf46a0110280b349cb1dd63ebf1b2f3"
+}

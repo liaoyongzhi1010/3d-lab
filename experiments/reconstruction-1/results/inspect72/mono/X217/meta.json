@@ -1,0 +1,9 @@
+{
+ "id": "X217",
+ "model": "microsoft/moge-vitl",
+ "source": "666f49e8e4fc2aacfd3227206426e28cca9ccbbf7008dae5b7ead769846df976",
+ "script": "9ec112e8c9a72fbee0cdf4bf4327252872be0a0b516bf768c4baf5a0e651d798",
+ "device": "cpu",
+ "seconds": 16.5,
+ "sha": "ac218e448b52795eba5e782e7d566122633adf0766519bc1dcd57f885a612371"
+}

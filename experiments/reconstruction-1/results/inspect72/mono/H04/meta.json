@@ -1,0 +1,9 @@
+{
+ "id": "H04",
+ "model": "microsoft/moge-vitl",
+ "source": "d06c63b59aae306bef3da906ac53e6403aeb4990d6e927028ae7a00837f08c49",
+ "script": "9ec112e8c9a72fbee0cdf4bf4327252872be0a0b516bf768c4baf5a0e651d798",
+ "device": "cpu",
+ "seconds": 15.89,
+ "sha": "9755c25133cbc0e06622b4e2099d7a6ca4cce766ee35eb83dda33f6ebf83c458"
+}

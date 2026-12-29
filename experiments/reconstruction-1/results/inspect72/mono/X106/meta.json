@@ -1,0 +1,9 @@
+{
+ "id": "X106",
+ "model": "microsoft/moge-vitl",
+ "source": "0bc9ddf34b57e6beeeda2f0f0ecc6b8a10a5dbf82059620d1367a0825026105d",
+ "script": "9ec112e8c9a72fbee0cdf4bf4327252872be0a0b516bf768c4baf5a0e651d798",
+ "device": "cpu",
+ "seconds": 18.42,
+ "sha": "2f52b081f55fdf0eb3b351ec317b722ba2ddf203c0b62a1935b2ad341f8d566d"
+}

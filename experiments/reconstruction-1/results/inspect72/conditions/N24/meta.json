@@ -1,0 +1,58 @@
+{
+ "id": "N24",
+ "reference": "47354693fea6ca90c9c36d6bd184857fd148ef7c87f106ed50be169772ca67b0",
+ "depth": "f4aa544d3ae86b4f3ff3c1c8af8c6b106f43b9a0ca8b57cf55ec5facbbd3d013",
+ "raw": "9ce8f41099df21247fa77dc3a8d82fb0bc522d124f1456ef143fb2a4acf13306",
+ "gs": "faf75cd9650af9c79ccef725845a7ab96060e1c73ab23dd4e2fbcd0dccf1354d",
+ "mono": "ddba6b0efa73da1d7193c40add3e50e0f9b0a03fecf0a25bf417be196d6be24c",
+ "code": "07d5ef14714549f70d423adf81890d7d37a295202b905d13d1a27410ee01b5ac",
+ "cpu_replay_mae": 1.7903645833333333e-05,
+ "affine": [
+  [
+   0.8715109674881956,
+   0.047412229442492945
+  ],
+  [
+   0.6632375284817794,
+   0.49735785819928496
+  ]
+ ],
+ "evidence_pixels": 18,
+ "visible_candidates": 67,
+ "B": "3ae7235fcaecca8d8e7d5fd528710a2f8956fe30776753defa2604410f0881f7",
+ "B_stats": {
+  "factor": 1.0,
+  "count": 67,
+  "max_delta": 0.04358504340052605,
+  "support_drift": 0.0,
+  "changed": 6565,
+  "moved_over_8px": 0
+ },
+ "P": "6a804caf4b1fa781c04ef8695c45767b6a62d598b41b5e4e41fc3777720cb010",
+ "P_stats": {
+  "factor": 1.0,
+  "count": 67,
+  "max_delta": 0.05519607290625572,
+  "support_drift": 0.0,
+  "changed": 6661,
+  "moved_over_8px": 0
+ },
+ "U": "ff7cd71ccf23e759b6a4285dfc7542196f68f9b8e6a31c8e416e6968e5258871",
+ "U_stats": {
+  "factor": 1.0,
+  "count": 1344,
+  "max_delta": 0.06424500793218613,
+  "support_drift": 0.0,
+  "changed": 51148,
+  "moved_over_8px": 0
+ },
+ "G": "8c7ee4fbf502942045414deb459c0e5857bb074d61f0dd42acba88a9266a481e",
+ "G_stats": {
+  "factor": 1.0,
+  "count": 1344,
+  "max_delta": 0.04358504340052605,
+  "support_drift": 0.0,
+  "changed": 51086,
+  "moved_over_8px": 0
+ }
+}
