@@ -1,0 +1,101 @@
+{
+ "id": "X080",
+ "seed": 2026,
+ "arm": "H",
+ "depth": "123ea6d053cb8d7ac80b8c0fe4fde06f0f0f20df3c5c104eff6d29e065f82889",
+ "reference": "47b45eddfd026bc347de44a62a428dbcb62f0e45cf6c8b7e05a5dd962722049b",
+ "source_rgb": "895da9e1f0b7dca06c9174b0a0e8d2d6c4baa83bd6c455fb21d7e0e504c89fec",
+ "mask": "d6297717f43c3a65852d4fc596ff82193b90335e6804b11960c5347eeaf710d0",
+ "geometry": "9af5b76858c349334c2339be580efb84f035fd3f431feab23e5204496b7d865a",
+ "steps": 36,
+ "strength": 0.75,
+ "rgb": "3e7f8298c4abc8a8fa12164443b7ebe083ee6da8a868a93c9d95c463ae0a14ff",
+ "modified": "0b654c6762ce36d2f36666b4ab4836da82b6ba8723fafd6a2124feb9b6c6508e",
+ "pixels": 56,
+ "regions": [
+  1
+ ],
+ "details": [
+  {
+   "view": 2,
+   "xywh": [
+    112,
+    160,
+    11,
+    31
+   ],
+   "pixels": 173,
+   "core": [
+    18.0,
+    51.0,
+    110.0
+   ],
+   "context": [
+    147.0,
+    99.0,
+    59.0
+   ],
+   "uniform": 0.9922480620155039,
+   "occ": 0.0,
+   "vis": 0.0,
+   "hidden": false,
+   "anchors": [],
+   "opposite": false
+  },
+  {
+   "view": 3,
+   "xywh": [
+    97,
+    174,
+    14,
+    4
+   ],
+   "pixels": 19,
+   "core": [
+    137.0,
+    100.0,
+    72.0
+   ],
+   "context": [
+    19.5,
+    65.0,
+    131.0
+   ],
+   "uniform": 0.83,
+   "occ": 0.5263157894736842,
+   "vis": 0.0,
+   "hidden": true,
+   "anchors": [],
+   "opposite": false
+  },
+  {
+   "view": 3,
+   "xywh": [
+    198,
+    190,
+    17,
+    4
+   ],
+   "pixels": 18,
+   "core": [
+    143.0,
+    106.0,
+    75.5
+   ],
+   "context": [
+    23.0,
+    71.0,
+    114.0
+   ],
+   "uniform": 0.8585858585858586,
+   "occ": 0.0,
+   "vis": 0.0,
+   "hidden": false,
+   "anchors": [],
+   "opposite": false
+  }
+ ],
+ "script": "18e97f5f0ba62f372e16f5a8d1513241d71acf23c22a31a94d235b836146a9b9",
+ "opencv": "4.10.0",
+ "seconds": 0.2807566449046135
+}

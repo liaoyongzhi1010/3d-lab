@@ -1,0 +1,279 @@
+{
+ "id": "H14",
+ "seed": 2026,
+ "arm": "M",
+ "depth": "e920854f9c4bbccf296c9a0edf7f3e31d8c4ef37187dc168360f56fb4201ffb4",
+ "reference": "0ace7caf801035595756ff482e307f512e5b5b3a519ae33bddb38e1ddd955211",
+ "source_rgb": "74430406e3b7c6b404ca7bff2998e6bc829cbc9facca782aef0167c466c93867",
+ "mask": "c3edb0cf0281f097e50f6a54398cbf7b5ffc6cef100b17a87b63e0fbbda50f27",
+ "geometry": "9076c9a327009c4dcfcf25d8d3b48eaee7361d0e6310740c192489340f6fe5c3",
+ "steps": 36,
+ "strength": 0.75,
+ "rgb": "562cf119f8e92bdbba18f820aad472b41173186e74b8d2845681942f367e1b22",
+ "modified": "9ea646a045e3f8b67c106f74040119fd1b0cf9adfbe378341673784d948732a0",
+ "pixels": 231,
+ "regions": [
+  2
+ ],
+ "details": [
+  {
+   "view": 0,
+   "xywh": [
+    186,
+    114,
+    11,
+    15
+   ],
+   "pixels": 129,
+   "core": [
+    9.0,
+    62.0,
+    76.0
+   ],
+   "context": [
+    184.0,
+    157.0,
+    92.0
+   ],
+   "uniform": 0.8939393939393939,
+   "occ": 0.0,
+   "vis": 0.37209302325581395,
+   "hidden": false,
+   "anchors": [
+    0,
+    1,
+    3
+   ],
+   "opposite": false
+  },
+  {
+   "view": 0,
+   "xywh": [
+    158,
+    124,
+    13,
+    15
+   ],
+   "pixels": 158,
+   "core": [
+    38.0,
+    64.0,
+    66.0
+   ],
+   "context": [
+    196.0,
+    173.0,
+    104.0
+   ],
+   "uniform": 1.0,
+   "occ": 0.0,
+   "vis": 0.9050632911392406,
+   "hidden": false,
+   "anchors": [
+    0,
+    1,
+    3
+   ],
+   "opposite": false
+  },
+  {
+   "view": 1,
+   "xywh": [
+    155,
+    93,
+    15,
+    11
+   ],
+   "pixels": 133,
+   "core": [
+    20.0,
+    38.0,
+    36.0
+   ],
+   "context": [
+    178.0,
+    152.0,
+    92.0
+   ],
+   "uniform": 1.0,
+   "occ": 0.5639097744360902,
+   "vis": 0.0,
+   "hidden": true,
+   "anchors": [
+    0,
+    1,
+    3
+   ],
+   "opposite": false
+  },
+  {
+   "view": 1,
+   "xywh": [
+    130,
+    99,
+    10,
+    11
+   ],
+   "pixels": 75,
+   "core": [
+    10.0,
+    49.0,
+    36.0
+   ],
+   "context": [
+    176.0,
+    154.0,
+    94.0
+   ],
+   "uniform": 0.9787234042553191,
+   "occ": 0.0,
+   "vis": 0.6133333333333333,
+   "hidden": false,
+   "anchors": [
+    0,
+    1,
+    3
+   ],
+   "opposite": false
+  },
+  {
+   "view": 1,
+   "xywh": [
+    213,
+    123,
+    12,
+    7
+   ],
+   "pixels": 36,
+   "core": [
+    171.0,
+    147.0,
+    88.0
+   ],
+   "context": [
+    131.0,
+    37.0,
+    19.0
+   ],
+   "uniform": 0.63125,
+   "occ": 0.027777777777777776,
+   "vis": 0.5,
+   "hidden": false,
+   "anchors": [
+    4
+   ],
+   "opposite": false
+  },
+  {
+   "view": 1,
+   "xywh": [
+    161,
+    209,
+    4,
+    18
+   ],
+   "pixels": 49,
+   "core": [
+    111.0,
+    119.0,
+    125.0
+   ],
+   "context": [
+    34.0,
+    52.0,
+    70.0
+   ],
+   "uniform": 1.0,
+   "occ": 0.30612244897959184,
+   "vis": 0.20408163265306123,
+   "hidden": false,
+   "anchors": [],
+   "opposite": false
+  },
+  {
+   "view": 2,
+   "xywh": [
+    124,
+    116,
+    11,
+    15
+   ],
+   "pixels": 136,
+   "core": [
+    19.0,
+    43.0,
+    57.5
+   ],
+   "context": [
+    176.5,
+    151.0,
+    89.0
+   ],
+   "uniform": 0.9642857142857143,
+   "occ": 0.0,
+   "vis": 0.0,
+   "hidden": false,
+   "anchors": [
+    0,
+    1,
+    3
+   ],
+   "opposite": false
+  },
+  {
+   "view": 3,
+   "xywh": [
+    138,
+    127,
+    5,
+    3
+   ],
+   "pixels": 10,
+   "core": [
+    34.0,
+    80.5,
+    68.0
+   ],
+   "context": [
+    156.5,
+    135.0,
+    76.0
+   ],
+   "uniform": 0.61,
+   "occ": 1.0,
+   "vis": 0.0,
+   "hidden": true,
+   "anchors": [],
+   "opposite": false
+  },
+  {
+   "view": 3,
+   "xywh": [
+    80,
+    110,
+    26,
+    13
+   ],
+   "pixels": 204,
+   "core": [
+    229.5,
+    197.0,
+    106.0
+   ],
+   "context": [
+    180.0,
+    101.0,
+    63.0
+   ],
+   "uniform": 0.5619834710743802,
+   "occ": 0.7009803921568627,
+   "vis": 0.0,
+   "hidden": true,
+   "anchors": [],
+   "opposite": false
+  }
+ ],
+ "script": "18e97f5f0ba62f372e16f5a8d1513241d71acf23c22a31a94d235b836146a9b9",
+ "opencv": "4.10.0",
+ "seconds": 0.31605471670627594
+}

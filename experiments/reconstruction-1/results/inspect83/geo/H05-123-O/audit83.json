@@ -1,0 +1,13 @@
+{
+ "id": "H05",
+ "seed": 123,
+ "arm": "O",
+ "tag": "H05-123-O",
+ "upstream": "inspect80",
+ "adapter_script": "cf737815119ba1e5331823b1920a7dc112f8c974f35193930faeeaa56a367385",
+ "segment": "5ffabc8ffceb1ad828aff75addad1ccff9e80a002948b03248f07c5af4a1798f",
+ "meta": "cf1a79016d85d7d335861f07312beead235edd28553a9e0b983dcf6ed23585e5",
+ "source": "7d483285a34fcf9ebf7d8953a21e85fea50ff154d03aa73c0a0cf1fac2551d87",
+ "record": "aa51f11cf033934218f87bd4778615b3c37ef054a9eeef47aaefdde4aa574da1",
+ "scores": "e50e4ecfeb96dedeedbda81a8372bc18f2e9c98813adf38ef62eec35d812425d"
+}

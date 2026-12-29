@@ -1,0 +1,136 @@
+{
+ "id": "N12",
+ "seed": 123,
+ "arm": "H",
+ "depth": "7b4cb5342c5095a610ad473f0394431d5e38d9110960245853058a2845c20f42",
+ "reference": "bc784ef38adb16a1fc62407bf0d124ed3e4e47dedad899b66b25abcdd628689f",
+ "source_rgb": "855908633bccbb11b5b2226de3a461b819b991217d122b2b7f66efecfd24affe",
+ "mask": "47deb1671667ded9ba33cbab65e8141a99e95a8f2610bd2111710970c41e9abb",
+ "geometry": "4da28f8cf4a6a6ee8c4f7a821cfd3c78661bf8d86d3bf8a7b73bb3e7f8921f58",
+ "steps": 36,
+ "strength": 0.75,
+ "rgb": "5c459fe470f90a4dbfef0228a519f731da1c1d7d7b2076b3fe8dad984549bdb8",
+ "modified": "6bc8e2d0c51a2e69d71edcb6511a07213e60f5721a3fddd619cd69c8205bf856",
+ "pixels": 451,
+ "regions": [
+  3
+ ],
+ "details": [
+  {
+   "view": 0,
+   "xywh": [
+    182,
+    129,
+    7,
+    40
+   ],
+   "pixels": 153,
+   "core": [
+    125.0,
+    130.0,
+    119.0
+   ],
+   "context": [
+    47.0,
+    109.0,
+    96.5
+   ],
+   "uniform": 0.7452830188679245,
+   "occ": 0.006535947712418301,
+   "vis": 0.49019607843137253,
+   "hidden": false,
+   "anchors": [
+    0,
+    1
+   ],
+   "opposite": false
+  },
+  {
+   "view": 0,
+   "xywh": [
+    206,
+    137,
+    3,
+    18
+   ],
+   "pixels": 33,
+   "core": [
+    126.0,
+    126.0,
+    119.0
+   ],
+   "context": [
+    40.0,
+    119.0,
+    106.0
+   ],
+   "uniform": 0.8554913294797688,
+   "occ": 0.0,
+   "vis": 0.24242424242424243,
+   "hidden": false,
+   "anchors": [
+    0,
+    1
+   ],
+   "opposite": false
+  },
+  {
+   "view": 0,
+   "xywh": [
+    130,
+    181,
+    6,
+    18
+   ],
+   "pixels": 77,
+   "core": [
+    163.0,
+    119.0,
+    67.0
+   ],
+   "context": [
+    35.0,
+    114.0,
+    88.0
+   ],
+   "uniform": 0.7351351351351352,
+   "occ": 0.0,
+   "vis": 0.0,
+   "hidden": false,
+   "anchors": [
+    0,
+    1
+   ],
+   "opposite": false
+  },
+  {
+   "view": 3,
+   "xywh": [
+    128,
+    114,
+    20,
+    32
+   ],
+   "pixels": 273,
+   "core": [
+    118.0,
+    43.0,
+    18.0
+   ],
+   "context": [
+    81.0,
+    97.0,
+    87.0
+   ],
+   "uniform": 0.5740072202166066,
+   "occ": 0.7326007326007326,
+   "vis": 0.0,
+   "hidden": true,
+   "anchors": [],
+   "opposite": false
+  }
+ ],
+ "script": "18e97f5f0ba62f372e16f5a8d1513241d71acf23c22a31a94d235b836146a9b9",
+ "opencv": "4.10.0",
+ "seconds": 0.2420550435781479
+}

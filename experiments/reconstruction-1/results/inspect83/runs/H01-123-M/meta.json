@@ -1,0 +1,285 @@
+{
+ "id": "H01",
+ "seed": 123,
+ "arm": "M",
+ "depth": "613fe61b355bd49e78c72cd56b59cd7450a9a0a7d54e9907de1ef2e00bac7d53",
+ "reference": "9b1439189f00fa313367e87e9478892f07d61c2bfb87df327c203aba30f0ea0b",
+ "source_rgb": "567824bc35ea82932f290e4ef43a1f4bebba570ed84eef85f361993d8d6e96e8",
+ "mask": "a883eee98e948dbd1473818640ea1b1cdb2e748a063422ec8bada3f9a74392b9",
+ "geometry": "1f979fdd17c764ce5053f2b5d5ca76b088c7fb953c410dad628dfe406b29b4ba",
+ "steps": 36,
+ "strength": 0.75,
+ "rgb": "570908fded6319ac9c01ab617eb7f1f1d903b03054a68683439e735e8f239936",
+ "modified": "68465b7a5296989b0219b4e0479c629be514f55942b2e4909c1264dc1d10b827",
+ "pixels": 617,
+ "regions": [
+  3,
+  4,
+  5
+ ],
+ "details": [
+  {
+   "view": 0,
+   "xywh": [
+    166,
+    122,
+    16,
+    16
+   ],
+   "pixels": 189,
+   "core": [
+    33.0,
+    48.0,
+    49.0
+   ],
+   "context": [
+    190.5,
+    169.0,
+    97.0
+   ],
+   "uniform": 1.0,
+   "occ": 0.0,
+   "vis": 0.6455026455026455,
+   "hidden": false,
+   "anchors": [
+    0,
+    1,
+    8
+   ],
+   "opposite": false
+  },
+  {
+   "view": 0,
+   "xywh": [
+    130,
+    124,
+    14,
+    15
+   ],
+   "pixels": 143,
+   "core": [
+    29.0,
+    58.0,
+    66.0
+   ],
+   "context": [
+    224.0,
+    193.0,
+    121.0
+   ],
+   "uniform": 1.0,
+   "occ": 0.0,
+   "vis": 1.0,
+   "hidden": false,
+   "anchors": [
+    0,
+    1,
+    8
+   ],
+   "opposite": false
+  },
+  {
+   "view": 1,
+   "xywh": [
+    131,
+    102,
+    5,
+    8
+   ],
+   "pixels": 17,
+   "core": [
+    200.0,
+    189.0,
+    107.0
+   ],
+   "context": [
+    150.0,
+    54.0,
+    37.0
+   ],
+   "uniform": 0.6575342465753424,
+   "occ": 0.0,
+   "vis": 0.8235294117647058,
+   "hidden": false,
+   "anchors": [
+    2
+   ],
+   "opposite": false
+  },
+  {
+   "view": 2,
+   "xywh": [
+    168,
+    128,
+    16,
+    15
+   ],
+   "pixels": 156,
+   "core": [
+    37.0,
+    52.0,
+    57.0
+   ],
+   "context": [
+    222.0,
+    180.0,
+    106.5
+   ],
+   "uniform": 1.0,
+   "occ": 1.0,
+   "vis": 0.0,
+   "hidden": true,
+   "anchors": [
+    0,
+    1,
+    8
+   ],
+   "opposite": true
+  },
+  {
+   "view": 3,
+   "xywh": [
+    133,
+    108,
+    16,
+    13
+   ],
+   "pixels": 139,
+   "core": [
+    39.0,
+    53.0,
+    55.0
+   ],
+   "context": [
+    211.0,
+    188.0,
+    104.0
+   ],
+   "uniform": 0.9720670391061452,
+   "occ": 0.9928057553956835,
+   "vis": 0.0,
+   "hidden": true,
+   "anchors": [
+    0,
+    1,
+    8
+   ],
+   "opposite": true
+  },
+  {
+   "view": 3,
+   "xywh": [
+    118,
+    128,
+    13,
+    6
+   ],
+   "pixels": 40,
+   "core": [
+    192.0,
+    62.0,
+    44.0
+   ],
+   "context": [
+    191.0,
+    154.0,
+    92.0
+   ],
+   "uniform": 0.6453900709219859,
+   "occ": 0.2,
+   "vis": 0.0,
+   "hidden": true,
+   "anchors": [
+    6
+   ],
+   "opposite": false
+  },
+  {
+   "view": 4,
+   "xywh": [
+    166,
+    211,
+    18,
+    8
+   ],
+   "pixels": 81,
+   "core": [
+    189.0,
+    66.0,
+    43.0
+   ],
+   "context": [
+    222.0,
+    188.5,
+    99.5
+   ],
+   "uniform": 0.5989010989010989,
+   "occ": 0.12345679012345678,
+   "vis": 0.4074074074074074,
+   "hidden": false,
+   "anchors": [
+    6
+   ],
+   "opposite": false
+  },
+  {
+   "view": 4,
+   "xywh": [
+    131,
+    143,
+    5,
+    6
+   ],
+   "pixels": 15,
+   "core": [
+    99.0,
+    181.0,
+    166.0
+   ],
+   "context": [
+    37.0,
+    140.0,
+    121.0
+   ],
+   "uniform": 0.6071428571428571,
+   "occ": 0.9333333333333333,
+   "vis": 0.0,
+   "hidden": true,
+   "anchors": [],
+   "opposite": false
+  },
+  {
+   "view": 5,
+   "xywh": [
+    168,
+    95,
+    11,
+    11
+   ],
+   "pixels": 92,
+   "core": [
+    63.5,
+    94.0,
+    94.0
+   ],
+   "context": [
+    217.0,
+    190.0,
+    110.0
+   ],
+   "uniform": 1.0,
+   "occ": 0.0,
+   "vis": 1.0,
+   "hidden": false,
+   "anchors": [
+    0,
+    1,
+    8
+   ],
+   "opposite": false
+  }
+ ],
+ "script": "18e97f5f0ba62f372e16f5a8d1513241d71acf23c22a31a94d235b836146a9b9",
+ "opencv": "4.10.0",
+ "seconds": 0.3190404176712036
+}

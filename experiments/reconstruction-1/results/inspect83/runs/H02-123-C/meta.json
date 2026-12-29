@@ -1,0 +1,48 @@
+{
+ "id": "H02",
+ "seed": 123,
+ "reference": "84f5eaa417206bbc71c98c72952f9a1ed678df602b80855a3bf3780133711887",
+ "source_rgb": "291e52982c4b39e41cc443351f986516293f87cb544a54a306876212bdb3f98f",
+ "depth": "75daee3fa8cd0d6d3f61f1dd6bb0c47ee2c1e8e6187f458c7923fdff98239f39",
+ "geometry": "8c1fee07cd91c37362346d527e8250c26eef78d718fac72d9a9dd68b4c2fbb83",
+ "steps": 36,
+ "strength": 0.75,
+ "arm": "C",
+ "rgb": "291e52982c4b39e41cc443351f986516293f87cb544a54a306876212bdb3f98f",
+ "modified": "2aafd77e492dfaddbed85cf1b7d48d552afd510ab2c4f27daa45631b48f7eae0",
+ "votes": [
+  {
+   "region": 2,
+   "view": 3,
+   "matching": 0.4231578947368421,
+   "similar": 251,
+   "local_test": false,
+   "surface_px": 201,
+   "support": false
+  },
+  {
+   "region": 3,
+   "view": 3,
+   "matching": 0.7717948717948718,
+   "similar": 281,
+   "local_test": false,
+   "surface_px": 1204,
+   "support": false
+  },
+  {
+   "region": 5,
+   "view": 4,
+   "matching": 0.9472727272727273,
+   "similar": 0,
+   "local_test": true,
+   "surface_px": 521,
+   "support": true
+  }
+ ],
+ "pixels": 0,
+ "a_rgb": "2a413139e1fd39def4173cca6bedc9eef592d8e3a4fddc0a20689690c8a4803d",
+ "a_mask": "759d6443480c36f1ad8a955d1c486784937f0e35abd2aeabd84fccb0bba32a0c",
+ "s_rgb": "a02a6a2d0e7fb9a29c35c4aefeab05ce17ded340827784219045ffab20a2a9ae",
+ "script": "63480cf2bf86cbfebdcda85f01c77560434c6c61426743d5be5c19158fd7667c",
+ "seconds": 0.017750625032931566
+}

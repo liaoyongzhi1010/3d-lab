@@ -1,0 +1,20 @@
+{
+ "id": "N15",
+ "seed": 123,
+ "reference": "439ea4c08cabc7e319443107a6f7f87c2ec16408fce2a5519f1c99aa3ff12613",
+ "source_rgb": "ae33573ef7538111449dea9cd980ea144af5cdb52c447686665fda9cb4129fa0",
+ "depth": "6f9818ef5d2d670d48355cb3a5b1ab06755b9100ba4cdb1c09b36d9d5892131a",
+ "geometry": "ace965caae633a03e65138e8ce183dc4824ac2e50b87f2d1dd4fff0c0bdb315f",
+ "steps": 36,
+ "strength": 0.75,
+ "arm": "C",
+ "rgb": "ae33573ef7538111449dea9cd980ea144af5cdb52c447686665fda9cb4129fa0",
+ "modified": "2aafd77e492dfaddbed85cf1b7d48d552afd510ab2c4f27daa45631b48f7eae0",
+ "votes": [],
+ "pixels": 0,
+ "a_rgb": "c5069bee50029cc3ad00030a6be1be3e63aa31f18d83939bd1f00b6eaf565045",
+ "a_mask": "f4c30fc398ab3e349a33ffde4e55e0138ef8b051b8df140379f068fcb4570e17",
+ "s_rgb": "ae33573ef7538111449dea9cd980ea144af5cdb52c447686665fda9cb4129fa0",
+ "script": "63480cf2bf86cbfebdcda85f01c77560434c6c61426743d5be5c19158fd7667c",
+ "seconds": 0.016745125001762062
+}

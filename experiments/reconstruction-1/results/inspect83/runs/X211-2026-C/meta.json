@@ -1,0 +1,20 @@
+{
+ "id": "X211",
+ "seed": 2026,
+ "reference": "9d40fa3725d3a45a239b428fe892cac7712823870a3e926411c830fca1255bd1",
+ "source_rgb": "bc70db09add02260abd4506cc15eabe613bd9fefe7f2ac9d36cd00fbd6ab1411",
+ "depth": "021884fb6c91f5661580d9dacc9db8a540704834746a95757833090686bb1e0e",
+ "geometry": "6e03854e1e282a3764617f223f48d8636abe729536942cb84a1f8a7fa27caa49",
+ "steps": 36,
+ "strength": 0.75,
+ "arm": "C",
+ "rgb": "bc70db09add02260abd4506cc15eabe613bd9fefe7f2ac9d36cd00fbd6ab1411",
+ "modified": "2aafd77e492dfaddbed85cf1b7d48d552afd510ab2c4f27daa45631b48f7eae0",
+ "votes": [],
+ "pixels": 0,
+ "a_rgb": "bcf16790ddbc4febb21a08c7c183ada7f336cdf5b9b1f7ee9fa8118196cb641f",
+ "a_mask": "f5e292de9c41e736059e2a692f173b6eda052e39cabfb7154f70737f4498735f",
+ "s_rgb": "bc70db09add02260abd4506cc15eabe613bd9fefe7f2ac9d36cd00fbd6ab1411",
+ "script": "63480cf2bf86cbfebdcda85f01c77560434c6c61426743d5be5c19158fd7667c",
+ "seconds": 0.016998333972878754
+}

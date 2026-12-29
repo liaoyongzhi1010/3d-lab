@@ -1,0 +1,84 @@
+{
+ "id": "H19",
+ "seed": 123,
+ "reference": "70496929283029580b7064da6feee8a26c59aecacbbcf32a88e4edcf56c7b285",
+ "source_rgb": "30b824072c3c9da248ecbc6993b53374f2645ad577b174a6fb08279b435c0fdc",
+ "depth": "7046745303f00e2b5bb5eb3e117ff7359ed4d4a703ac83411c422d13f6b6c062",
+ "geometry": "bf2594d3d3b581754a95e266187dbdf6493577b30e15ce66c4d7aa08e03a3535",
+ "steps": 36,
+ "strength": 0.75,
+ "arm": "C",
+ "rgb": "379d5cd3ec2aeaa884df238dd725fb7b2428167876c6f9b723df65931db8f47d",
+ "modified": "6441bb578b99577a0e2a353b56fe5b4ae28042a0ca120f1fe45133225503ac25",
+ "votes": [
+  {
+   "region": 0,
+   "view": 1,
+   "matching": 0.6578947368421053,
+   "similar": 0,
+   "local_test": true,
+   "surface_px": 300,
+   "support": true
+  },
+  {
+   "region": 2,
+   "view": 2,
+   "matching": 0.7329545454545454,
+   "similar": 0,
+   "local_test": true,
+   "surface_px": 387,
+   "support": true
+  },
+  {
+   "region": 3,
+   "view": 2,
+   "matching": 0.8939393939393939,
+   "similar": 0,
+   "local_test": true,
+   "surface_px": 472,
+   "support": true
+  },
+  {
+   "region": 4,
+   "view": 2,
+   "matching": 0.4624505928853755,
+   "similar": 0,
+   "local_test": false,
+   "surface_px": 234,
+   "support": true
+  },
+  {
+   "region": 5,
+   "view": 3,
+   "matching": 0.15789473684210525,
+   "similar": 0,
+   "local_test": false,
+   "surface_px": 69,
+   "support": true
+  },
+  {
+   "region": 6,
+   "view": 3,
+   "matching": 0.8038194444444444,
+   "similar": 0,
+   "local_test": true,
+   "surface_px": 463,
+   "support": true
+  },
+  {
+   "region": 7,
+   "view": 3,
+   "matching": 1.0,
+   "similar": 0,
+   "local_test": true,
+   "surface_px": 600,
+   "support": true
+  }
+ ],
+ "pixels": 1183,
+ "a_rgb": "f4c84561a78d775d66a64b7da2bb522cfb6a30ef21b6439578d1af87fcdc8de7",
+ "a_mask": "6a0b60786717a08c663798dd64b272d062e62403ea285fca4f15087e8805aa8a",
+ "s_rgb": "379d5cd3ec2aeaa884df238dd725fb7b2428167876c6f9b723df65931db8f47d",
+ "script": "63480cf2bf86cbfebdcda85f01c77560434c6c61426743d5be5c19158fd7667c",
+ "seconds": 0.018307958031073213
+}

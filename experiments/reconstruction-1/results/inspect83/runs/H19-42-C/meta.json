@@ -1,0 +1,111 @@
+{
+ "id": "H19",
+ "seed": 42,
+ "reference": "70496929283029580b7064da6feee8a26c59aecacbbcf32a88e4edcf56c7b285",
+ "source_rgb": "ec72377a85a9a591f2af8d6186ec6711fa3e99dd8f183cfa20d3eb63cabe6451",
+ "depth": "7046745303f00e2b5bb5eb3e117ff7359ed4d4a703ac83411c422d13f6b6c062",
+ "geometry": "bf2594d3d3b581754a95e266187dbdf6493577b30e15ce66c4d7aa08e03a3535",
+ "steps": 36,
+ "strength": 0.75,
+ "arm": "C",
+ "rgb": "ec72377a85a9a591f2af8d6186ec6711fa3e99dd8f183cfa20d3eb63cabe6451",
+ "modified": "2aafd77e492dfaddbed85cf1b7d48d552afd510ab2c4f27daa45631b48f7eae0",
+ "votes": [
+  {
+   "region": 0,
+   "view": 1,
+   "matching": 0.10695187165775401,
+   "similar": 3,
+   "local_test": false,
+   "surface_px": 20,
+   "support": false
+  },
+  {
+   "region": 1,
+   "view": 1,
+   "matching": 0.43137254901960786,
+   "similar": 71,
+   "local_test": false,
+   "surface_px": 176,
+   "support": false
+  },
+  {
+   "region": 2,
+   "view": 2,
+   "matching": 0.5810276679841897,
+   "similar": 22,
+   "local_test": false,
+   "surface_px": 294,
+   "support": false
+  },
+  {
+   "region": 3,
+   "view": 2,
+   "matching": 0.3764705882352941,
+   "similar": 13,
+   "local_test": false,
+   "surface_px": 96,
+   "support": false
+  },
+  {
+   "region": 4,
+   "view": 2,
+   "matching": 0.1425,
+   "similar": 0,
+   "local_test": false,
+   "surface_px": 57,
+   "support": false
+  },
+  {
+   "region": 5,
+   "view": 2,
+   "matching": 0.5962732919254659,
+   "similar": 81,
+   "local_test": false,
+   "surface_px": 288,
+   "support": false
+  },
+  {
+   "region": 6,
+   "view": 3,
+   "matching": 0.19130434782608696,
+   "similar": 43,
+   "local_test": false,
+   "surface_px": 88,
+   "support": false
+  },
+  {
+   "region": 7,
+   "view": 3,
+   "matching": 0.65,
+   "similar": 42,
+   "local_test": false,
+   "surface_px": 247,
+   "support": false
+  },
+  {
+   "region": 8,
+   "view": 3,
+   "matching": 0.79,
+   "similar": 71,
+   "local_test": false,
+   "surface_px": 474,
+   "support": false
+  },
+  {
+   "region": 9,
+   "view": 3,
+   "matching": 0.2898550724637681,
+   "similar": 136,
+   "local_test": false,
+   "surface_px": 160,
+   "support": false
+  }
+ ],
+ "pixels": 0,
+ "a_rgb": "ea862e6921d18763c910b49b8a9b679c3019f4974260d842e5af21f9e250f4c0",
+ "a_mask": "4d23f18c2724369127613f214d22f4a574c4c452b53dfc3d9e5845f7703b8ea9",
+ "s_rgb": "a865b9c0c6173516eb9fe057a45f795154945dd3a312addcfb958650fcc427c3",
+ "script": "63480cf2bf86cbfebdcda85f01c77560434c6c61426743d5be5c19158fd7667c",
+ "seconds": 0.019027459027711302
+}

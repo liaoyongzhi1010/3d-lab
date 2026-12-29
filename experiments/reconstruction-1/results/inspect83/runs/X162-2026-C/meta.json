@@ -1,0 +1,30 @@
+{
+ "id": "X162",
+ "seed": 2026,
+ "reference": "96a56a3a566d6657293b559ed4ed7794572d4014a35be29fe6adfea3eb538a62",
+ "source_rgb": "4d4f106332aabc029df6d71fc08e0b5e7afd8ab02a70e86dc206343475410263",
+ "depth": "a82776370996216c03321751e9f51597106f582c9cd7fae717d5cdb63b03707e",
+ "geometry": "8587941c359eeb0dd42ae2e2e9fd43eaf1e918948d5e227dbcc8d040ef5585be",
+ "steps": 36,
+ "strength": 0.75,
+ "arm": "C",
+ "rgb": "4d4f106332aabc029df6d71fc08e0b5e7afd8ab02a70e86dc206343475410263",
+ "modified": "2aafd77e492dfaddbed85cf1b7d48d552afd510ab2c4f27daa45631b48f7eae0",
+ "votes": [
+  {
+   "region": 3,
+   "view": 3,
+   "matching": 0.1388888888888889,
+   "similar": 19,
+   "local_test": false,
+   "surface_px": 25,
+   "support": false
+  }
+ ],
+ "pixels": 0,
+ "a_rgb": "2b9ffc6116dfdff3796cb15c236aefa604bcc85c1e78abff16ae468aa6dcfc8a",
+ "a_mask": "16601727f6feef556faadd8c6bfc32517800a3958149214f2165f484697dee90",
+ "s_rgb": "5473e7120d9fd541eb7b36a6e07252c8adbb9ebe2093b2a9470e135c08414da3",
+ "script": "63480cf2bf86cbfebdcda85f01c77560434c6c61426743d5be5c19158fd7667c",
+ "seconds": 0.015466707991436124
+}

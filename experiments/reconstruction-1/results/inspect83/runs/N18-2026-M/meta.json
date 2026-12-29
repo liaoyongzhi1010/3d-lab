@@ -1,0 +1,133 @@
+{
+ "id": "N18",
+ "seed": 2026,
+ "arm": "M",
+ "depth": "375015d47d3c45d3a0ef527b24110a5b76b7b0500aad228d2aac0b303f3320ef",
+ "reference": "c63229fb43043a73bab7763699cb238adcdfaa3c90c94b6507d1cb9c7163771b",
+ "source_rgb": "240f1da8b82f77aea1ca57e244f65ede864a2536f7de6eefd03f8f3710ff8b39",
+ "mask": "38797d4cbfd32ea4b03b31947ce9f6f721a54a66d1d2df0fad037a4ab6e18328",
+ "geometry": "45574239203bf2f3456c9732d59f612ae58dfbbac0f5b24bec1cacb03d63e32f",
+ "steps": 36,
+ "strength": 0.75,
+ "rgb": "240f1da8b82f77aea1ca57e244f65ede864a2536f7de6eefd03f8f3710ff8b39",
+ "modified": "6979f3c450e033ff4f05a1e5c21fd6c5f842729847e0ed34f6687ca15a35177f",
+ "pixels": 0,
+ "regions": [],
+ "details": [
+  {
+   "view": 0,
+   "xywh": [
+    70,
+    193,
+    19,
+    40
+   ],
+   "pixels": 308,
+   "core": [
+    37.0,
+    54.0,
+    69.0
+   ],
+   "context": [
+    163.0,
+    113.0,
+    56.0
+   ],
+   "uniform": 0.9177215189873418,
+   "occ": 0.0,
+   "vis": 0.814935064935065,
+   "hidden": false,
+   "anchors": [
+    0,
+    2
+   ],
+   "opposite": false
+  },
+  {
+   "view": 1,
+   "xywh": [
+    234,
+    169,
+    12,
+    39
+   ],
+   "pixels": 330,
+   "core": [
+    125.0,
+    120.0,
+    117.0
+   ],
+   "context": [
+    41.0,
+    53.0,
+    66.0
+   ],
+   "uniform": 0.853125,
+   "occ": 0.35454545454545455,
+   "vis": 0.0,
+   "hidden": true,
+   "anchors": [],
+   "opposite": false
+  },
+  {
+   "view": 5,
+   "xywh": [
+    199,
+    144,
+    16,
+    16
+   ],
+   "pixels": 139,
+   "core": [
+    51.0,
+    66.0,
+    81.0
+   ],
+   "context": [
+    143.0,
+    99.0,
+    54.0
+   ],
+   "uniform": 0.6752577319587629,
+   "occ": 0.0,
+   "vis": 0.39568345323741005,
+   "hidden": false,
+   "anchors": [
+    0,
+    2
+   ],
+   "opposite": false
+  },
+  {
+   "view": 5,
+   "xywh": [
+    119,
+    216,
+    2,
+    18
+   ],
+   "pixels": 20,
+   "core": [
+    116.5,
+    119.5,
+    115.5
+   ],
+   "context": [
+    47.0,
+    61.0,
+    81.0
+   ],
+   "uniform": 0.961038961038961,
+   "occ": 0.0,
+   "vis": 0.9,
+   "hidden": false,
+   "anchors": [
+    3
+   ],
+   "opposite": false
+  }
+ ],
+ "script": "18e97f5f0ba62f372e16f5a8d1513241d71acf23c22a31a94d235b836146a9b9",
+ "opencv": "4.10.0",
+ "seconds": 0.39651939272880554
+}

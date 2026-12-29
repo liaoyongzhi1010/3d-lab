@@ -1,0 +1,48 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第三章 · 参考外观引导对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f5f7;color:#132e47;font:16px/1.5 -apple-system,BlinkMacSystemFont,'PingFang SC',Arial,sans-serif}
+header,main{max-width:1700px;margin:auto;padding:16px 3vw}header{padding-bottom:0}
+h1{font-size:clamp(22px,3vw,32px);margin:0}p{margin:5px 0;color:#435c71}nav,.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px}
+button,select,a{font:inherit;border:1px solid #bdcfda;background:white;color:#164f68;border-radius:8px;padding:6px 12px;text-decoration:none;cursor:pointer;min-height:38px;max-width:100%}
+button:hover,a:hover,button[aria-pressed=true]{color:white;background:#00675e;border-color:#00675e}
+#wrap{background:white;border:1px solid #d8e3e9;border-radius:10px;overflow:auto}
+img{display:block;width:100%;height:auto;cursor:zoom-in}#wrap.large img{width:auto;max-width:none;cursor:zoom-out}
+#where{font-variant-numeric:tabular-nums;color:#45647a;margin-right:4px}
+#status{font-size:14px}#tag{color:#00675e;font-weight:650}a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #df8516}
+@media(max-width:560px){header,main{padding:10px}button,select,a{padding:6px 10px;font-size:15px}p{font-size:14px}.tools,nav{gap:6px}#case{width:100%}}
+</style>
+<header><h1>第三章 · 参考外观引导对照</h1>
+<p id="summary"></p>
+<nav aria-label="选择案例"><select id="case" aria-label="物体与种子"></select>
+<button id="prev">← 上一组</button><button id="next">下一组 →</button><span id="where"></span>
+<button id="zoom" aria-pressed="false">原尺寸</button><a id="original" target="_blank" rel="noopener">打开原图</a></nav>
+<div class="tools"><span id="tag"></span><span id="status"></span></div></header>
+<main><div id="wrap"><img id="sheet" alt=""></div><p>点击图像切换原尺寸。左右方向键可切换案例。原始六视图按 V1 至 V6 排列，红框只标示观察位置。</p>
+<noscript>请启用 JavaScript 或直接打开 plates 文件夹查看所有原图。</noscript></main>
+<script>
+const data=[{"key": "H05-123", "name": "举手玩偶", "file": "probe.png", "probe": true, "arms": ["F", "E", "D", "B", "O", "GT"]}, {"key": "H05-123", "name": "举手玩偶", "file": "plates/H05-123.png", "probe": false, "arms": ["A", "F", "B", "O", "GT"]}, {"key": "H01-42", "name": "正面挥手", "file": "plates/H01-42.png", "probe": false, "arms": ["A", "F", "B", "O", "GT"]}, {"key": "H19-42", "name": "反向举臂玩偶", "file": "plates/H19-42.png", "probe": false, "arms": ["A", "F", "B", "O", "GT"]}],get=id=>document.getElementById(id),menu=get('case'),pic=get('sheet'),wrap=get('wrap');
+const regular=data.filter(x=>!x.probe);
+get('summary').textContent=[regular.length+' 组六视图',regular.filter(x=>x.arms.includes('B')&&x.arms.includes('O')).length+' 组含完整 B 与 O 对照',data.length>regular.length?'另有玩偶诊断图':''].filter(Boolean).join('　·　');
+data.forEach((d,i)=>menu.add(new Option(d.name+'　'+d.key+(d.probe?'　局部诊断':''),String(i))));
+function render(n){
+ let i=(n+data.length)%data.length, row=data[i];menu.selectedIndex=i;
+ get('where').textContent=(i+1)+' / '+data.length;
+ get('tag').textContent=row.probe?'局部诊断':'完整六视图';
+ get('status').textContent=row.arms.join('  ·  ');
+ get('original').href=row.file; pic.src=row.file;pic.alt=menu.options[i].text;
+ wrap.scrollLeft=0;wrap.scrollTop=0;
+}
+function zoom(e){
+ const rect=pic.getBoundingClientRect(),target=e.target===pic?(e.clientX-rect.left)/rect.width:0.5;
+ const on=wrap.classList.toggle('large');
+ get('zoom').textContent=on?'适应宽度':'原尺寸'; get('zoom').setAttribute('aria-pressed',String(on));
+ wrap.scrollLeft=on?pic.clientWidth*target-wrap.clientWidth/2:0;
+}
+menu.onchange=()=>render(menu.selectedIndex);
+get('prev').onclick=()=>render(menu.selectedIndex-1);get('next').onclick=()=>render(menu.selectedIndex+1);
+get('zoom').onclick=pic.onclick=zoom;
+window.addEventListener('keydown',e=>{if(e.target===menu||e.altKey||e.ctrlKey||e.metaKey)return;if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();render(menu.selectedIndex+(e.key==='ArrowRight'?1:-1))}});
+render(0);
+</script></html>

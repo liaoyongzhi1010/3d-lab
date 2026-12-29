@@ -1,0 +1,73 @@
+{
+ "id": "N15",
+ "seed": 42,
+ "arm": "H",
+ "depth": "6f9818ef5d2d670d48355cb3a5b1ab06755b9100ba4cdb1c09b36d9d5892131a",
+ "reference": "439ea4c08cabc7e319443107a6f7f87c2ec16408fce2a5519f1c99aa3ff12613",
+ "source_rgb": "b652298ce84eb7155b19eb665f8af804bc982e3fedd180600f176e35ed5e2e0b",
+ "mask": "bbad9860d41659eeee89c2fdbf38b303d03bfa37d5ef6235346783a341e2c38b",
+ "geometry": "ace965caae633a03e65138e8ce183dc4824ac2e50b87f2d1dd4fff0c0bdb315f",
+ "steps": 36,
+ "strength": 0.75,
+ "rgb": "b652298ce84eb7155b19eb665f8af804bc982e3fedd180600f176e35ed5e2e0b",
+ "modified": "6979f3c450e033ff4f05a1e5c21fd6c5f842729847e0ed34f6687ca15a35177f",
+ "pixels": 0,
+ "regions": [],
+ "details": [
+  {
+   "view": 2,
+   "xywh": [
+    163,
+    116,
+    2,
+    29
+   ],
+   "pixels": 55,
+   "core": [
+    135.0,
+    130.0,
+    130.0
+   ],
+   "context": [
+    86.0,
+    84.0,
+    83.0
+   ],
+   "uniform": 0.9477611940298507,
+   "occ": 0.0,
+   "vis": 0.0,
+   "hidden": false,
+   "anchors": [],
+   "opposite": false
+  },
+  {
+   "view": 2,
+   "xywh": [
+    167,
+    196,
+    14,
+    8
+   ],
+   "pixels": 87,
+   "core": [
+    149.0,
+    150.0,
+    154.0
+   ],
+   "context": [
+    118.0,
+    96.0,
+    93.0
+   ],
+   "uniform": 0.6535947712418301,
+   "occ": 0.0,
+   "vis": 0.0,
+   "hidden": false,
+   "anchors": [],
+   "opposite": false
+  }
+ ],
+ "script": "18e97f5f0ba62f372e16f5a8d1513241d71acf23c22a31a94d235b836146a9b9",
+ "opencv": "4.10.0",
+ "seconds": 0.20614446699619293
+}

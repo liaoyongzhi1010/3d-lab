@@ -1,0 +1,13 @@
+{
+ "id": "H01",
+ "seed": 42,
+ "arm": "O",
+ "tag": "H01-42-O",
+ "upstream": "inspect80",
+ "adapter_script": "cf737815119ba1e5331823b1920a7dc112f8c974f35193930faeeaa56a367385",
+ "segment": "5ffabc8ffceb1ad828aff75addad1ccff9e80a002948b03248f07c5af4a1798f",
+ "meta": "083371bd8c40ffb2a2773a1318ca9e32c0703340ddbdc352d1c2e1d094f575b4",
+ "source": "45b291e60dde87275b083bf012731a1cad8126544af024a415ecc774b3c5e075",
+ "record": "1b3e0a24f32cd7bf0b54d4f741fecbec902b8ddaf3b30e9c3b58d51aae9737a5",
+ "scores": "67fee7c9527114b669a13cc35682b3ae4780ac5e26bdc2eaf02c9ec4791dcd1d"
+}
