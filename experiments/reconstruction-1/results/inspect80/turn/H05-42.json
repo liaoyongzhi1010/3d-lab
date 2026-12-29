@@ -1,0 +1,27 @@
+{
+  "tag": "H05-42",
+  "steps": 72,
+  "elevation": 10.0,
+  "reference": "N1",
+  "rgb_range": 255,
+  "quality": {
+    "fs": {
+      "ply": "ff6bc0f4334f4fc09fb6baf821bc338c486a9b61cc50048f57ec7c7bf6401e89",
+      "mae": 0.00021484375,
+      "foreground_mae": 0.0010151479102228566,
+      "rmse": 0.014877975892797603
+    },
+    "geo": {
+      "ply": "e9755fe119e47a8bdad3e15b506de73c98f361c99083a026d60995e4d1c3bc4e",
+      "mae": 0.0010904947916666667,
+      "foreground_mae": 0.00639081249165379,
+      "rmse": 0.03312106894913468
+    },
+    "splat": {
+      "ply": "d5766ef0565054de9bfdf5ccfb7d0bf0dcd8bb11d098ecb727fe94568af53705",
+      "mae": 0.00138671875,
+      "foreground_mae": 0.007952508960573477,
+      "rmse": 0.037238672774415574
+    }
+  }
+}

@@ -1,0 +1,626 @@
+[
+ {
+  "method": "fs",
+  "key": "H14-2026",
+  "n": 669908,
+  "path": "inspect77/fields/H14-2026/F.ply",
+  "bytes": 61632114,
+  "sha": "d0b05d8210db57dc44cccccd7bc3777d26798cc902d4843f7f5a1b6a39a84c1c"
+ },
+ {
+  "method": "fs",
+  "key": "X174-2718",
+  "n": 928995,
+  "path": "inspect77/fields/X174-2718/F.ply",
+  "bytes": 85468118,
+  "sha": "33a082bce6d112fdb28d35d512556eee41ee37598c6497d6984c554827b63474"
+ },
+ {
+  "method": "fs",
+  "key": "N04-42",
+  "n": 800302,
+  "path": "inspect77/fields/N04-42/F.ply",
+  "bytes": 73628362,
+  "sha": "a995b0ecb1db0f6b4e6dec51c7fba95cce8bb9ef914d483e3c66a7a6e9cb1c2d"
+ },
+ {
+  "method": "fs",
+  "key": "H04-42",
+  "n": 686991,
+  "path": "inspect77/fields/H04-42/F.ply",
+  "bytes": 63203750,
+  "sha": "fbedf2ebc81960c54a98cbd4ba4a03ad8f150c9b9ef1341e093017d5109b03d2"
+ },
+ {
+  "method": "fs",
+  "key": "X211-42",
+  "n": 266719,
+  "path": "inspect77/fields/X211-42/F.ply",
+  "bytes": 24538726,
+  "sha": "d03ffb09521926a572b8d3b195d2d8f3c2082aa932fc69557c8ec69efdb22205"
+ },
+ {
+  "method": "fs",
+  "key": "X082-42",
+  "n": 802970,
+  "path": "inspect77/fields/X082-42/F.ply",
+  "bytes": 73873818,
+  "sha": "d806d926fc3067b527b0fcf62fd41c02e7e936f0807e74094951c677de5b43a9"
+ },
+ {
+  "method": "fs",
+  "key": "N24-42",
+  "n": 330892,
+  "path": "inspect77/fields/N24-42/F.ply",
+  "bytes": 30442642,
+  "sha": "078c1326c994c92e3387e8011399d369f7153abb5d0bcf2e8e9b345120938b6b"
+ },
+ {
+  "method": "fs",
+  "key": "H05-42",
+  "n": 736515,
+  "path": "inspect77/fields/H05-42/F.ply",
+  "bytes": 67759958,
+  "sha": "ff6bc0f4334f4fc09fb6baf821bc338c486a9b61cc50048f57ec7c7bf6401e89"
+ },
+ {
+  "method": "fs",
+  "key": "X214-42",
+  "n": 542194,
+  "path": "inspect77/fields/X214-42/F.ply",
+  "bytes": 49882426,
+  "sha": "8577894a8730edb66e7a4e05b7df56ed3356a16dc21c4e1ab4ab13ddba3c3257"
+ },
+ {
+  "method": "fs",
+  "key": "X162-42",
+  "n": 257857,
+  "path": "inspect77/fields/X162-42/F.ply",
+  "bytes": 23723422,
+  "sha": "14a31bf766c25cde5f96b1996682a7ab5b2bfe877310abf4e1a1819f87d7c435"
+ },
+ {
+  "method": "fs",
+  "key": "H19-42",
+  "n": 824277,
+  "path": "inspect77/fields/H19-42/F.ply",
+  "bytes": 75834062,
+  "sha": "ba2601e6d096390bdc481ec324449a62b0c74001f21e7796e0c7876c47fef225"
+ },
+ {
+  "method": "fs",
+  "key": "H01-42",
+  "n": 740575,
+  "path": "inspect77/fields/H01-42/F.ply",
+  "bytes": 68133478,
+  "sha": "2423476d727c6e99cd3eb31c9544972b418f648c7015e6b7f8305cb89b4f0b3e"
+ },
+ {
+  "method": "fs",
+  "key": "H14-42",
+  "n": 674312,
+  "path": "inspect77/fields/H14-42/F.ply",
+  "bytes": 62037282,
+  "sha": "831b08b85fafa38e757dff6e45437b17087e0880293fc8e81963d37b580be1f0"
+ },
+ {
+  "method": "fs",
+  "key": "N10-42",
+  "n": 549557,
+  "path": "inspect77/fields/N10-42/F.ply",
+  "bytes": 50559822,
+  "sha": "cefbd1b6c928752a585f7af4db4f3c7a847ce30867ce9abaa591671a5f966dc3"
+ },
+ {
+  "method": "fs",
+  "key": "X106-42",
+  "n": 689980,
+  "path": "inspect77/fields/X106-42/F.ply",
+  "bytes": 63478738,
+  "sha": "47b233c92fc9b9ab2cfdc9ab9b3c82409e3629f625e9a2fa712e2000c0b999b5"
+ },
+ {
+  "method": "fs",
+  "key": "X212-42",
+  "n": 362190,
+  "path": "inspect77/fields/X212-42/F.ply",
+  "bytes": 33322058,
+  "sha": "2de946de56d0083a433abe018f0de73bb2f13ba260f0faad40781a7fc3f541bc"
+ },
+ {
+  "method": "fs",
+  "key": "N18-42",
+  "n": 838845,
+  "path": "inspect77/fields/N18-42/F.ply",
+  "bytes": 77174318,
+  "sha": "ce43b9d860c0c4886a1d67677c9e1b8aaf9fb96df80c654080215ed454fe1b83"
+ },
+ {
+  "method": "fs",
+  "key": "X217-42",
+  "n": 182094,
+  "path": "inspect77/fields/X217-42/F.ply",
+  "bytes": 16753226,
+  "sha": "99dd10128522374b2c89d71bf3d205f413b482000952ec6725cacff146c65bf2"
+ },
+ {
+  "method": "fs",
+  "key": "N15-42",
+  "n": 259723,
+  "path": "inspect77/fields/N15-42/F.ply",
+  "bytes": 23895094,
+  "sha": "0300459478e9c6507f49822d2d9d4604b49feee09cc6a8e60cc21193fdb4fd69"
+ },
+ {
+  "method": "fs",
+  "key": "X080-42",
+  "n": 814037,
+  "path": "inspect77/fields/X080-42/F.ply",
+  "bytes": 74891982,
+  "sha": "a0e249415531e0d1f2b56d0a72d17085d6755b6395487658fb742163f0e90132"
+ },
+ {
+  "method": "fs",
+  "key": "X206-42",
+  "n": 654962,
+  "path": "inspect77/fields/X206-42/F.ply",
+  "bytes": 60257082,
+  "sha": "8f74b003a60f9898d682648f5b090851a961ff9b3c95dd3766866aa477a5712a"
+ },
+ {
+  "method": "fs",
+  "key": "H13-42",
+  "n": 711437,
+  "path": "inspect77/fields/H13-42/F.ply",
+  "bytes": 65452782,
+  "sha": "5d05248826d4f8ae35d70c8ce946c3cd9c57d0a4c76b1d670bb0391315ce6e48"
+ },
+ {
+  "method": "fs",
+  "key": "H15-42",
+  "n": 797102,
+  "path": "inspect77/fields/H15-42/F.ply",
+  "bytes": 73333962,
+  "sha": "3a41298275f1c31c0b03428e6c6b91c1a6dc1b9ae1c7536c5a29395b62c80062"
+ },
+ {
+  "method": "fs",
+  "key": "X210-42",
+  "n": 476140,
+  "path": "inspect77/fields/X210-42/F.ply",
+  "bytes": 43805458,
+  "sha": "fcfbd321b6d70f221b5f62a52f0f9a84e7dcccc42dc6b5af45b55b5a6c11c2dc"
+ },
+ {
+  "method": "fs",
+  "key": "X216-42",
+  "n": 83524,
+  "path": "inspect77/fields/X216-42/F.ply",
+  "bytes": 7684785,
+  "sha": "637558b948eab7df965acb25ebc275d2e3c12887a0fe05c6a8772942f91fe6d7"
+ },
+ {
+  "method": "fs",
+  "key": "N12-42",
+  "n": 772333,
+  "path": "inspect77/fields/N12-42/F.ply",
+  "bytes": 71055214,
+  "sha": "4f28b83c02be2c7e7c1567def3b09af6210cd1b0c740e40139ae1848ff69b971"
+ },
+ {
+  "method": "fs",
+  "key": "H02-42",
+  "n": 710399,
+  "path": "inspect77/fields/H02-42/F.ply",
+  "bytes": 65357286,
+  "sha": "94503af9918071300f6d4f39ffff2dc6e67d14c6d8add088688db78a2c568457"
+ },
+ {
+  "method": "fs",
+  "key": "X082-123",
+  "n": 787995,
+  "path": "inspect77/fields/X082-123/F.ply",
+  "bytes": 72496118,
+  "sha": "76318f6a24a25a463ce98936bfbfa1964e13c73f7826dc3ef69d3d06d8040ac9"
+ },
+ {
+  "method": "fs",
+  "key": "N24-123",
+  "n": 405952,
+  "path": "inspect77/fields/N24-123/F.ply",
+  "bytes": 37348162,
+  "sha": "1c522581bf11e88991709d2b0deda2de57b1b30802417bdf82f5fe6198ae8364"
+ },
+ {
+  "method": "fs",
+  "key": "H05-123",
+  "n": 689708,
+  "path": "inspect77/fields/H05-123/F.ply",
+  "bytes": 63453714,
+  "sha": "ea6cd94f7b9eadc8167e8e5d174b3addab9e2c044f186bddc804afe16310a034"
+ },
+ {
+  "method": "fs",
+  "key": "X214-123",
+  "n": 540574,
+  "path": "inspect77/fields/X214-123/F.ply",
+  "bytes": 49733386,
+  "sha": "13b8bb1e174d277deed4cebe5a9174b58321c5e4781883919a1c2d9e4e4cd636"
+ },
+ {
+  "method": "fs",
+  "key": "X162-123",
+  "n": 379259,
+  "path": "inspect77/fields/X162-123/F.ply",
+  "bytes": 34892406,
+  "sha": "019b619a1aa30da747350ec4f7285221951e173542c5c0c9992fdcb8e9af3ace"
+ },
+ {
+  "method": "fs",
+  "key": "H19-123",
+  "n": 799475,
+  "path": "inspect77/fields/H19-123/F.ply",
+  "bytes": 73552278,
+  "sha": "e44fe1d832f7ee014f18a733d0f25a5ae7fbc8246f226f00adb9dc45b94c5668"
+ },
+ {
+  "method": "fs",
+  "key": "H01-123",
+  "n": 799281,
+  "path": "inspect77/fields/H01-123/F.ply",
+  "bytes": 73534430,
+  "sha": "2f1054b7173d3eb385f36241187ca7411cf1a2d580274eb7e3059fb83317355b"
+ },
+ {
+  "method": "fs",
+  "key": "H14-123",
+  "n": 708543,
+  "path": "inspect77/fields/H14-123/F.ply",
+  "bytes": 65186534,
+  "sha": "7c4cdbcf38774cbf230761c3df7d64e657141ac1e2e0deafee4160ecfc8dd15f"
+ },
+ {
+  "method": "fs",
+  "key": "N10-123",
+  "n": 521239,
+  "path": "inspect77/fields/N10-123/F.ply",
+  "bytes": 47954566,
+  "sha": "f21788d56f95174c7df8408d2729e0a22cfec67e9b767b44bb830ce3c76248fc"
+ },
+ {
+  "method": "fs",
+  "key": "X106-123",
+  "n": 736492,
+  "path": "inspect77/fields/X106-123/F.ply",
+  "bytes": 67757842,
+  "sha": "3aec02d5a2571332bb774bcdb2df2eaee93e3b4d52848e974d34ccf9d9ffabaa"
+ },
+ {
+  "method": "fs",
+  "key": "X212-123",
+  "n": 313601,
+  "path": "inspect77/fields/X212-123/F.ply",
+  "bytes": 28851870,
+  "sha": "1885de87ae8d112a11a0746ada36b688aa411640e9d4539a0633753d844ea6b6"
+ },
+ {
+  "method": "fs",
+  "key": "N18-123",
+  "n": 862103,
+  "path": "inspect77/fields/N18-123/F.ply",
+  "bytes": 79314054,
+  "sha": "7831879bf52b14b3ddda408ea68041b94f83a92f918ca72e9f42bd464469d8d8"
+ },
+ {
+  "method": "fs",
+  "key": "X217-123",
+  "n": 209915,
+  "path": "inspect77/fields/X217-123/F.ply",
+  "bytes": 19312758,
+  "sha": "738638592ec68c1468df43af2fff710f1aea09607498c4810360e8a6c7d592d0"
+ },
+ {
+  "method": "fs",
+  "key": "X174-123",
+  "n": 711456,
+  "path": "inspect77/fields/X174-123/F.ply",
+  "bytes": 65454530,
+  "sha": "a0c4e01d07edd87de7f710319d969c7ab62fb9ad6e8fb8ccc3e7d9c4eabd7863"
+ },
+ {
+  "method": "fs",
+  "key": "N04-123",
+  "n": 817465,
+  "path": "inspect77/fields/N04-123/F.ply",
+  "bytes": 75207358,
+  "sha": "3b74e5b720147f3c85729044e33fef9d4505dfb3c4e808657c67611b5a32e783"
+ },
+ {
+  "method": "fs",
+  "key": "N15-123",
+  "n": 390124,
+  "path": "inspect77/fields/N15-123/F.ply",
+  "bytes": 35891986,
+  "sha": "8f6060da2b919553d953fac17c432203be3261c04c089428f833cf0711f07e3a"
+ },
+ {
+  "method": "fs",
+  "key": "X080-123",
+  "n": 812297,
+  "path": "inspect77/fields/X080-123/F.ply",
+  "bytes": 74731902,
+  "sha": "6a8d693b9fc4f793de2151e5a686161055ab73b0e579818d6a0819fc9d94132e"
+ },
+ {
+  "method": "fs",
+  "key": "X206-123",
+  "n": 646557,
+  "path": "inspect77/fields/X206-123/F.ply",
+  "bytes": 59483822,
+  "sha": "a8b4c51511c37c4fecce5e4bb7273024f650fb0c13203d80ad203b32e8af3352"
+ },
+ {
+  "method": "fs",
+  "key": "H13-123",
+  "n": 710883,
+  "path": "inspect77/fields/H13-123/F.ply",
+  "bytes": 65401814,
+  "sha": "2f4372a7c960aa31eee66a767228c7b2e2c0cbaacd86f6e6ed7a1030b7be40ec"
+ },
+ {
+  "method": "fs",
+  "key": "H15-123",
+  "n": 801885,
+  "path": "inspect77/fields/H15-123/F.ply",
+  "bytes": 73773998,
+  "sha": "ea25cac0e0039fff240da6ed1f133db8f84dbab182a18c7b25db61c669ec0c42"
+ },
+ {
+  "method": "fs",
+  "key": "X210-123",
+  "n": 412399,
+  "path": "inspect77/fields/X210-123/F.ply",
+  "bytes": 37941286,
+  "sha": "a78a4819569e4b1922c6be335ffcc899a9e9c215ea63397890c88829e6a45571"
+ },
+ {
+  "method": "fs",
+  "key": "X211-123",
+  "n": 407738,
+  "path": "inspect77/fields/X211-123/F.ply",
+  "bytes": 37512474,
+  "sha": "4e99f422555e3e9b6a91f13d89f9cb79db4716434d422fc217842c68e6c59580"
+ },
+ {
+  "method": "fs",
+  "key": "X216-123",
+  "n": 80097,
+  "path": "inspect77/fields/X216-123/F.ply",
+  "bytes": 7369501,
+  "sha": "fffbbbbb6e73df4005990a5b4cd1f4803ce0d152c314cb0618e3b9b4515a8c8f"
+ },
+ {
+  "method": "fs",
+  "key": "N12-123",
+  "n": 812837,
+  "path": "inspect77/fields/N12-123/F.ply",
+  "bytes": 74781582,
+  "sha": "465ac9f0a30ff867abd1099bb26fb7451d9027af9971f2fe99f4ee2f78d12298"
+ },
+ {
+  "method": "fs",
+  "key": "H02-123",
+  "n": 716317,
+  "path": "inspect77/fields/H02-123/F.ply",
+  "bytes": 65901742,
+  "sha": "f06c385e031adb87f333f6c4410522cfd938e7b3ec0cde1f092d8bc7b5bbe6c3"
+ },
+ {
+  "method": "fs",
+  "key": "H04-123",
+  "n": 703226,
+  "path": "inspect77/fields/H04-123/F.ply",
+  "bytes": 64697370,
+  "sha": "af937aa3f7957550c0a402a0cefa6391f4ae7e7dd723cd644fe18854c9392c4a"
+ },
+ {
+  "method": "fs",
+  "key": "X082-2026",
+  "n": 823736,
+  "path": "inspect77/fields/X082-2026/F.ply",
+  "bytes": 75784290,
+  "sha": "8092fac1d20a73feda2e881eb9f8033d7b993eb17f607bdc8bd776f64e9ea090"
+ },
+ {
+  "method": "fs",
+  "key": "N24-2026",
+  "n": 476801,
+  "path": "inspect77/fields/N24-2026/F.ply",
+  "bytes": 43866270,
+  "sha": "e396da9c336484e55b1030f12e6c4f67f356dfb622dad34fd9c5741f560a1878"
+ },
+ {
+  "method": "fs",
+  "key": "H05-2026",
+  "n": 772716,
+  "path": "inspect77/fields/H05-2026/F.ply",
+  "bytes": 71090450,
+  "sha": "fa19e4b88d0ffe3fc92a9cac9efb001d10b5e6c142e664a4ed307ef1c5e0ca2b"
+ },
+ {
+  "method": "fs",
+  "key": "X214-2026",
+  "n": 520422,
+  "path": "inspect77/fields/X214-2026/F.ply",
+  "bytes": 47879402,
+  "sha": "c9a5ad8d122657575652c03d0c14eca038fd70801bdf575a201a7a5f64642cb7"
+ },
+ {
+  "method": "fs",
+  "key": "X162-2026",
+  "n": 374450,
+  "path": "inspect77/fields/X162-2026/F.ply",
+  "bytes": 34449978,
+  "sha": "b7f039acfe73402f3f77bf8c5b62f232e209466b93d2b42878108faf1a34957b"
+ },
+ {
+  "method": "fs",
+  "key": "H19-2026",
+  "n": 828240,
+  "path": "inspect77/fields/H19-2026/F.ply",
+  "bytes": 76198658,
+  "sha": "074c154d2c524ee0fa5be2b47c526cd24abb3d066acb116502e9c7825b2e401e"
+ },
+ {
+  "method": "fs",
+  "key": "H01-2026",
+  "n": 775468,
+  "path": "inspect77/fields/H01-2026/F.ply",
+  "bytes": 71343634,
+  "sha": "7ab2fe8541f4c16bfb6d6ddfebb2bdfffab76723dea770de7d4ce7616a8c4a83"
+ },
+ {
+  "method": "fs",
+  "key": "N10-2026",
+  "n": 496377,
+  "path": "inspect77/fields/N10-2026/F.ply",
+  "bytes": 45667262,
+  "sha": "8146b0193c2578fc3c6ffea35f98891a6fcfb2a322c7b8650d181cb0820b6e91"
+ },
+ {
+  "method": "fs",
+  "key": "X106-2026",
+  "n": 806877,
+  "path": "inspect77/fields/X106-2026/F.ply",
+  "bytes": 74233262,
+  "sha": "5f6c8390cbcd24383d65d939944bafbfbb6a611425b3edc78a1ed693f6dc0629"
+ },
+ {
+  "method": "fs",
+  "key": "X212-2026",
+  "n": 317906,
+  "path": "inspect77/fields/X212-2026/F.ply",
+  "bytes": 29247930,
+  "sha": "ee8630f6c2bafdaf62e69718efa86d6a70df5e12aef2079ac5c559e4cec05575"
+ },
+ {
+  "method": "fs",
+  "key": "N18-2026",
+  "n": 821503,
+  "path": "inspect77/fields/N18-2026/F.ply",
+  "bytes": 75578854,
+  "sha": "7fb9c722a75d41701a1fa245cdbb59eff9faed1d250557f1607e0eef9e0eff71"
+ },
+ {
+  "method": "fs",
+  "key": "X217-2026",
+  "n": 186213,
+  "path": "inspect77/fields/X217-2026/F.ply",
+  "bytes": 17132174,
+  "sha": "618efe4546aa08ffce427222dda7a1864e5e6eb8576f3b538a1ce0b333ff93c0"
+ },
+ {
+  "method": "fs",
+  "key": "X174-2026",
+  "n": 813261,
+  "path": "inspect77/fields/X174-2026/F.ply",
+  "bytes": 74820590,
+  "sha": "a9f0d5a75132a89b7869f0de9e76deba8a0b1fb320e74cae45dfcb5521ae10f7"
+ },
+ {
+  "method": "fs",
+  "key": "N04-2026",
+  "n": 830908,
+  "path": "inspect77/fields/N04-2026/F.ply",
+  "bytes": 76444114,
+  "sha": "a01ad8a4d8a222ad13ea16b45680a08f256619d06e811cf8ab773b912749b801"
+ },
+ {
+  "method": "fs",
+  "key": "N15-2026",
+  "n": 392073,
+  "path": "inspect77/fields/N15-2026/F.ply",
+  "bytes": 36071294,
+  "sha": "133d9ba8ee4258ef747f6fccd6131dd1692bb7bde23fe65633c0995f8d6d4de4"
+ },
+ {
+  "method": "fs",
+  "key": "X080-2026",
+  "n": 830640,
+  "path": "inspect77/fields/X080-2026/F.ply",
+  "bytes": 76419458,
+  "sha": "a8a770ecb60784e304d6b266b84062391be50135e89484324944fca4dafa39a0"
+ },
+ {
+  "method": "fs",
+  "key": "X206-2026",
+  "n": 627551,
+  "path": "inspect77/fields/X206-2026/F.ply",
+  "bytes": 57735270,
+  "sha": "83cc500ad40a233bd6bdad252a0657305f3b80deb5ab1d9730ebc04f1500db93"
+ },
+ {
+  "method": "fs",
+  "key": "H13-2026",
+  "n": 731153,
+  "path": "inspect77/fields/H13-2026/F.ply",
+  "bytes": 67266654,
+  "sha": "4a1874e88e9dbf3ad772ed5b7f1aa44af4878b527ed8c3ab981b0c28cf721627"
+ },
+ {
+  "method": "fs",
+  "key": "H15-2026",
+  "n": 785547,
+  "path": "inspect77/fields/H15-2026/F.ply",
+  "bytes": 72270902,
+  "sha": "4c32c907f9422d3641b7cd1b6cb5960424fc76ce267cfec0e6901816c16446ab"
+ },
+ {
+  "method": "fs",
+  "key": "X210-2026",
+  "n": 477206,
+  "path": "inspect77/fields/X210-2026/F.ply",
+  "bytes": 43903530,
+  "sha": "276ddb0e86ef0572e7a873e2c3b9a339bf6ee8d0393ab106244bd79fea19f46a"
+ },
+ {
+  "method": "fs",
+  "key": "X211-2026",
+  "n": 289335,
+  "path": "inspect77/fields/X211-2026/F.ply",
+  "bytes": 26619398,
+  "sha": "ab362b47194a5b447a4c1bb152201c8daf1f13ec5918e85dccf74827932c29d8"
+ },
+ {
+  "method": "fs",
+  "key": "X216-2026",
+  "n": 55908,
+  "path": "inspect77/fields/X216-2026/F.ply",
+  "bytes": 5144113,
+  "sha": "919b61abf096210e8c70ae79640025eaabbbfe61927172ca41de429068fa38e8"
+ },
+ {
+  "method": "fs",
+  "key": "N12-2026",
+  "n": 821590,
+  "path": "inspect77/fields/N12-2026/F.ply",
+  "bytes": 75586858,
+  "sha": "989177247732fbd17396ef3f6cc6b4a1291ca928c04b12fee3a743848f8aab9b"
+ },
+ {
+  "method": "fs",
+  "key": "H02-2026",
+  "n": 718107,
+  "path": "inspect77/fields/H02-2026/F.ply",
+  "bytes": 66066422,
+  "sha": "98e92d0559f358e1a0af10b939c407456be811d37b34caaf1a11740c5c457238"
+ },
+ {
+  "method": "fs",
+  "key": "H04-2026",
+  "n": 721622,
+  "path": "inspect77/fields/H04-2026/F.ply",
+  "bytes": 66389802,
+  "sha": "b972f8b0124511a90772b50234d264906cb816c0f78411fab4059dbcf113f41e"
+ }
+]

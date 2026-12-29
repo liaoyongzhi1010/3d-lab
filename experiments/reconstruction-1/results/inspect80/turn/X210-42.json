@@ -1,0 +1,27 @@
+{
+  "tag": "X210-42",
+  "steps": 72,
+  "elevation": 10.0,
+  "reference": "N1",
+  "rgb_range": 255,
+  "quality": {
+    "fs": {
+      "ply": "fcfbd321b6d70f221b5f62a52f0f9a84e7dcccc42dc6b5af45b55b5a6c11c2dc",
+      "mae": 2.2786458333333334e-05,
+      "foreground_mae": 0.00022700003242857606,
+      "rmse": 0.004773516348912333
+    },
+    "geo": {
+      "ply": "4d940d8f566f088d27e6323157f24c734bb20f247ebd293020edb6f55d901801",
+      "mae": 0.0010416666666666667,
+      "foreground_mae": 0.006245486660030837,
+      "rmse": 0.032576032856483104
+    },
+    "splat": {
+      "ply": "844f077be8af1fc4cab121cfbfb714b22df1adb7f7ba2bbcafb22ebf97b8b1f6",
+      "mae": 0.0023274739583333333,
+      "foreground_mae": 0.014666666666666666,
+      "rmse": 0.048647060120148404
+    }
+  }
+}

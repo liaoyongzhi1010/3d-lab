@@ -1,0 +1,626 @@
+[
+ {
+  "method": "geo",
+  "key": "H14-2026",
+  "n": 177199,
+  "path": "inspect80/geo/H14-2026/field.ply",
+  "bytes": 12049948,
+  "sha": "5ddc394d9ef3e9fc840e13d63529ebb5c0badd7b8bba1b73c6334300f5de9656"
+ },
+ {
+  "method": "geo",
+  "key": "X174-2718",
+  "n": 180991,
+  "path": "inspect80/geo/X174-2718/field.ply",
+  "bytes": 12307804,
+  "sha": "9af7ce7e12b964c98cef4649a71cd2b7ecd1a6fe955ec2ab90948af684ab6e9b"
+ },
+ {
+  "method": "geo",
+  "key": "N04-42",
+  "n": 181082,
+  "path": "inspect80/geo/N04-42/field.ply",
+  "bytes": 12313992,
+  "sha": "07b2235017d5b11f22de11f3ec856843f91f264f002db8971a36e2b95191751f"
+ },
+ {
+  "method": "geo",
+  "key": "H04-42",
+  "n": 171019,
+  "path": "inspect80/geo/H04-42/field.ply",
+  "bytes": 11629708,
+  "sha": "59205c621f3d28ad6bdc1dbb47005ce1ef5f57656e2e82b057c58f3fc0561e3e"
+ },
+ {
+  "method": "geo",
+  "key": "X211-42",
+  "n": 170850,
+  "path": "inspect80/geo/X211-42/field.ply",
+  "bytes": 11618216,
+  "sha": "9749b29f2210d32ffa6366469e90bc63d1a274bbcf9606371e80287e78fade33"
+ },
+ {
+  "method": "geo",
+  "key": "X082-42",
+  "n": 178021,
+  "path": "inspect80/geo/X082-42/field.ply",
+  "bytes": 12105844,
+  "sha": "7d093696165f9aee64cff23c92861af192f52ab9184129a66d2f3ac30f1b06b6"
+ },
+ {
+  "method": "geo",
+  "key": "N24-42",
+  "n": 164394,
+  "path": "inspect80/geo/N24-42/field.ply",
+  "bytes": 11179208,
+  "sha": "9e6edb01bc7f17177c82c98f43513b837161d41b10127e92795c08811a4ce1d7"
+ },
+ {
+  "method": "geo",
+  "key": "H05-42",
+  "n": 172635,
+  "path": "inspect80/geo/H05-42/field.ply",
+  "bytes": 11739596,
+  "sha": "e9755fe119e47a8bdad3e15b506de73c98f361c99083a026d60995e4d1c3bc4e"
+ },
+ {
+  "method": "geo",
+  "key": "X214-42",
+  "n": 186874,
+  "path": "inspect80/geo/X214-42/field.ply",
+  "bytes": 12707848,
+  "sha": "52f8b2f3582a639b12e2364492a0cd8bc5887705cb9820c8ec619f2d748dffac"
+ },
+ {
+  "method": "geo",
+  "key": "X162-42",
+  "n": 195016,
+  "path": "inspect80/geo/X162-42/field.ply",
+  "bytes": 13261504,
+  "sha": "74d86c6e6589573f726f734ae6c47a741b5dc373c6863d856ed0c8a95fb46059"
+ },
+ {
+  "method": "geo",
+  "key": "H19-42",
+  "n": 183809,
+  "path": "inspect80/geo/H19-42/field.ply",
+  "bytes": 12499428,
+  "sha": "42a2f5e7f1fb271721738edce7be8b25efbfa18b9b20544c5a1becf6409c7e72"
+ },
+ {
+  "method": "geo",
+  "key": "H01-42",
+  "n": 174682,
+  "path": "inspect80/geo/H01-42/field.ply",
+  "bytes": 11878792,
+  "sha": "56d9a1c05da8ebdd2255b158e18f85c1502e07ff6845c942fe8e310040b71b4b"
+ },
+ {
+  "method": "geo",
+  "key": "H14-42",
+  "n": 173918,
+  "path": "inspect80/geo/H14-42/field.ply",
+  "bytes": 11826840,
+  "sha": "9c75905a192cbb9396b192b4b4543dabd7a0ee27a11a8a415c440fc1da5832a9"
+ },
+ {
+  "method": "geo",
+  "key": "N10-42",
+  "n": 167824,
+  "path": "inspect80/geo/N10-42/field.ply",
+  "bytes": 11412448,
+  "sha": "44f6146017632021b3891aa2394c5d30413a5a860e7a62392eec02426bcb8adb"
+ },
+ {
+  "method": "geo",
+  "key": "X106-42",
+  "n": 171001,
+  "path": "inspect80/geo/X106-42/field.ply",
+  "bytes": 11628484,
+  "sha": "117d84ac25e62c2bee99e1c031e018c944bd23b05787725831554fc276d7f63e"
+ },
+ {
+  "method": "geo",
+  "key": "X212-42",
+  "n": 167875,
+  "path": "inspect80/geo/X212-42/field.ply",
+  "bytes": 11415916,
+  "sha": "94ef860b853092b9de3160e1f337a75a87414d27561099cc9387c195fc1c5d02"
+ },
+ {
+  "method": "geo",
+  "key": "N18-42",
+  "n": 179654,
+  "path": "inspect80/geo/N18-42/field.ply",
+  "bytes": 12216888,
+  "sha": "46276ca5aae947d36221ecaddbb4a35aec950f553b2f12f0542f3d9a9c4a5f46"
+ },
+ {
+  "method": "geo",
+  "key": "X217-42",
+  "n": 177238,
+  "path": "inspect80/geo/X217-42/field.ply",
+  "bytes": 12052600,
+  "sha": "78c8cdeaada865cbbee2942d6399f0ffee6da6275e13c9909ac9b967532988ac"
+ },
+ {
+  "method": "geo",
+  "key": "N15-42",
+  "n": 120441,
+  "path": "inspect80/geo/N15-42/field.ply",
+  "bytes": 8190404,
+  "sha": "3c367856e854e8d2171f3ce37a3d55531e5545512034471c8d1d99a6723096f7"
+ },
+ {
+  "method": "geo",
+  "key": "X080-42",
+  "n": 171064,
+  "path": "inspect80/geo/X080-42/field.ply",
+  "bytes": 11632768,
+  "sha": "fd31d0dcfcfc9cecbb427cce12501112059af895ca61b293d54b11a9c458879b"
+ },
+ {
+  "method": "geo",
+  "key": "X206-42",
+  "n": 190219,
+  "path": "inspect80/geo/X206-42/field.ply",
+  "bytes": 12935308,
+  "sha": "4b75e03a9c102e62db3cd9c8504ad8894c2aa3d8c46862be4b119893d7138ac5"
+ },
+ {
+  "method": "geo",
+  "key": "H13-42",
+  "n": 173238,
+  "path": "inspect80/geo/H13-42/field.ply",
+  "bytes": 11780600,
+  "sha": "a0afb50827235757a1dfb6cb6be90fee37ccc6f124db7d61ca7eb39e7864457e"
+ },
+ {
+  "method": "geo",
+  "key": "H15-42",
+  "n": 173983,
+  "path": "inspect80/geo/H15-42/field.ply",
+  "bytes": 11831260,
+  "sha": "708f1cf541d3e08aff7e980e0d9ad8676f602477ad637317f722bd92b4632963"
+ },
+ {
+  "method": "geo",
+  "key": "X210-42",
+  "n": 196480,
+  "path": "inspect80/geo/X210-42/field.ply",
+  "bytes": 13361056,
+  "sha": "4d940d8f566f088d27e6323157f24c734bb20f247ebd293020edb6f55d901801"
+ },
+ {
+  "method": "geo",
+  "key": "X216-42",
+  "n": 167499,
+  "path": "inspect80/geo/X216-42/field.ply",
+  "bytes": 11390348,
+  "sha": "5e8ee23b43fb568f0670f4c5504822f6c4b50b7a157356e86321453ee95e0e32"
+ },
+ {
+  "method": "geo",
+  "key": "N12-42",
+  "n": 157618,
+  "path": "inspect80/geo/N12-42/field.ply",
+  "bytes": 10718440,
+  "sha": "1aa19ad60925018cd4aeb27274cd1d3cf7b02dddb6f277ff638b8b819cc6f6fa"
+ },
+ {
+  "method": "geo",
+  "key": "H02-42",
+  "n": 169697,
+  "path": "inspect80/geo/H02-42/field.ply",
+  "bytes": 11539812,
+  "sha": "a8dac9f77f95e2a2af09f1de26c5981fc1e63c35f589c6306774e4ee9dfdb1ff"
+ },
+ {
+  "method": "geo",
+  "key": "X082-123",
+  "n": 179153,
+  "path": "inspect80/geo/X082-123/field.ply",
+  "bytes": 12182820,
+  "sha": "d4cd39292214dfff705d15cc4280ac7124130fd5a7a0cc9c0480832e78950aff"
+ },
+ {
+  "method": "geo",
+  "key": "N24-123",
+  "n": 179345,
+  "path": "inspect80/geo/N24-123/field.ply",
+  "bytes": 12195876,
+  "sha": "79753ff5b79860679561ef96dd9f9dea63c32e49db83ff459e89d9410efd2de7"
+ },
+ {
+  "method": "geo",
+  "key": "H05-123",
+  "n": 176695,
+  "path": "inspect80/geo/H05-123/field.ply",
+  "bytes": 12015676,
+  "sha": "9ccc68b69a252f335ccf6e9a98aaf0ff66c23593413c11c968dc208bce375b78"
+ },
+ {
+  "method": "geo",
+  "key": "X214-123",
+  "n": 188342,
+  "path": "inspect80/geo/X214-123/field.ply",
+  "bytes": 12807672,
+  "sha": "96242e629001397f4ff27d95d109ffb4a076304292a83ba9431a935112fcb508"
+ },
+ {
+  "method": "geo",
+  "key": "X162-123",
+  "n": 197241,
+  "path": "inspect80/geo/X162-123/field.ply",
+  "bytes": 13412804,
+  "sha": "ba8c9595ae17943fe3704d0e4c5b450e2ad899e91eb6b7c1260bcc59e9dc0f3e"
+ },
+ {
+  "method": "geo",
+  "key": "H19-123",
+  "n": 183142,
+  "path": "inspect80/geo/H19-123/field.ply",
+  "bytes": 12454072,
+  "sha": "b05e6c3547783442e0eea5d316e30694648321a433090afc474ef5d49342eacc"
+ },
+ {
+  "method": "geo",
+  "key": "H01-123",
+  "n": 177550,
+  "path": "inspect80/geo/H01-123/field.ply",
+  "bytes": 12073816,
+  "sha": "8e7da4ed914143352cc8e772ebc8ce17e01027acb38f38476e0eb5a60a6cca51"
+ },
+ {
+  "method": "geo",
+  "key": "H14-123",
+  "n": 178157,
+  "path": "inspect80/geo/H14-123/field.ply",
+  "bytes": 12115092,
+  "sha": "07de2027c37e2457d87477b8b1071058d6325eb9a3f86f6bc41cc054ea9ae1c4"
+ },
+ {
+  "method": "geo",
+  "key": "N10-123",
+  "n": 168534,
+  "path": "inspect80/geo/N10-123/field.ply",
+  "bytes": 11460728,
+  "sha": "0b90f7a4aade21b32d642e23cd40976bd5945f2f0cbc3588ced658e2e89a0699"
+ },
+ {
+  "method": "geo",
+  "key": "X106-123",
+  "n": 165700,
+  "path": "inspect80/geo/X106-123/field.ply",
+  "bytes": 11268016,
+  "sha": "c66916f8a21be6fb3ee38ebada2c8dd8fc8642b758abc979734c263645d6c81e"
+ },
+ {
+  "method": "geo",
+  "key": "X212-123",
+  "n": 181129,
+  "path": "inspect80/geo/X212-123/field.ply",
+  "bytes": 12317188,
+  "sha": "014e634bc40fc764b7a69bc5311c2b88aaf13f13fc1e5e2be2f71801c5cc9f10"
+ },
+ {
+  "method": "geo",
+  "key": "N18-123",
+  "n": 182721,
+  "path": "inspect80/geo/N18-123/field.ply",
+  "bytes": 12425444,
+  "sha": "764c4f9492214465202220d27fb1fbfc2e4737ac1f60b239c8187b39c67500bc"
+ },
+ {
+  "method": "geo",
+  "key": "X217-123",
+  "n": 204907,
+  "path": "inspect80/geo/X217-123/field.ply",
+  "bytes": 13934092,
+  "sha": "e5d7a95ea86839274136638bd0015542f12876317c32a73c1aad2698b47c623a"
+ },
+ {
+  "method": "geo",
+  "key": "X174-123",
+  "n": 198711,
+  "path": "inspect80/geo/X174-123/field.ply",
+  "bytes": 13512764,
+  "sha": "9b7f9128002861f54cb4f2f9c19584b913d1dea3cba9d440c70d3206d0d2a327"
+ },
+ {
+  "method": "geo",
+  "key": "N04-123",
+  "n": 180965,
+  "path": "inspect80/geo/N04-123/field.ply",
+  "bytes": 12306036,
+  "sha": "5d715b8e72f73c90f9d7485dd2f24f2f33c57c02730b8f0f67058bae40695a7e"
+ },
+ {
+  "method": "geo",
+  "key": "N15-123",
+  "n": 131416,
+  "path": "inspect80/geo/N15-123/field.ply",
+  "bytes": 8936704,
+  "sha": "472f746c32bcdd13f61abbbd095e8f02ebfd1e1b3b1e916bff86fb5b45459bd5"
+ },
+ {
+  "method": "geo",
+  "key": "X080-123",
+  "n": 165703,
+  "path": "inspect80/geo/X080-123/field.ply",
+  "bytes": 11268220,
+  "sha": "d9faec112e03b02abb80a0af0b072a8b9cb20f6e84d88dcc25d0f8d932fcb043"
+ },
+ {
+  "method": "geo",
+  "key": "X206-123",
+  "n": 187881,
+  "path": "inspect80/geo/X206-123/field.ply",
+  "bytes": 12776324,
+  "sha": "0ba937387f16ee55f962467fec1f10bbe91b0325f975deb9389a0ca673f97174"
+ },
+ {
+  "method": "geo",
+  "key": "H13-123",
+  "n": 172780,
+  "path": "inspect80/geo/H13-123/field.ply",
+  "bytes": 11749456,
+  "sha": "6d82e4bc7c5b9462dc5a8d53e37bb433c9aaf9c1b2bbdc5538f2388ea129a6b0"
+ },
+ {
+  "method": "geo",
+  "key": "H15-123",
+  "n": 175304,
+  "path": "inspect80/geo/H15-123/field.ply",
+  "bytes": 11921088,
+  "sha": "9ac3ed5fb9205fba7ba3faaf895c10d461e8b664cd47e66dfa16d950c1704a03"
+ },
+ {
+  "method": "geo",
+  "key": "X210-123",
+  "n": 193707,
+  "path": "inspect80/geo/X210-123/field.ply",
+  "bytes": 13172492,
+  "sha": "fcaf6c040640181ca8c89d450c3fa04c00daba1a9b29e66dd957e72bd4a064c3"
+ },
+ {
+  "method": "geo",
+  "key": "X211-123",
+  "n": 175894,
+  "path": "inspect80/geo/X211-123/field.ply",
+  "bytes": 11961208,
+  "sha": "4b7e7d7ce7aed974f19020f661ad376a4ae637b330ab34404c926db381d83c03"
+ },
+ {
+  "method": "geo",
+  "key": "X216-123",
+  "n": 179207,
+  "path": "inspect80/geo/X216-123/field.ply",
+  "bytes": 12186492,
+  "sha": "5fe15616a129b87f7372f80c8982b8af5b051692d0774fa20ac5209e8a5f8b88"
+ },
+ {
+  "method": "geo",
+  "key": "N12-123",
+  "n": 161958,
+  "path": "inspect80/geo/N12-123/field.ply",
+  "bytes": 11013560,
+  "sha": "008a03d0fb80d722af52c9968dbef34a78ef195b78017792d8337de766499da7"
+ },
+ {
+  "method": "geo",
+  "key": "H02-123",
+  "n": 166879,
+  "path": "inspect80/geo/H02-123/field.ply",
+  "bytes": 11348188,
+  "sha": "cc7314d4dec1446f9dfb298880319c4c3ad410fbd2eee805daeeb24ad2751f0f"
+ },
+ {
+  "method": "geo",
+  "key": "H04-123",
+  "n": 172690,
+  "path": "inspect80/geo/H04-123/field.ply",
+  "bytes": 11743336,
+  "sha": "8c1bc1f773200b5200147457d95e1a28efa1f772bd6f2ae4a732e7a907ef5a54"
+ },
+ {
+  "method": "geo",
+  "key": "X082-2026",
+  "n": 179957,
+  "path": "inspect80/geo/X082-2026/field.ply",
+  "bytes": 12237492,
+  "sha": "8885fc3a7800654d9697a5174b42ab247f9c67cc3b7d143c99c66fc7d60760ac"
+ },
+ {
+  "method": "geo",
+  "key": "N24-2026",
+  "n": 182672,
+  "path": "inspect80/geo/N24-2026/field.ply",
+  "bytes": 12422112,
+  "sha": "4b9a78b7be04395bd84fc1a7a2b55aa20da863ab3fbc504ffcc5e1cacf3309ab"
+ },
+ {
+  "method": "geo",
+  "key": "H05-2026",
+  "n": 175170,
+  "path": "inspect80/geo/H05-2026/field.ply",
+  "bytes": 11911976,
+  "sha": "2df8b17a184ec51892ea2678fd184f007a9aaae346ce406ac80779a1f0601cbf"
+ },
+ {
+  "method": "geo",
+  "key": "X214-2026",
+  "n": 184103,
+  "path": "inspect80/geo/X214-2026/field.ply",
+  "bytes": 12519420,
+  "sha": "1efef17b8e779a5e446c3042b1e80733d8d7f830015ea7a3e0922f1830af89a2"
+ },
+ {
+  "method": "geo",
+  "key": "X162-2026",
+  "n": 200707,
+  "path": "inspect80/geo/X162-2026/field.ply",
+  "bytes": 13648492,
+  "sha": "75a4b45cd970fa1517e4c7e5cc1af91056e74d77d683bd4639192b18a216e53e"
+ },
+ {
+  "method": "geo",
+  "key": "H19-2026",
+  "n": 178453,
+  "path": "inspect80/geo/H19-2026/field.ply",
+  "bytes": 12135220,
+  "sha": "8570442c97efe07d2fcb101ca36ae750051a2f68659661453ec9356afe38dd1f"
+ },
+ {
+  "method": "geo",
+  "key": "H01-2026",
+  "n": 179635,
+  "path": "inspect80/geo/H01-2026/field.ply",
+  "bytes": 12215596,
+  "sha": "1dac900b45e60ed7ad5ec9f2a9189ded6fdf90b8888c9bef25b2449a46c0fc81"
+ },
+ {
+  "method": "geo",
+  "key": "N10-2026",
+  "n": 169047,
+  "path": "inspect80/geo/N10-2026/field.ply",
+  "bytes": 11495612,
+  "sha": "2632d4083905c0d8779d5bdde62a9716876548d9469f3cf98407f49c884d0cfa"
+ },
+ {
+  "method": "geo",
+  "key": "X106-2026",
+  "n": 174474,
+  "path": "inspect80/geo/X106-2026/field.ply",
+  "bytes": 11864648,
+  "sha": "0c0499b0eb703ddf1d73ddee329f84d333ac3f6b962def36239d1d4a603cb5f6"
+ },
+ {
+  "method": "geo",
+  "key": "X212-2026",
+  "n": 170612,
+  "path": "inspect80/geo/X212-2026/field.ply",
+  "bytes": 11602032,
+  "sha": "914f7978c9b49153c20a737bf3e5e173b16f6ecb335da4017aec5a1c9bf54d19"
+ },
+ {
+  "method": "geo",
+  "key": "N18-2026",
+  "n": 182047,
+  "path": "inspect80/geo/N18-2026/field.ply",
+  "bytes": 12379612,
+  "sha": "8e9d252352bc956ddb2b57bda64a6ff82980df34b434dc23a9212f1a51ae5d87"
+ },
+ {
+  "method": "geo",
+  "key": "X217-2026",
+  "n": 165693,
+  "path": "inspect80/geo/X217-2026/field.ply",
+  "bytes": 11267540,
+  "sha": "b8ccadfabec76434489c3f50d9d5dbd0111531b021ad5fdb891cd7960d27ec30"
+ },
+ {
+  "method": "geo",
+  "key": "X174-2026",
+  "n": 169409,
+  "path": "inspect80/geo/X174-2026/field.ply",
+  "bytes": 11520228,
+  "sha": "7787f0e7755ad692bc7364a6a18488718fac20cd5057d6aaecd64b3197af97ac"
+ },
+ {
+  "method": "geo",
+  "key": "N04-2026",
+  "n": 183345,
+  "path": "inspect80/geo/N04-2026/field.ply",
+  "bytes": 12467876,
+  "sha": "0abff3ea0d40d6480bf4350a996b8030496bbf9a372160323a48d904e395fce3"
+ },
+ {
+  "method": "geo",
+  "key": "N15-2026",
+  "n": 131756,
+  "path": "inspect80/geo/N15-2026/field.ply",
+  "bytes": 8959824,
+  "sha": "30bd4ddfbae57b3b5388972e2c305d74fd4862d077ec916d25facc3d09a1259d"
+ },
+ {
+  "method": "geo",
+  "key": "X080-2026",
+  "n": 169665,
+  "path": "inspect80/geo/X080-2026/field.ply",
+  "bytes": 11537636,
+  "sha": "92820147cbc90eb1e8ba20dc958af32fb06aeb23bc82bf22ff8a429ea19ae2a9"
+ },
+ {
+  "method": "geo",
+  "key": "X206-2026",
+  "n": 196738,
+  "path": "inspect80/geo/X206-2026/field.ply",
+  "bytes": 13378600,
+  "sha": "bc5a86b2d673b8453328230f02b9a03abed3e6f63e442fde581a0cf16b84fd2b"
+ },
+ {
+  "method": "geo",
+  "key": "H13-2026",
+  "n": 172670,
+  "path": "inspect80/geo/H13-2026/field.ply",
+  "bytes": 11741976,
+  "sha": "2dacc3ad70811adacc974edc114d602c6604b80866c045f4458b3ef389c19680"
+ },
+ {
+  "method": "geo",
+  "key": "H15-2026",
+  "n": 171104,
+  "path": "inspect80/geo/H15-2026/field.ply",
+  "bytes": 11635488,
+  "sha": "b9ad863d609f2b32c6c3861b29589ba16ba21887e67058a7b6b9f4ede08fa588"
+ },
+ {
+  "method": "geo",
+  "key": "X210-2026",
+  "n": 187354,
+  "path": "inspect80/geo/X210-2026/field.ply",
+  "bytes": 12740488,
+  "sha": "6691ff3ee8c286f2c8f37cdaa83fc595b5709b56e24a250c09feb9fda7db271b"
+ },
+ {
+  "method": "geo",
+  "key": "X211-2026",
+  "n": 183340,
+  "path": "inspect80/geo/X211-2026/field.ply",
+  "bytes": 12467536,
+  "sha": "720401ef18575546ada7bf752946079249f8ea948ea8feccee306ff01b3daca2"
+ },
+ {
+  "method": "geo",
+  "key": "X216-2026",
+  "n": 157291,
+  "path": "inspect80/geo/X216-2026/field.ply",
+  "bytes": 10696204,
+  "sha": "c62aec1f503ca3f4f57414bfda2be68a853331646e90f443bd9153bcc2b5fd00"
+ },
+ {
+  "method": "geo",
+  "key": "N12-2026",
+  "n": 154311,
+  "path": "inspect80/geo/N12-2026/field.ply",
+  "bytes": 10493564,
+  "sha": "44b2e558b86bd9160c399a10349ed02e53429ba9b0384daec0c5caa73befe874"
+ },
+ {
+  "method": "geo",
+  "key": "H02-2026",
+  "n": 171102,
+  "path": "inspect80/geo/H02-2026/field.ply",
+  "bytes": 11635352,
+  "sha": "31e2f7c4ea5a9bbcbd4bcd2e40c80d859f2bdc8a7f1e1f2f0a4bce16d7eb0df5"
+ },
+ {
+  "method": "geo",
+  "key": "H04-2026",
+  "n": 171461,
+  "path": "inspect80/geo/H04-2026/field.ply",
+  "bytes": 11659764,
+  "sha": "707868e05c6a5e8f6299a669b107a9072ddb391c14e24f2736b5f68f166d2661"
+ }
+]

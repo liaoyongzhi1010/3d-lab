@@ -1,0 +1,53 @@
+{
+ "id": "X106",
+ "seed": 42,
+ "source": "31dc332270282539c7bfcb1c7a2fa28c8b78a5d2d2882c15a09601ab1880b8c2",
+ "mask": "309da2a4d7a1c406e6e83db2fd855bca33afa1a9ebe623b05c87b5f7c470bef7",
+ "model": "geo",
+ "angles": [
+  [
+   90,
+   0
+  ],
+  [
+   270,
+   0
+  ],
+  [
+   115,
+   12
+  ],
+  [
+   190,
+   15
+  ],
+  [
+   305,
+   0
+  ],
+  [
+   40,
+   0
+  ]
+ ],
+ "script": "0e723816d495bb1e4dc248a0d934103ac094c1a63945da41e988c44df49d3472",
+ "adapter": "0cb79768cdd8aac94fc0b98336012ff484b9fa4f7f2e047a6c484af4cddb4a6f",
+ "ply": "117d84ac25e62c2bee99e1c031e018c944bd23b05787725831554fc276d7f63e",
+ "bytes": 11628484,
+ "seconds": 3.9629,
+ "render": [
+  "d290fb8e58cfe87d655c632677a07af940a0958fd209a15648978ed67ac938ad",
+  "e7eb077c03be326b874f41a62ca7e0f0dca2c05905232074f54e1ead873b0c13",
+  "64d97f15aae95530d2ec5251dbdb4da6e539e3dab6bb6e414cc738cd43b7594b",
+  "389a77700ee8d91aa7872ec7b6d5b9be0adb2586178d906afe185e8bb3890ee1",
+  "f4f0a1a4e8d9648eee6a668c1d86e799adcaafc433d2b13546a4e13dd96db796",
+  "0c1dee45032056a70ecb70f833f15df979d608ecd540b9b879a0eb3f0fba2b08"
+ ],
+ "alpha": "731d576fd39f180ba18cac29b29976d4158c69ee3563c7a4ea074d716ab2e563",
+ "peak_reserved_MiB": 3354,
+ "diagnostics": {
+  "count": 171001,
+  "valid_anchors": 8192,
+  "world_scale": 0.75
+ }
+}

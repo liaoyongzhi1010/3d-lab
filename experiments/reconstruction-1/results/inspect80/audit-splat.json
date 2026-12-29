@@ -1,0 +1,626 @@
+[
+ {
+  "method": "splat",
+  "key": "H14-2026",
+  "n": 83018,
+  "path": "inspect80/splat/H14-2026/field.ply",
+  "bytes": 5645639,
+  "sha": "95faa2d30df1556b416c5914c8653ef156fc6e9b1f0dfb15012df1e2db4e5df8"
+ },
+ {
+  "method": "splat",
+  "key": "X174-2718",
+  "n": 94148,
+  "path": "inspect80/splat/X174-2718/field.ply",
+  "bytes": 6402479,
+  "sha": "99c684b17d0d7836cad95feaee4c347063b9f9e5c790490f82259e3f5df2a0d5"
+ },
+ {
+  "method": "splat",
+  "key": "N04-42",
+  "n": 133894,
+  "path": "inspect80/splat/N04-42/field.ply",
+  "bytes": 9105208,
+  "sha": "78c63c831b8f01db33c36480f9b49d02e21061d91af86219a6aaf799b916417b"
+ },
+ {
+  "method": "splat",
+  "key": "H04-42",
+  "n": 85502,
+  "path": "inspect80/splat/H04-42/field.ply",
+  "bytes": 5814551,
+  "sha": "a0700ddbe0b9d9b90cd75ba28ea11434b7d9746eab329149c57b019f84e36cf9"
+ },
+ {
+  "method": "splat",
+  "key": "X211-42",
+  "n": 43998,
+  "path": "inspect80/splat/X211-42/field.ply",
+  "bytes": 2992279,
+  "sha": "5106e55f271e0055aef00f5c0ed66b729af9bbb1061fe3d67083edc75944988f"
+ },
+ {
+  "method": "splat",
+  "key": "X082-42",
+  "n": 113134,
+  "path": "inspect80/splat/X082-42/field.ply",
+  "bytes": 7693528,
+  "sha": "597ceea8e65d615a6b75537bbc968646ad2a6b25a38dba777d5400c1be49ae57"
+ },
+ {
+  "method": "splat",
+  "key": "N24-42",
+  "n": 65404,
+  "path": "inspect80/splat/N24-42/field.ply",
+  "bytes": 4447887,
+  "sha": "43b962a5ecb8c3b346efef846751288af071e8e10639f9ccef1c42b6c7f13bbc"
+ },
+ {
+  "method": "splat",
+  "key": "H05-42",
+  "n": 95839,
+  "path": "inspect80/splat/H05-42/field.ply",
+  "bytes": 6517467,
+  "sha": "d5766ef0565054de9bfdf5ccfb7d0bf0dcd8bb11d098ecb727fe94568af53705"
+ },
+ {
+  "method": "splat",
+  "key": "X214-42",
+  "n": 53554,
+  "path": "inspect80/splat/X214-42/field.ply",
+  "bytes": 3642087,
+  "sha": "e5c706c0a05b737c4829a14a38cd93fff5a3a708ac9430d69e6e6a6ee584bbd7"
+ },
+ {
+  "method": "splat",
+  "key": "X162-42",
+  "n": 37552,
+  "path": "inspect80/splat/X162-42/field.ply",
+  "bytes": 2553951,
+  "sha": "647c2d212d9edec23f4f73a0756fdd163a86c8cf9279b8c8b6c61f3e32ab1e54"
+ },
+ {
+  "method": "splat",
+  "key": "H19-42",
+  "n": 87020,
+  "path": "inspect80/splat/H19-42/field.ply",
+  "bytes": 5917775,
+  "sha": "25da89fef60d0e907d151859428830543ea9751ed92c8c3909af7c44ab125683"
+ },
+ {
+  "method": "splat",
+  "key": "H01-42",
+  "n": 81393,
+  "path": "inspect80/splat/H01-42/field.ply",
+  "bytes": 5535139,
+  "sha": "90b6797bcf4e8078017deb69571584e5daee010785a55c6f2e02d784b46952a6"
+ },
+ {
+  "method": "splat",
+  "key": "H14-42",
+  "n": 82412,
+  "path": "inspect80/splat/H14-42/field.ply",
+  "bytes": 5604431,
+  "sha": "25a86522d87025d306ba26927a782d8dea7af33e95c6eabce002a0330f94ad83"
+ },
+ {
+  "method": "splat",
+  "key": "N10-42",
+  "n": 79282,
+  "path": "inspect80/splat/N10-42/field.ply",
+  "bytes": 5391591,
+  "sha": "b86b68aa96b4e1bd29e0f1e2d7b456ed49186b56ed8190709b5c5b2e6401d923"
+ },
+ {
+  "method": "splat",
+  "key": "X106-42",
+  "n": 99248,
+  "path": "inspect80/splat/X106-42/field.ply",
+  "bytes": 6749279,
+  "sha": "9db9e654077c9dcde1ced889bb7f98638fc70cff3949c777bb644f427ab02f86"
+ },
+ {
+  "method": "splat",
+  "key": "X212-42",
+  "n": 43928,
+  "path": "inspect80/splat/X212-42/field.ply",
+  "bytes": 2987519,
+  "sha": "8ed686af766f667334223e36e6e11052355985ec5cf70f82c94fcdfd1eb47723"
+ },
+ {
+  "method": "splat",
+  "key": "N18-42",
+  "n": 139041,
+  "path": "inspect80/splat/N18-42/field.ply",
+  "bytes": 9455204,
+  "sha": "1b6fb060bd0c26663f37dcbd72832a23afbedfafea7672d18d738f5b56d726e9"
+ },
+ {
+  "method": "splat",
+  "key": "X217-42",
+  "n": 39629,
+  "path": "inspect80/splat/X217-42/field.ply",
+  "bytes": 2695187,
+  "sha": "3ed2a07fcd6469ea36c16f2364acd1f9f9b766c75eddc6ae6b7628213c2e630b"
+ },
+ {
+  "method": "splat",
+  "key": "N15-42",
+  "n": 36813,
+  "path": "inspect80/splat/N15-42/field.ply",
+  "bytes": 2503699,
+  "sha": "72a2d9ea149351d7216d6aff1db9589cad936ba3566a4934320730815e3733a5"
+ },
+ {
+  "method": "splat",
+  "key": "X080-42",
+  "n": 109337,
+  "path": "inspect80/splat/X080-42/field.ply",
+  "bytes": 7435332,
+  "sha": "52140e016d39968144add80b156ff8ac63e442dc3b0840c1d0b0f055eac0a871"
+ },
+ {
+  "method": "splat",
+  "key": "X206-42",
+  "n": 129610,
+  "path": "inspect80/splat/X206-42/field.ply",
+  "bytes": 8813896,
+  "sha": "9e560f500a5328d13e5ba5b18f773a58266308c13b91b460280d2a005825a6fe"
+ },
+ {
+  "method": "splat",
+  "key": "H13-42",
+  "n": 90487,
+  "path": "inspect80/splat/H13-42/field.ply",
+  "bytes": 6153531,
+  "sha": "b0801d63524cfa5b00b6e945d438804c5cb91e12ee35d75695bc1be9ee6beccb"
+ },
+ {
+  "method": "splat",
+  "key": "H15-42",
+  "n": 85134,
+  "path": "inspect80/splat/H15-42/field.ply",
+  "bytes": 5789527,
+  "sha": "52e3574da61efe22a699afa016cb4428074fffa56cb4b53839aa13ac0c42cd14"
+ },
+ {
+  "method": "splat",
+  "key": "X210-42",
+  "n": 130160,
+  "path": "inspect80/splat/X210-42/field.ply",
+  "bytes": 8851296,
+  "sha": "844f077be8af1fc4cab121cfbfb714b22df1adb7f7ba2bbcafb22ebf97b8b1f6"
+ },
+ {
+  "method": "splat",
+  "key": "X216-42",
+  "n": 17621,
+  "path": "inspect80/splat/X216-42/field.ply",
+  "bytes": 1198643,
+  "sha": "312ad0df5dd395cfe15534e6b0f15c2c8870ba7e9ef5a2a3fb0942ad31adb678"
+ },
+ {
+  "method": "splat",
+  "key": "N12-42",
+  "n": 96380,
+  "path": "inspect80/splat/N12-42/field.ply",
+  "bytes": 6554255,
+  "sha": "942c85203a3663c76ec381709703a3ff569c9e91a29009653c9df66504e61ae8"
+ },
+ {
+  "method": "splat",
+  "key": "H02-42",
+  "n": 76943,
+  "path": "inspect80/splat/H02-42/field.ply",
+  "bytes": 5232539,
+  "sha": "1869a61c081d73fb72462903a6644c85aae55dde4b2a38df25924fce2bb358bb"
+ },
+ {
+  "method": "splat",
+  "key": "X082-123",
+  "n": 116515,
+  "path": "inspect80/splat/X082-123/field.ply",
+  "bytes": 7923436,
+  "sha": "3b3e545a9801719a6adb7adb50d24774ec596ba1ddf5ed0d77ac118a67bb891c"
+ },
+ {
+  "method": "splat",
+  "key": "N24-123",
+  "n": 59821,
+  "path": "inspect80/splat/N24-123/field.ply",
+  "bytes": 4068243,
+  "sha": "4f11a6386a534e5ca89b3a86e50d8492f0655019afaf980c6ee5aea32999ecdf"
+ },
+ {
+  "method": "splat",
+  "key": "H05-123",
+  "n": 94755,
+  "path": "inspect80/splat/H05-123/field.ply",
+  "bytes": 6443755,
+  "sha": "20bf89ce74b6218f258eea2e2c06e5468edf60f41e836f690408ce7a3b6e1431"
+ },
+ {
+  "method": "splat",
+  "key": "X214-123",
+  "n": 56047,
+  "path": "inspect80/splat/X214-123/field.ply",
+  "bytes": 3811611,
+  "sha": "9a8a67ebc120b3c096c5eb0c05beb1e557f5889be3e1c042883dfea47836d5cb"
+ },
+ {
+  "method": "splat",
+  "key": "X162-123",
+  "n": 33113,
+  "path": "inspect80/splat/X162-123/field.ply",
+  "bytes": 2252099,
+  "sha": "53275da1eabe26ef94df7decdc3e5b6347343ee01871dcfa88eeb63d605705be"
+ },
+ {
+  "method": "splat",
+  "key": "H19-123",
+  "n": 82481,
+  "path": "inspect80/splat/H19-123/field.ply",
+  "bytes": 5609123,
+  "sha": "29d5bdc3f753dc4aa9838bbe06c4bbeddb28dc909876d12d789d69f47d5c800f"
+ },
+ {
+  "method": "splat",
+  "key": "H01-123",
+  "n": 85477,
+  "path": "inspect80/splat/H01-123/field.ply",
+  "bytes": 5812851,
+  "sha": "ef969958ae63578939c5ea36586725a4dab0d78ca574d33cce7363083bcbeec6"
+ },
+ {
+  "method": "splat",
+  "key": "H14-123",
+  "n": 79896,
+  "path": "inspect80/splat/H14-123/field.ply",
+  "bytes": 5433343,
+  "sha": "4ed25b1f2ae797de7c74412286083282d13742c761f548732fbccdb461becab7"
+ },
+ {
+  "method": "splat",
+  "key": "N10-123",
+  "n": 79878,
+  "path": "inspect80/splat/N10-123/field.ply",
+  "bytes": 5432119,
+  "sha": "ad9142db331131820473cbeb8bc3c062c6d216e80ccd08e7a86549d6bd8db463"
+ },
+ {
+  "method": "splat",
+  "key": "X106-123",
+  "n": 111052,
+  "path": "inspect80/splat/X106-123/field.ply",
+  "bytes": 7551952,
+  "sha": "fb6a033980e2ab80a9c554f398cb3cfa78a272d70677cbbd0f1b13eed3fbd1c3"
+ },
+ {
+  "method": "splat",
+  "key": "X212-123",
+  "n": 44392,
+  "path": "inspect80/splat/X212-123/field.ply",
+  "bytes": 3019071,
+  "sha": "120629a6146a6cc9c2bc4d8377caf5ea9433772ca366f2b3c7c391aef188b3e2"
+ },
+ {
+  "method": "splat",
+  "key": "N18-123",
+  "n": 137866,
+  "path": "inspect80/splat/N18-123/field.ply",
+  "bytes": 9375304,
+  "sha": "00f54445eb7c58ac806b9ffa3405700f3254206e151e16bd562bb92c83621c79"
+ },
+ {
+  "method": "splat",
+  "key": "X217-123",
+  "n": 36068,
+  "path": "inspect80/splat/X217-123/field.ply",
+  "bytes": 2453039,
+  "sha": "0513d251a2a5e9d814ded565c239f1a056279e7df480fac7eb50a5262b774036"
+ },
+ {
+  "method": "splat",
+  "key": "X174-123",
+  "n": 94701,
+  "path": "inspect80/splat/X174-123/field.ply",
+  "bytes": 6440083,
+  "sha": "528e1d26688890fec291d81a409c3e9efeb644182a0333cc3a320c6fd816a4c7"
+ },
+ {
+  "method": "splat",
+  "key": "N04-123",
+  "n": 135597,
+  "path": "inspect80/splat/N04-123/field.ply",
+  "bytes": 9221012,
+  "sha": "1b6b50fc354bf774f9b74e7244ac542fccc4a3256f689c7da95bdcb34cd0a875"
+ },
+ {
+  "method": "splat",
+  "key": "N15-123",
+  "n": 36870,
+  "path": "inspect80/splat/N15-123/field.ply",
+  "bytes": 2507575,
+  "sha": "5864e49d43661a06652ceaa31c302553a0fbaa8d618a514c96c4d7bf90242b91"
+ },
+ {
+  "method": "splat",
+  "key": "X080-123",
+  "n": 110074,
+  "path": "inspect80/splat/X080-123/field.ply",
+  "bytes": 7485448,
+  "sha": "0393411fef78d02c3c49a09f0ba4f92a4d6ca0222a0188037d77591b85c573b9"
+ },
+ {
+  "method": "splat",
+  "key": "X206-123",
+  "n": 125660,
+  "path": "inspect80/splat/X206-123/field.ply",
+  "bytes": 8545296,
+  "sha": "45b70684b71a8f425593a9cfa334b00a2b6cbd19715e8d9f02f757bc9b3fb977"
+ },
+ {
+  "method": "splat",
+  "key": "H13-123",
+  "n": 88805,
+  "path": "inspect80/splat/H13-123/field.ply",
+  "bytes": 6039155,
+  "sha": "22336fdcc177da4fae3f52525e654bf5543a926c23c19bf5f1173a5abd0f8964"
+ },
+ {
+  "method": "splat",
+  "key": "H15-123",
+  "n": 83184,
+  "path": "inspect80/splat/H15-123/field.ply",
+  "bytes": 5656927,
+  "sha": "2ed729691b8e3f5a9c61d72c8d56a06f1bd6d21a595a31fc3ffff9480390bffe"
+ },
+ {
+  "method": "splat",
+  "key": "X210-123",
+  "n": 128965,
+  "path": "inspect80/splat/X210-123/field.ply",
+  "bytes": 8770036,
+  "sha": "9dca0a0fd9d226d11ec5032e684a94f25956d3e4b42589868501443c9b4fe72a"
+ },
+ {
+  "method": "splat",
+  "key": "X211-123",
+  "n": 46259,
+  "path": "inspect80/splat/X211-123/field.ply",
+  "bytes": 3146027,
+  "sha": "4f14a14607df695b2816da729e914aa33705f8cd701730d2f07cb07dd57c8003"
+ },
+ {
+  "method": "splat",
+  "key": "X216-123",
+  "n": 16785,
+  "path": "inspect80/splat/X216-123/field.ply",
+  "bytes": 1141795,
+  "sha": "7ee225fafcfbc4a95fb203c898cfa649764f2230de29fe989d90c4a58c1486c5"
+ },
+ {
+  "method": "splat",
+  "key": "N12-123",
+  "n": 107668,
+  "path": "inspect80/splat/N12-123/field.ply",
+  "bytes": 7321840,
+  "sha": "68ffb4533ae82988f77de6e1adb8664a019d9005cee5edbd85f03234f0001dc8"
+ },
+ {
+  "method": "splat",
+  "key": "H02-123",
+  "n": 75820,
+  "path": "inspect80/splat/H02-123/field.ply",
+  "bytes": 5156175,
+  "sha": "19231bc28de243b4eacf2a0b5473d621ed563425bcc19018ed44c7e472d8a833"
+ },
+ {
+  "method": "splat",
+  "key": "H04-123",
+  "n": 83121,
+  "path": "inspect80/splat/H04-123/field.ply",
+  "bytes": 5652643,
+  "sha": "6375116d9fd9ab911f7620f89375d78030bfdc501309295918661223636020bb"
+ },
+ {
+  "method": "splat",
+  "key": "X082-2026",
+  "n": 119947,
+  "path": "inspect80/splat/X082-2026/field.ply",
+  "bytes": 8156812,
+  "sha": "b6af34f61820bd5009d4eb1aa826941d7694227458899a6dd33f0f320a5938d3"
+ },
+ {
+  "method": "splat",
+  "key": "N24-2026",
+  "n": 58105,
+  "path": "inspect80/splat/N24-2026/field.ply",
+  "bytes": 3951555,
+  "sha": "8017065ce0473365212514d49d0582d4c63749db4b960e26521d95b8e06b66c7"
+ },
+ {
+  "method": "splat",
+  "key": "H05-2026",
+  "n": 95837,
+  "path": "inspect80/splat/H05-2026/field.ply",
+  "bytes": 6517331,
+  "sha": "98d77e962e4cdefeb1902576fcdbc9ab023899f7cd214731cdbec54a02f93eef"
+ },
+ {
+  "method": "splat",
+  "key": "X214-2026",
+  "n": 54412,
+  "path": "inspect80/splat/X214-2026/field.ply",
+  "bytes": 3700431,
+  "sha": "3833925710ff62c6dc627c075521d5c2d07559a7612de78d694ab2e77c8104ee"
+ },
+ {
+  "method": "splat",
+  "key": "X162-2026",
+  "n": 33388,
+  "path": "inspect80/splat/X162-2026/field.ply",
+  "bytes": 2270799,
+  "sha": "481eb545a8db2a72039b693b720d33c3dcc4875ad1bad8f6a97370cc87b942a8"
+ },
+ {
+  "method": "splat",
+  "key": "H19-2026",
+  "n": 87129,
+  "path": "inspect80/splat/H19-2026/field.ply",
+  "bytes": 5925187,
+  "sha": "0f852c90372559fb7c6abd8265ef44ce97b6c6ccbdd6cddd07afb2bf4e192bc6"
+ },
+ {
+  "method": "splat",
+  "key": "H01-2026",
+  "n": 85270,
+  "path": "inspect80/splat/H01-2026/field.ply",
+  "bytes": 5798775,
+  "sha": "f42b9f9e1afa2ab03ebdb02a8d1c59e3cb0537006e412a250a7c20325a9448c5"
+ },
+ {
+  "method": "splat",
+  "key": "N10-2026",
+  "n": 79045,
+  "path": "inspect80/splat/N10-2026/field.ply",
+  "bytes": 5375475,
+  "sha": "07dc52f29b3ac66b14b86ca278f619e2cb19150880385dde3524d081cb72b1eb"
+ },
+ {
+  "method": "splat",
+  "key": "X106-2026",
+  "n": 101272,
+  "path": "inspect80/splat/X106-2026/field.ply",
+  "bytes": 6886912,
+  "sha": "b028e35b416d0772b77311047b277d6ea9190d20b82a8f27ac0c616fa4c8090c"
+ },
+ {
+  "method": "splat",
+  "key": "X212-2026",
+  "n": 44672,
+  "path": "inspect80/splat/X212-2026/field.ply",
+  "bytes": 3038111,
+  "sha": "583d0c124f3adb6d91cdd81c1160e246d06bf1be1460c2e224893f46632a9d57"
+ },
+ {
+  "method": "splat",
+  "key": "N18-2026",
+  "n": 138019,
+  "path": "inspect80/splat/N18-2026/field.ply",
+  "bytes": 9385708,
+  "sha": "3bd3348745fe184dd8dcac917b6c6b62e64aefed17cd158e190ae67ef5bc91e5"
+ },
+ {
+  "method": "splat",
+  "key": "X217-2026",
+  "n": 37407,
+  "path": "inspect80/splat/X217-2026/field.ply",
+  "bytes": 2544091,
+  "sha": "332d450a6d55f166f3cb53ca1179385da52f11e67f2746f08a9fd109c3d16c38"
+ },
+ {
+  "method": "splat",
+  "key": "X174-2026",
+  "n": 93239,
+  "path": "inspect80/splat/X174-2026/field.ply",
+  "bytes": 6340667,
+  "sha": "891f71e20caf39d0b27daf93103f04eae89575630d8a094c2a4fcdcc06112bc9"
+ },
+ {
+  "method": "splat",
+  "key": "N04-2026",
+  "n": 143122,
+  "path": "inspect80/splat/N04-2026/field.ply",
+  "bytes": 9732712,
+  "sha": "404dc083a631f5a3fb8946ccdcd4be84a0b20f3d1533c2494644696f048a7f11"
+ },
+ {
+  "method": "splat",
+  "key": "N15-2026",
+  "n": 38132,
+  "path": "inspect80/splat/N15-2026/field.ply",
+  "bytes": 2593391,
+  "sha": "a7f17844bd3df4e4107ee7e4ffc310dc402a3636ba8147a4cc275a22417da52e"
+ },
+ {
+  "method": "splat",
+  "key": "X080-2026",
+  "n": 108398,
+  "path": "inspect80/splat/X080-2026/field.ply",
+  "bytes": 7371480,
+  "sha": "209c248bac5b4ae4d6515a84cedc19e4f7e26d41eefd0c274d7013dd56652f35"
+ },
+ {
+  "method": "splat",
+  "key": "X206-2026",
+  "n": 128410,
+  "path": "inspect80/splat/X206-2026/field.ply",
+  "bytes": 8732296,
+  "sha": "c2540f6a3ca8fc8d587abd08f6d77788979429125104715c2ff12bb55c75804c"
+ },
+ {
+  "method": "splat",
+  "key": "H13-2026",
+  "n": 87903,
+  "path": "inspect80/splat/H13-2026/field.ply",
+  "bytes": 5977819,
+  "sha": "b2387bc0568b3bf9e18806ac77b235deb83087eb6617baa2e07e11c5d2ccf7fc"
+ },
+ {
+  "method": "splat",
+  "key": "H15-2026",
+  "n": 83483,
+  "path": "inspect80/splat/H15-2026/field.ply",
+  "bytes": 5677259,
+  "sha": "414db61d81482a2ff34cc7dab3c129e067a2bad9f6ba1181981d2fe71dab72c5"
+ },
+ {
+  "method": "splat",
+  "key": "X210-2026",
+  "n": 129372,
+  "path": "inspect80/splat/X210-2026/field.ply",
+  "bytes": 8797712,
+  "sha": "5d9746b019d2bee04ed6f01c3be7bd89844156e6b680b2213a13c77845b4cf41"
+ },
+ {
+  "method": "splat",
+  "key": "X211-2026",
+  "n": 48721,
+  "path": "inspect80/splat/X211-2026/field.ply",
+  "bytes": 3313443,
+  "sha": "144999150c8a904bd21cccbd6defbb69ef5ae73ceda34a19b1595c0b484e6e42"
+ },
+ {
+  "method": "splat",
+  "key": "X216-2026",
+  "n": 17543,
+  "path": "inspect80/splat/X216-2026/field.ply",
+  "bytes": 1193339,
+  "sha": "c80110e8c9fddd82d36fe1b8546b16f3e73cd7c48f405b81fc1f543df5de82b8"
+ },
+ {
+  "method": "splat",
+  "key": "N12-2026",
+  "n": 101177,
+  "path": "inspect80/splat/N12-2026/field.ply",
+  "bytes": 6880452,
+  "sha": "1ef033412dcbfbf6660c0ee1bc8688364e8a655351c6005074878ed3748f79e8"
+ },
+ {
+  "method": "splat",
+  "key": "H02-2026",
+  "n": 75271,
+  "path": "inspect80/splat/H02-2026/field.ply",
+  "bytes": 5118843,
+  "sha": "0dd69e0940f7c95a5c03cf2b279c65dc72c7ef124e2b97a1c48389733171dbc2"
+ },
+ {
+  "method": "splat",
+  "key": "H04-2026",
+  "n": 82395,
+  "path": "inspect80/splat/H04-2026/field.ply",
+  "bytes": 5603275,
+  "sha": "6f373132b368e23bc5b70d2f5e0027da933b6f87721e03248c3b5cb590b9672c"
+ }
+]
