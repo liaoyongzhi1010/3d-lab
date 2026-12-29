@@ -14,5 +14,15 @@ const {chromium}=require('playwright'),{pathToFileURL}=require('node:url'),path=
  $('mode').value=opt.value;show();await $('pic').decode();if(!$('pic').naturalWidth||!$('info').textContent.includes(data[i].id)||document.body.innerText.includes('NaN'))throw Error('image or metric'); n++}}
  $('next').click();$('prev').click();$('zoom').click();$('zoom').click();return n
  });console.log(n,errors);if(n<26||errors.length)process.exitCode=1
+ await p.goto(pathToFileURL(path.join(__dirname,'review.html')).href);
+ const check=await p.evaluate(async()=>{
+   for (const img of document.images) {img.loading='eager';await img.decode()}
+   return {count:document.querySelectorAll('article').length,imgs:document.images.length,
+           complete:document.body.innerText.includes('24/24') && !document.querySelector('table').innerText.includes('待评'),
+           links:[...document.querySelectorAll('a')].map(a=>a.getAttribute('href')).filter(a=>!a.startsWith('#'))}
+ });
+ const missing=check.links.filter(a=>!require('node:fs').existsSync(path.join(__dirname,a)));
+ console.log('RGB',check.count,check.imgs,check.complete,missing,errors);
+ if(check.count!==6||check.imgs!==7||!check.complete||missing.length||errors.length)process.exitCode=1
  }finally{await browser.close()}
 })()

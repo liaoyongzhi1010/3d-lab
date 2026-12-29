@@ -30,5 +30,7 @@ function show(){let r=data[+$('which').value],file='figures/'+$('mode').value;$(
 function selectItem(i){let r=data[(i+data.length)%data.length];$('which').value=data.indexOf(r);$('mode').innerHTML='';$('mode').add(new Option('几何与深度',r.id+'.jpg'));r.rgb.forEach(file=>$('mode').add(new Option('RGB 种子 '+file.split('-')[1].split('.')[0],file)));show()}
 $('mode').onchange=show;$('which').onchange=()=>selectItem(+$('which').value);$('prev').onclick=()=>selectItem(+$('which').value-1);$('next').onclick=()=>selectItem(+$('which').value+1);$('zoom').onclick=()=>$('pic').classList.toggle('large');selectItem(data.findIndex(r=>r.id==='H05'))
 </script></html>"""
+if (here/'review.html').exists():
+    page=page.replace('</h1>','</h1><p><a href="review.html">查看六件物体的完整六视图、红框、MEt3R 与 LPIPS</a></p>',1)
 page=page.replace("document.getElementById('viewer').scrollIntoView()", "document.getElementById(&quot;viewer&quot;).scrollIntoView()")
 (here/'index.html').write_text(page.replace('DATA',json.dumps(rows,ensure_ascii=False)))

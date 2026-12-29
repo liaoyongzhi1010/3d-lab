@@ -1,0 +1,15 @@
+{
+ "id": "N10",
+ "arm": "B",
+ "seed": 42,
+ "reference": "97cfe74c4a3c36b652f79503df93d44498f308c16e958022c677c0a0b21e2ff8",
+ "depth": "9d23a037c313ed86cf7f7b1af0fa166890adbbae5d4789d9017dc1af8ee913e8",
+ "rgb": "4f0390af3e543249f35bd46063670573acc39694ed3714d02549cdf640788c7b",
+ "steps": 36,
+ "scale": 0.75,
+ "script": "082560e825a76510da0cf908b429d61997180d9df55df194e270716ff01f6259",
+ "device": "NVIDIA RTX A6000",
+ "F_sha": "17d3e0872f06ee441efbb516b80d24f7ff56ee119c4292e04b1eaa663355c8a6",
+ "seconds": 20.34,
+ "peakMiB": 7168
+}
