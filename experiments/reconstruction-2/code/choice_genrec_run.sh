@@ -11,6 +11,8 @@ run(){ "$R/envs/genrec/bin/python" -u "$R/code/ch4/code/choice_genrec.py" "$@"; 
 if [[ "$1" == check ]]; then export CUDA_VISIBLE_DEVICES="";run check;exit; fi
 exec 8>"$R/tmp/gpu.lock"
 flock 8
+limit=37500
+if [[ "${CHOICE_EXTRA:-0}" == 1 ]]; then limit=30100; fi
 for mode in depth generate; do
     if [[ "$1" != all && "$1" != "$mode" ]];then continue;fi
     [[ -s "$R/models/genrec/da3/model.safetensors" && -s "$R/models/genrec/genrec.safetensors" ]]
@@ -18,7 +20,7 @@ for mode in depth generate; do
     while true; do
         free=$(nvidia-smi -i 0 --query-gpu=memory.free --format=csv,noheader,nounits)
         echo "$(date -u) $mode free=$free MiB"
-        if (( free >= 37500 ));then break;fi
+        if (( free >= limit ));then break;fi
         sleep 40
     done
     nice -n 12 "$R/envs/genrec/bin/python" -u "$R/code/ch4/code/choice_genrec.py" "$mode" "${@:2}"

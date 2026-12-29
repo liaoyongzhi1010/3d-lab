@@ -13,7 +13,10 @@ from safetensors.torch import load_file
 cv.setNumThreads(2)
 R=Path(os.environ['R'])
 base=R/'results/choice8'
-srcroot=R/'results/trust7'
+is_extra=os.environ.get('CHOICE_EXTRA')=='1'
+srcroot=base/'extra' if is_extra else R/'results/trust7'
+hq=srcroot/'hq25' if is_extra else R/'results/hq25'
+mem_cap=.46 if is_extra else .59
 weights=R/'models/genrec'
 seed=123
 sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
@@ -26,7 +29,7 @@ def jobs():
         folder=base/name/'genrec';folder.mkdir(parents=True,exist_ok=True)
         p=srcroot/'preflight'/name
         assert sha(p/'source.png')==entry['source_sha']
-        path=R/'results/hq25'/key/'poses.npz'
+        path=hq/key/'poses.npz'
         assert sha(path)==entry['input_pose_sha']
         with np.load(p/'calibration.npz') as f:c=dict(f)
         with np.load(path) as f:t=f['T'][c['indices']].astype('f')
@@ -165,7 +168,7 @@ def generate():
             if key in out:np.save(folder/(key+'.npy'),out[key].float().cpu().numpy())
         write_info(done,tic,entry,output=sha(folder/'final.png'),depth=info['depth_sha'],
                    num_steps=25,guidance=1.5,depth_filter=0.05,attention_query_chunk=8192,
-                   peak_cap=0.59,config=sha(Path('configs/re10k.yaml')),source_only=True)
+                   peak_cap=mem_cap,config=sha(Path('configs/re10k.yaml')),source_only=True)
         del out,rgb,T,K,pics
         torch.cuda.empty_cache()
 
@@ -176,7 +179,7 @@ if __name__=='__main__':
         print('model keys verified',len(build().state_dict()))
     else:
         assert mode in ['depth','generate']
-        torch.cuda.set_per_process_memory_fraction(.59)
+        torch.cuda.set_per_process_memory_fraction(mem_cap)
         print(torch.__version__,torch.cuda.get_device_name(0),mode)
         if mode=='depth':depth()
         else:generate()
