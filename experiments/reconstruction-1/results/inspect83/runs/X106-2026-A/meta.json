@@ -1,0 +1,11 @@
+{
+ "id": "X106",
+ "seed": 2026,
+ "arm": "A",
+ "steps": 36,
+ "reference": "5b2e6f742e515d9959207c85b7a1f20ee3722cdd412a9830d3d7659dfb895728",
+ "rgb": "d5c9c9b13730da634f0dc2f3b68d05b1949da96ec26501ef17a673236fa5b072",
+ "depth": "82cb8617063ff9337079915cddde66626e41dd7ca98544ec78f5a5742ab8abf4",
+ "used_depth": false,
+ "note": "depth only identifies the paired F record. A received no depth input."
+}

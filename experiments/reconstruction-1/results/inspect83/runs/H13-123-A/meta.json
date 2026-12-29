@@ -1,0 +1,11 @@
+{
+ "id": "H13",
+ "seed": 123,
+ "arm": "A",
+ "steps": 36,
+ "reference": "cfd1268517c2975cf49e7538d25f96f57654e5f206f71f5c9f15cd5f751a075b",
+ "rgb": "993e422af9002932e5c3acf201f07689aaa4c1e275d800a9484e618ed7555ff8",
+ "depth": "5e5b9fb3c51d7d97394ec283b4e45b02e403825102c442ada67b0dc2eaedd463",
+ "used_depth": false,
+ "note": "depth only identifies the paired F record. A received no depth input."
+}

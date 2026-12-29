@@ -1,0 +1,13 @@
+{
+ "id": "X082",
+ "seed": 2026,
+ "arm": "A",
+ "tag": "X082-2026-A",
+ "upstream": "inspect80",
+ "adapter_script": "cf737815119ba1e5331823b1920a7dc112f8c974f35193930faeeaa56a367385",
+ "segment": "5ffabc8ffceb1ad828aff75addad1ccff9e80a002948b03248f07c5af4a1798f",
+ "meta": "477a7fac196f69fc1bfb6ffad7c1872b40d2d882a4c780d88589cb86a65e9ca8",
+ "source": "03f7a3c92ff366ab322b340414f454a9d29e17362119c53b29bdbd6dcb28a334",
+ "record": "c4b601c2552e7ff434fa07730653596280aad98eed47f798845f96bbc91badfc",
+ "scores": "1221d2dd8e74acc58d54e9943f70a04a970b58416735156b87b62b1ce4529afc"
+}

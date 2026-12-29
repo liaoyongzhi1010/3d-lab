@@ -1,0 +1,13 @@
+{
+ "id": "H15",
+ "seed": 42,
+ "arm": "A",
+ "tag": "H15-42-A",
+ "upstream": "inspect80",
+ "adapter_script": "cf737815119ba1e5331823b1920a7dc112f8c974f35193930faeeaa56a367385",
+ "segment": "5ffabc8ffceb1ad828aff75addad1ccff9e80a002948b03248f07c5af4a1798f",
+ "meta": "1f287bbfde9e8dd9232b39389c29e0613aa245c48ae225054a30f10c13c965b5",
+ "source": "e5a0f05572fb59a1b375a197a68b76390bfc71dadace53c3af56a53faba19349",
+ "record": "05f4e0d548292267ad0a8d284116fd6e777d176cb192b687a343b8262c68269d",
+ "scores": "e6649b2f5e6bb588e697f42868282ffdc7b2c5e18c41e60c03fbc94320a2b31f"
+}

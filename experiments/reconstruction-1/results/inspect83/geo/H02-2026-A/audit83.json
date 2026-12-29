@@ -1,0 +1,13 @@
+{
+ "id": "H02",
+ "seed": 2026,
+ "arm": "A",
+ "tag": "H02-2026-A",
+ "upstream": "inspect80",
+ "adapter_script": "cf737815119ba1e5331823b1920a7dc112f8c974f35193930faeeaa56a367385",
+ "segment": "5ffabc8ffceb1ad828aff75addad1ccff9e80a002948b03248f07c5af4a1798f",
+ "meta": "82b487450b7c958f19c51a4e7563169e22d99ea55d15910b9af76552ecbd28be",
+ "source": "01177387af104fee18ee3b5252a0dd0893e8c73196fabbcc222a2a383150313f",
+ "record": "1cc8e08c43b7af17a3e356f1e7c62a7e6f26a9b527d7667c6f0789612afcb370",
+ "scores": "ae7acd7dc60eeefa776697999bfcbeba66b4f134eafdc4936fa948a694da1710"
+}

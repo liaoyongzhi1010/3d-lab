@@ -1,0 +1,13 @@
+{
+ "id": "X211",
+ "seed": 2026,
+ "arm": "A",
+ "tag": "X211-2026-A",
+ "upstream": "inspect80",
+ "adapter_script": "cf737815119ba1e5331823b1920a7dc112f8c974f35193930faeeaa56a367385",
+ "segment": "5ffabc8ffceb1ad828aff75addad1ccff9e80a002948b03248f07c5af4a1798f",
+ "meta": "20e9023318b9e242ce7985c85887f7fe49e16f6df1f12b54f3b1ca84ef4cc32a",
+ "source": "bcf16790ddbc4febb21a08c7c183ada7f336cdf5b9b1f7ee9fa8118196cb641f",
+ "record": "39644e0c45b6366447641f976df357d6116013444db79414e2ce56f19ba1c8c5",
+ "scores": "81e1f2623df7213f7d5116dcfdb712dc3b7350aa1b65e18efbf3a147431c0df1"
+}

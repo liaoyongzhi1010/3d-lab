@@ -1,0 +1,11 @@
+{
+ "id": "N18",
+ "seed": 123,
+ "arm": "A",
+ "steps": 36,
+ "reference": "c63229fb43043a73bab7763699cb238adcdfaa3c90c94b6507d1cb9c7163771b",
+ "rgb": "56e9b47ae8c6e6d9a6694943b43827d9b37e5ce16b00898f56366d0f6ec199ed",
+ "depth": "375015d47d3c45d3a0ef527b24110a5b76b7b0500aad228d2aac0b303f3320ef",
+ "used_depth": false,
+ "note": "depth only identifies the paired F record. A received no depth input."
+}

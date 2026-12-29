@@ -1,0 +1,13 @@
+{
+ "id": "N18",
+ "seed": 42,
+ "arm": "A",
+ "tag": "N18-42-A",
+ "upstream": "inspect80",
+ "adapter_script": "cf737815119ba1e5331823b1920a7dc112f8c974f35193930faeeaa56a367385",
+ "segment": "5ffabc8ffceb1ad828aff75addad1ccff9e80a002948b03248f07c5af4a1798f",
+ "meta": "7d792fa9ea60bade8ec4b16322920d65db71e2e856d9ea80b7c290cda6d0544c",
+ "source": "ae50b6294672247bfe02b4cb03a41b971c86fef682ea05a5cd917a2ab7d16c0e",
+ "record": "cf1c1e71daba5534419dd01dbf60d5f5d8f683878b112d5ff541fa703ff54633",
+ "scores": "647773db3e0bb98f107b47aa8f3734264d6f288bc28312fe61d45e40a3944b4c"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "X162",
+ "seed": 42,
+ "arm": "A",
+ "tag": "X162-42-A",
+ "upstream": "inspect80",
+ "adapter_script": "cf737815119ba1e5331823b1920a7dc112f8c974f35193930faeeaa56a367385",
+ "segment": "5ffabc8ffceb1ad828aff75addad1ccff9e80a002948b03248f07c5af4a1798f",
+ "meta": "e636205647e2bbf84f7369c58f7f1ffa278cd7cc575436275ea4f6186cc3dc4a",
+ "source": "597ba19193f4372086114c0d51e1fdc123426ac4823bdf0e2515692255e6bf31",
+ "record": "9abdc56a21360dd7ae92389ea654e22a346ab67e340966a5406347485f4ad757",
+ "scores": "641f7379c0135ca5793349b11a24d0c3d2d27e7e9c951d32c7bdfa7a3fd66bee"
+}

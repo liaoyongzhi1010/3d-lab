@@ -1,0 +1,13 @@
+{
+ "id": "H19",
+ "seed": 42,
+ "arm": "A",
+ "tag": "H19-42-A",
+ "upstream": "inspect80",
+ "adapter_script": "cf737815119ba1e5331823b1920a7dc112f8c974f35193930faeeaa56a367385",
+ "segment": "5ffabc8ffceb1ad828aff75addad1ccff9e80a002948b03248f07c5af4a1798f",
+ "meta": "aadf836a4ff5371b6a81f2259a3c8d88c4f34b6cec062d15f02dc46cea5ad402",
+ "source": "ea862e6921d18763c910b49b8a9b679c3019f4974260d842e5af21f9e250f4c0",
+ "record": "3522c33a74b12a44cc49a672e1c819f99bb1ccb1a2589b7896353eb69e70b130",
+ "scores": "0185d909aa76ab9a2f38a42d652930396486e32efb699ad695bb53597d955968"
+}

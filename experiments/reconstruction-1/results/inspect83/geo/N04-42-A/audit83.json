@@ -1,0 +1,13 @@
+{
+ "id": "N04",
+ "seed": 42,
+ "arm": "A",
+ "tag": "N04-42-A",
+ "upstream": "inspect80",
+ "adapter_script": "cf737815119ba1e5331823b1920a7dc112f8c974f35193930faeeaa56a367385",
+ "segment": "5ffabc8ffceb1ad828aff75addad1ccff9e80a002948b03248f07c5af4a1798f",
+ "meta": "ef4cd3678254a4ff0bcf92e32d53c2352c646901fcfb47d46ab13c3e852479e0",
+ "source": "bdb04558d12978755f7e701cfcf57a9d5212fedea50aae84a3d549e259ac9cac",
+ "record": "83231b14fb000d07a3bb0193425955fcd71abecdfd67cf4b404af2d605b9852c",
+ "scores": "8a16626c1812448b6f1eb33d73b1b394ab397ca53d45ae0e516cc377bc4e306c"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "X206",
+ "seed": 2026,
+ "arm": "A",
+ "tag": "X206-2026-A",
+ "upstream": "inspect80",
+ "adapter_script": "cf737815119ba1e5331823b1920a7dc112f8c974f35193930faeeaa56a367385",
+ "segment": "5ffabc8ffceb1ad828aff75addad1ccff9e80a002948b03248f07c5af4a1798f",
+ "meta": "79423ceb7a0c7bae26c72b8417d23575afbc7231237e603ec30fc41a54ef1579",
+ "source": "7be926a8a3daff5c99f14501e5a7186edb90cbd6c4f0c4fae0a15d27e835b444",
+ "record": "9b2f279fa6d83fab973eae5f5c62a094412fe3b07f694f96c551cff77bf6e766",
+ "scores": "ad1ad5f42b2ca54bdaac86ef81e68c0f8d7c1d3378785b65cfdb2bc3debf2a13"
+}

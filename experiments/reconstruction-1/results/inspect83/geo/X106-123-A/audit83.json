@@ -1,0 +1,13 @@
+{
+ "id": "X106",
+ "seed": 123,
+ "arm": "A",
+ "tag": "X106-123-A",
+ "upstream": "inspect80",
+ "adapter_script": "cf737815119ba1e5331823b1920a7dc112f8c974f35193930faeeaa56a367385",
+ "segment": "5ffabc8ffceb1ad828aff75addad1ccff9e80a002948b03248f07c5af4a1798f",
+ "meta": "bb06fbcd6fa154c8235536ff58aa62d4eb3c60508cd5f184abcf4f74e6978eee",
+ "source": "b31103d35f006c18c09b2ebba7d4b54b1fbb3a5275016b6dc9b87628c8e79980",
+ "record": "0ca9ffdcd96a1281984f6c350dd8e30879e4ed8bfd45a702fc6d11dac43ded2e",
+ "scores": "ba5ce7fd6edc83f9d8262223482426bffa43334deb82a69ae0ff1659db38324a"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "X211",
+ "seed": 123,
+ "arm": "A",
+ "steps": 36,
+ "reference": "9d40fa3725d3a45a239b428fe892cac7712823870a3e926411c830fca1255bd1",
+ "rgb": "d7e17c47b101a7bfbb56c050d06e7c4185c3dac60d3064e5b8345b7377cb23c5",
+ "depth": "021884fb6c91f5661580d9dacc9db8a540704834746a95757833090686bb1e0e",
+ "used_depth": false,
+ "note": "depth only identifies the paired F record. A received no depth input."
+}

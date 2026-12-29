@@ -1,0 +1,13 @@
+{
+ "id": "N15",
+ "seed": 123,
+ "arm": "A",
+ "tag": "N15-123-A",
+ "upstream": "inspect80",
+ "adapter_script": "cf737815119ba1e5331823b1920a7dc112f8c974f35193930faeeaa56a367385",
+ "segment": "5ffabc8ffceb1ad828aff75addad1ccff9e80a002948b03248f07c5af4a1798f",
+ "meta": "a0e6bf2101fabfcde8c185e3452700e364ad400033a1e325c89a6380c73dcf97",
+ "source": "c5069bee50029cc3ad00030a6be1be3e63aa31f18d83939bd1f00b6eaf565045",
+ "record": "8cc36ba9f6a60eb8d839eb2c2f0618e041323ab0fc34d81ac70dbd1e2755906c",
+ "scores": "f4b877a25e047e9a2ef7a0ac683658135fe707eee8a4750ba510718ae645c5ea"
+}

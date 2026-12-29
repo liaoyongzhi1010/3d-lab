@@ -1,0 +1,13 @@
+{
+ "id": "H15",
+ "seed": 2026,
+ "arm": "A",
+ "tag": "H15-2026-A",
+ "upstream": "inspect80",
+ "adapter_script": "cf737815119ba1e5331823b1920a7dc112f8c974f35193930faeeaa56a367385",
+ "segment": "5ffabc8ffceb1ad828aff75addad1ccff9e80a002948b03248f07c5af4a1798f",
+ "meta": "a2547ed34e349a115c48e0b24fc04f8c2b7c64321987d41adfd5323c34eb104a",
+ "source": "4302fd2ac1082df6e70653edd3c0a83e46ccc9798553ecfdc4918c6812ee72c7",
+ "record": "2fe50d960deb6483df2c84bf3278288f4a1c08ffb781de21b9368ff1042f794a",
+ "scores": "0773795a7b4d398f3a15e24139e3c4b084b2ef64a4e9453fef99840e68b228ee"
+}

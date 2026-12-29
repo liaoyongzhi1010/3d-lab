@@ -1,0 +1,13 @@
+{
+ "id": "X217",
+ "seed": 123,
+ "arm": "A",
+ "tag": "X217-123-A",
+ "upstream": "inspect80",
+ "adapter_script": "cf737815119ba1e5331823b1920a7dc112f8c974f35193930faeeaa56a367385",
+ "segment": "5ffabc8ffceb1ad828aff75addad1ccff9e80a002948b03248f07c5af4a1798f",
+ "meta": "2b2ef555326c3120eb1a8de9addc9ce64ab204085bc9f960433bf54a64913bfe",
+ "source": "9ad1a6f320ba6e7721bf866fce3a05684e33f172493813663f2f96b40f5e933c",
+ "record": "8d8f69352910e05e4670af8df23e4b0c416dee56e64bdd0f98fb63192cd5ea5b",
+ "scores": "2b001253fb538d552ff21ab5bac6f585ae1c6cb158974903bf394781b3bec2f0"
+}

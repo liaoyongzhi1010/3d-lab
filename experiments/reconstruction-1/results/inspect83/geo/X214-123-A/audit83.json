@@ -1,0 +1,13 @@
+{
+ "id": "X214",
+ "seed": 123,
+ "arm": "A",
+ "tag": "X214-123-A",
+ "upstream": "inspect80",
+ "adapter_script": "cf737815119ba1e5331823b1920a7dc112f8c974f35193930faeeaa56a367385",
+ "segment": "5ffabc8ffceb1ad828aff75addad1ccff9e80a002948b03248f07c5af4a1798f",
+ "meta": "39d33163d33c5bb9841dd5506294c36f6128ecac850abc4773595d4722e7ac0e",
+ "source": "d3c8cb2c38ca30fcef53a9a0caa316896e52ea6d32d5f5a18139aefc09217459",
+ "record": "cdf81500351663f1d4b63f1f5948624abe79a5ab74de4a0700da3b4af96d2369",
+ "scores": "890f09e698f69146ae5235c73df16f5b560960aea763f80548d94cc721ef52ef"
+}

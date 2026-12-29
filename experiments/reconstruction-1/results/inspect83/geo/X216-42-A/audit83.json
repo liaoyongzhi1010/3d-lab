@@ -1,0 +1,13 @@
+{
+ "id": "X216",
+ "seed": 42,
+ "arm": "A",
+ "tag": "X216-42-A",
+ "upstream": "inspect80",
+ "adapter_script": "cf737815119ba1e5331823b1920a7dc112f8c974f35193930faeeaa56a367385",
+ "segment": "5ffabc8ffceb1ad828aff75addad1ccff9e80a002948b03248f07c5af4a1798f",
+ "meta": "1482b43d60bb6a0c7a4581d09ad6a2898edb0bd6b7370d1266df054c5430b56c",
+ "source": "c5713ac9b37ead8d0a57a90bec03950762063856b101b36a98f0d98a6df8a09c",
+ "record": "7bbe183d917d6ead3d1cdd0d015557122b21baf172c81e434b4e832f107d2a17",
+ "scores": "b24d8f616b2b490a055a3d6f187f71728c8a7daac01fa753f692993d183d7e09"
+}

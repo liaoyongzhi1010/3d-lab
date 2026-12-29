@@ -1,0 +1,13 @@
+{
+ "id": "H13",
+ "seed": 42,
+ "arm": "A",
+ "tag": "H13-42-A",
+ "upstream": "inspect80",
+ "adapter_script": "cf737815119ba1e5331823b1920a7dc112f8c974f35193930faeeaa56a367385",
+ "segment": "5ffabc8ffceb1ad828aff75addad1ccff9e80a002948b03248f07c5af4a1798f",
+ "meta": "3a1f645ed943855bf0405d810e5ec12eb9ba1b57dd32e4ca5681b29c6abfdc87",
+ "source": "dc44f4808206c42019dd228df3765c02fba7eca5badc0d643a532f6988154ae5",
+ "record": "7fab7980ed8012f4475372c7f29acc161bc740138e7b63660cd1ac146c6a4fa7",
+ "scores": "a7781ae4b85400f3152be56e9dcfcf82d24fe7637a212737ce6ae9bf8ec6edda"
+}
