@@ -1,0 +1,36 @@
+{
+  "id": "N18",
+  "field": "975fe724a49e587a1ffbb0dd2d2bdb201a582a0f802e8b6ceac54c95203c9d7b",
+  "depth": "375015d47d3c45d3a0ef527b24110a5b76b7b0500aad228d2aac0b303f3320ef",
+  "reference": "c63229fb43043a73bab7763699cb238adcdfaa3c90c94b6507d1cb9c7163771b",
+  "input": "1a59827a11062061825a0065058e75a028bf865b4dfeb91b2a4fb56cdbf8759f",
+  "source_iou": 0.9540296100005761,
+  "reference_offset": [
+    26,
+    -16
+  ],
+  "reference_side": 640,
+  "foreground_identical": true,
+  "replay_depth_mae8": 2.27864584303461e-05,
+  "source_enabled": true,
+  "20": {
+    "visible": 149,
+    "occluded": 1027,
+    "outside": 0,
+    "unknown": 979,
+    "query_count": 431,
+    "any_neighbor": 138,
+    "reference_visible": 66,
+    "reference_occluded": 110
+  },
+  "40": {
+    "visible": 834,
+    "occluded": 4441,
+    "outside": 0,
+    "unknown": 3765,
+    "query_count": 1808,
+    "any_neighbor": 741,
+    "reference_visible": 352,
+    "reference_occluded": 464
+  }
+}

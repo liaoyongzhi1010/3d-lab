@@ -1,0 +1,36 @@
+{
+  "id": "X214",
+  "field": "61d53a30484df181e30f12cf09f89d605d8e5bba6de9c7af24f5aac364139244",
+  "depth": "1ec99427c04d91d8544c579cb6eb93c9020bda641d2b888eaa697ef417b1516c",
+  "reference": "ce6fb1e7241563550035f3f5124c666b88335318576ad2fdf69629280e2200af",
+  "input": "c9163dae6a976a237ac0e0bcc3cf435d6803166454116d2ee7407aab95fed0a0",
+  "source_iou": 0.9084023668639053,
+  "reference_offset": [
+    -120,
+    -145
+  ],
+  "reference_side": 392,
+  "foreground_identical": true,
+  "replay_depth_mae8": 9.765624781721272e-06,
+  "source_enabled": true,
+  "20": {
+    "visible": 168,
+    "occluded": 243,
+    "outside": 0,
+    "unknown": 239,
+    "query_count": 130,
+    "any_neighbor": 108,
+    "reference_visible": 22,
+    "reference_occluded": 82
+  },
+  "40": {
+    "visible": 835,
+    "occluded": 1055,
+    "outside": 0,
+    "unknown": 860,
+    "query_count": 550,
+    "any_neighbor": 473,
+    "reference_visible": 126,
+    "reference_occluded": 318
+  }
+}

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第三章 · 跨视图注意力实验</title>
+<style>
+*{box-sizing:border-box}body{background:#f2f6f8;color:#163047;margin:0;font:16px/1.65 -apple-system,system-ui,sans-serif}
+main{max-width:1420px;margin:0 auto;padding:28px clamp(12px,3.2vw,44px)}
+nav,.bar,.buttons,.controls,footer{display:flex;gap:9px 16px;align-items:center;flex-wrap:wrap}
+.bar{justify-content:space-between}.buttons,.controls{gap:8px}nav,footer{font-size:15px}
+a{color:#125d99;text-underline-offset:4px}.brand{color:#167369;font-weight:600;letter-spacing:1px;font-size:14px}
+h1,h2,h3{line-height:1.4;margin:8px 0 10px}h1{font-size:clamp(24px,3vw,36px)}h2{font-size:22px}h3{font-size:18px;margin-top:20px}
+p{margin:10px 0}.summary{max-width:78em}.note,small,#count{color:#4e6578;font-size:14px}
+section{background:white;border:1px solid #d6e0e7;border-radius:12px;margin-top:20px;padding:clamp(12px,2vw,23px)}
+button,select{font:inherit;font-size:15px;border-radius:7px;background:#fff;color:#15364f;border:1px solid #bacbd6;min-height:38px;padding:5px 12px;cursor:pointer}
+button:disabled{opacity:.55;cursor:default}button[aria-pressed=true]{background:#124861;color:white;border-color:#124861}
+button:not(:disabled):hover,select:hover{border-color:#167369}
+*:focus-visible{outline:3px solid #1e80be;outline-offset:2px}select{max-width:100%;min-width:0}
+#count,#scores,table{font-variant-numeric:tabular-nums}#count{margin:0 6px}
+.controls{border-top:1px solid #dce5eb;margin:12px 0;padding-top:14px}#open{margin-left:6px}
+#scores{font-size:14px;margin:6px 0;color:#125952}#frame{overflow:auto;border-top:1px solid #e5ecef}
+#frame img{display:block;max-width:100%;height:auto;margin:auto}#frame.full{max-height:81vh}#frame.full img{max-width:none}
+.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-size:15px;white-space:nowrap;text-align:right}
+th{background:#edf4f7;font-weight:500}td,th{padding:9px 12px;border-bottom:1px solid #dbe5eb}td:first-child,th:first-child{text-align:left;font-weight:600}
+small{display:block;font-size:13px}footer{padding:7px 0}#files{margin-bottom:12px}
+@media(max-width:640px){.controls select{width:100%}button,select{min-height:44px;padding:6px 9px}#open{margin-left:0}.buttons{flex-wrap:wrap}#count{margin:0}.note{font-size:13px}}
+</style></head><body><main>
+<div class="bar"><span class="brand">第三章　/　Zero123++ v1.1　·　A6000</span>
+<nav><a href="#viewer">看原图</a><a href="#results">配对指标</a><a href="#files">实验数据</a><a href="README.md">实验说明</a></nav></div>
+<h1>跨视图注意力与局部结构冲突</h1>
+<p class="summary">保留 F。单层注意力干预没有稳定超过固定深度引导。<br>O 相比 F 的 MEt3R 均值下降 0.00097，LPIPS 上升 0.00025。仅 2 / 18 对同时改善，六件物体都未连续三个种子取得双指标改善。替换为归档 F 时，MEt3R 的均值变化方向反转。<br>玩偶后脑对输入眼部的过度关注与错误相关。C、O 都未清除原有的 12 处眼样斑。椅背种子 42 的 V2 六根、V5 七根冲突仍在。</p>
+<section id="viewer"><div class="bar"><div class="buttons" role="group" aria-label="图像类别"><button data-set="rgb">四组对照 18 / 18</button><button data-set="parts">三种子局部放大 3</button><button data-set="map">注意力热图 11</button><button data-set="time">去噪轨迹</button><button data-set="coverage">干预范围</button><button data-set="effect">干预前后</button></div><span id="count"></span></div>
+<div class="controls" id="controls"><select id="choice" aria-label="物体、机位和种子"></select>
+<button id="prev">上一组</button><button id="next">下一组</button><button id="zoom" aria-pressed="false">原尺寸</button>
+<a id="open" target="_blank" rel="noopener">打开原图 ↗</a></div>
+<p id="caption" class="note"></p><div id="scores" aria-live="polite"></div>
+<div id="frame"><img id="plot" alt="实验对照图"></div>
+<noscript>切换图像需允许本地 JavaScript 运行。</noscript>
+</section>
+<section id="results"><h2>同一输入、同一种子的配对结果</h2><div class="buttons"><button data-group="all" aria-pressed="true">全部物体</button><button data-group="toys" aria-pressed="false">玩偶</button><button data-group="other" aria-pressed="false">其他物体</button></div><div id="stat-all"><p>6 件物体　·　18 个同种子配对</p><div class='scroll'><table><thead><tr><th scope='col'>方法</th><th scope='col'>MEt3R ↓</th><th scope='col'>LPIPS ↓</th><th scope='col'>重叠率</th><th scope='col'>轮廓 IoU</th></tr></thead><tbody><tr><td>A　无引导</td><td>0.24644</td><td>0.21023</td><td>42.45%</td><td>0.5049</td></tr><tr><td>F　固定深度</td><td>0.24607</td><td>0.10536</td><td>43.59%</td><td>0.6936</td></tr><tr><td>C　几何对应</td><td>0.24724</td><td>0.10551</td><td>43.77%</td><td>0.6920</td></tr><tr><td>O　共视约束</td><td>0.24510</td><td>0.10561</td><td>43.65%</td><td>0.6932</td></tr></tbody></table></div><h3>配对差值与 95% 区间</h3><div class='scroll'><table><thead><tr><th scope='col'>比较</th><th scope='col'>Δ MEt3R</th><th scope='col'>Δ LPIPS</th><th scope='col'>两项均降低</th><th scope='col'>像素相同</th><th scope='col'>三个种子均改善</th></tr></thead><tbody><tr><td>F → O</td><td><b>-0.00097</b><small>[-0.00992, +0.00491]</small></td><td><b>+0.00025</b><small>[-0.00005, +0.00061]</small></td><td>2 / 18</td><td>0</td><td>0 / 6</td></tr><tr><td>C → O</td><td><b>-0.00214</b><small>[-0.00501, +0.00102]</small></td><td><b>+0.00010</b><small>[-0.00026, +0.00046]</small></td><td>4 / 18</td><td>0</td><td>0 / 6</td></tr></tbody></table></div></div><div id="stat-toys" hidden><p>3 件物体　·　9 个同种子配对</p><div class='scroll'><table><thead><tr><th scope='col'>方法</th><th scope='col'>MEt3R ↓</th><th scope='col'>LPIPS ↓</th><th scope='col'>重叠率</th><th scope='col'>轮廓 IoU</th></tr></thead><tbody><tr><td>A　无引导</td><td>0.23114</td><td>0.20270</td><td>43.68%</td><td>0.6046</td></tr><tr><td>F　固定深度</td><td>0.19955</td><td>0.11187</td><td>44.49%</td><td>0.7658</td></tr><tr><td>C　几何对应</td><td>0.20460</td><td>0.11191</td><td>44.38%</td><td>0.7659</td></tr><tr><td>O　共视约束</td><td>0.20361</td><td>0.11242</td><td>44.11%</td><td>0.7658</td></tr></tbody></table></div><h3>配对差值与 95% 区间</h3><div class='scroll'><table><thead><tr><th scope='col'>比较</th><th scope='col'>Δ MEt3R</th><th scope='col'>Δ LPIPS</th><th scope='col'>两项均降低</th><th scope='col'>像素相同</th><th scope='col'>三个种子均改善</th></tr></thead><tbody><tr><td>F → O</td><td><b>+0.00406</b><small>[+0.00165, +0.00654]</small></td><td><b>+0.00055</b><small>[+0.00008, +0.00114]</small></td><td>0 / 9</td><td>0</td><td>0 / 3</td></tr><tr><td>C → O</td><td><b>-0.00099</b><small>[-0.00353, +0.00388]</small></td><td><b>+0.00051</b><small>[+0.00027, +0.00083]</small></td><td>1 / 9</td><td>0</td><td>0 / 3</td></tr></tbody></table></div></div><div id="stat-other" hidden><p>3 件物体　·　9 个同种子配对</p><div class='scroll'><table><thead><tr><th scope='col'>方法</th><th scope='col'>MEt3R ↓</th><th scope='col'>LPIPS ↓</th><th scope='col'>重叠率</th><th scope='col'>轮廓 IoU</th></tr></thead><tbody><tr><td>A　无引导</td><td>0.26174</td><td>0.21776</td><td>41.21%</td><td>0.4052</td></tr><tr><td>F　固定深度</td><td>0.29259</td><td>0.09885</td><td>42.70%</td><td>0.6214</td></tr><tr><td>C　几何对应</td><td>0.28987</td><td>0.09911</td><td>43.16%</td><td>0.6182</td></tr><tr><td>O　共视约束</td><td>0.28658</td><td>0.09880</td><td>43.20%</td><td>0.6205</td></tr></tbody></table></div><h3>配对差值与 95% 区间</h3><div class='scroll'><table><thead><tr><th scope='col'>比较</th><th scope='col'>Δ MEt3R</th><th scope='col'>Δ LPIPS</th><th scope='col'>两项均降低</th><th scope='col'>像素相同</th><th scope='col'>三个种子均改善</th></tr></thead><tbody><tr><td>F → O</td><td><b>-0.00601</b><small>[-0.02272, +0.00537]</small></td><td><b>-0.00005</b><small>[-0.00026, +0.00008]</small></td><td>2 / 9</td><td>0</td><td>0 / 3</td></tr><tr><td>C → O</td><td><b>-0.00329</b><small>[-0.00791, +0.00162]</small></td><td><b>-0.00031</b><small>[-0.00056, -0.00005]</small></td><td>3 / 9</td><td>0</td><td>0 / 3</td></tr></tbody></table></div></div><p class="note">只计入已取得四组评分的配对。先在物体内平均，再对物体等权。差值为 O 减去前一组，负值表示误差降低。区间按物体重采样。最后一列只统计三个种子均已评分的物体，并要求每次两项都改善。</p></section>
+<section id="files"><h2>实验记录</h2><footer><a href="README.md">实验说明</a><a href="protocol.md">预定方案</a><a href="labels.md">局部判读</a><a href="four-means.csv">四组均值</a><a href="four-deltas.csv">配对差值</a><a href="four.csv">逐种子结果</a><a href="four-views.csv">逐机位分数</a><a href="local.csv">红框统计</a><a href="proof.csv">干预前后注意力</a><a href="diagnostic75.csv">注意力明细</a><a href="paired75.csv">同物体配对</a><a href="trajectory.csv">去噪轨迹</a><a href="coverage.csv">干预覆盖</a><a href="profile75.csv">层与步数</a><a href="per_layer75.csv">逐层明细</a><a href="chair.csv">椅背前后核对</a><a href="with-archived-F.csv">历史 F 对照</a><a href="sensitivity.csv">逐件排除复核</a></footer>
+<p class="note">打开本地 index.html 即可浏览。选择图像类别和物体，或用左右方向键切换。移动图册时请保留同目录下的图片与数据文件。</p></section>
+</main>
+<script>
+(()=>{
+const sets={"rgb": [{"path": "comparisons/H05-123.jpg", "name": "H05　举手玩偶　种子 123", "score": "MEt3R / LPIPS　A　0.25172 / 0.19720　·　F　0.21812 / 0.10538　·　C　0.22817 / 0.10599　·　O　0.22943 / 0.10634"}, {"path": "comparisons/H05-42.jpg", "name": "H05　举手玩偶　种子 42", "score": "MEt3R / LPIPS　A　0.25068 / 0.18761　·　F　0.21868 / 0.09877　·　C　0.20952 / 0.09819　·　O　0.22015 / 0.09910"}, {"path": "comparisons/H05-2026.jpg", "name": "H05　举手玩偶　种子 2026", "score": "MEt3R / LPIPS　A　0.21344 / 0.18952　·　F　0.19920 / 0.09746　·　C　0.20629 / 0.09752　·　O　0.20604 / 0.09750"}, {"path": "comparisons/H01-123.jpg", "name": "H01　正面挥手　种子 123", "score": "MEt3R / LPIPS　A　0.29061 / 0.25675　·　F　0.17676 / 0.12329　·　C　0.18496 / 0.12297　·　O　0.17937 / 0.12313"}, {"path": "comparisons/H01-42.jpg", "name": "H01　正面挥手　种子 42", "score": "MEt3R / LPIPS　A　0.23596 / 0.22560　·　F　0.19896 / 0.12673　·　C　0.20752 / 0.12679　·　O　0.19895 / 0.12709"}, {"path": "comparisons/H01-2026.jpg", "name": "H01　正面挥手　种子 2026", "score": "MEt3R / LPIPS　A　0.28687 / 0.23922　·　F　0.17212 / 0.12065　·　C　0.17025 / 0.12033　·　O　0.17446 / 0.12068"}, {"path": "comparisons/H19-123.jpg", "name": "H19　反向举臂玩偶　种子 123", "score": "MEt3R / LPIPS　A　0.16830 / 0.16548　·　F　0.18610 / 0.11345　·　C　0.20412 / 0.11348　·　O　0.19360 / 0.11358"}, {"path": "comparisons/H19-42.jpg", "name": "H19　反向举臂玩偶　种子 42", "score": "MEt3R / LPIPS　A　0.18533 / 0.16425　·　F　0.20591 / 0.10961　·　C　0.22025 / 0.11073　·　O　0.22613 / 0.11104"}, {"path": "comparisons/H19-2026.jpg", "name": "H19　反向举臂玩偶　种子 2026", "score": "MEt3R / LPIPS　A　0.19734 / 0.19862　·　F　0.22012 / 0.11144　·　C　0.21035 / 0.11121　·　O　0.20440 / 0.11330"}, {"path": "comparisons/X082-123.jpg", "name": "X082　六柱椅背　种子 123", "score": "MEt3R / LPIPS　A　0.40454 / 0.25422　·　F　0.46121 / 0.09349　·　C　0.44891 / 0.09498　·　O　0.45726 / 0.09355"}, {"path": "comparisons/X082-42.jpg", "name": "X082　六柱椅背　种子 42", "score": "MEt3R / LPIPS　A　0.39680 / 0.28413　·　F　0.37383 / 0.07857　·　C　0.40253 / 0.07860　·　O　0.37756 / 0.07879"}, {"path": "comparisons/X082-2026.jpg", "name": "X082　六柱椅背　种子 2026", "score": "MEt3R / LPIPS　A　0.46283 / 0.27279　·　F　0.38864 / 0.07962　·　C　0.41208 / 0.08001　·　O　0.40498 / 0.07958"}, {"path": "comparisons/N24-123.jpg", "name": "N24　五齿工具　种子 123", "score": "MEt3R / LPIPS　A　0.16169 / 0.10659　·　F　0.19391 / 0.08371　·　C　0.19385 / 0.08502　·　O　0.19866 / 0.08443"}, {"path": "comparisons/N24-42.jpg", "name": "N24　五齿工具　种子 42", "score": "MEt3R / LPIPS　A　0.18790 / 0.07549　·　F　0.26105 / 0.08152　·　C　0.25895 / 0.08222　·　O　0.25674 / 0.08166"}, {"path": "comparisons/N24-2026.jpg", "name": "N24　五齿工具　种子 2026", "score": "MEt3R / LPIPS　A　0.17816 / 0.08529　·　F　0.23618 / 0.08771　·　C　0.23146 / 0.08583　·　O　0.23372 / 0.08607"}, {"path": "comparisons/X162-123.jpg", "name": "X162　恐龙　种子 123", "score": "MEt3R / LPIPS　A　0.18783 / 0.29812　·　F　0.22329 / 0.11346　·　C　0.20492 / 0.11367　·　O　0.19820 / 0.11355"}, {"path": "comparisons/X162-42.jpg", "name": "X162　恐龙　种子 42", "score": "MEt3R / LPIPS　A　0.18180 / 0.28731　·　F　0.30324 / 0.15661　·　C　0.27678 / 0.15668　·　O　0.27188 / 0.15669"}, {"path": "comparisons/X162-2026.jpg", "name": "X162　恐龙　种子 2026", "score": "MEt3R / LPIPS　A　0.19415 / 0.29592　·　F　0.19194 / 0.11496　·　C　0.17940 / 0.11493　·　O　0.18023 / 0.11490"}], "map": [{"path": "boards/H05-v4-42-123.jpg", "name": "H05　举手玩偶　V4　种子 42 和 123", "score": ""}, {"path": "boards/H05-v5-42-123.jpg", "name": "H05　举手玩偶　V5　种子 42 和 123", "score": ""}, {"path": "boards/H01-v3-2026-42.jpg", "name": "H01　正面挥手　V3　种子 2026 和 42", "score": ""}, {"path": "boards/H01-v4-2026-42.jpg", "name": "H01　正面挥手　V4　种子 2026 和 42", "score": ""}, {"path": "boards/H19-v2-42-123.jpg", "name": "H19　反向举臂玩偶　V2　种子 42 和 123", "score": ""}, {"path": "boards/X082-v4-42-123.jpg", "name": "X082　六柱椅背　V4　种子 42 和 123", "score": ""}, {"path": "boards/N24-v5-42-123.jpg", "name": "N24　五齿工具　V5　种子 42 和 123", "score": ""}, {"path": "boards/X162-v5-2026-42.jpg", "name": "X162　恐龙　V5　种子 2026 和 42", "score": ""}, {"path": "boards/H14-v4-42-123.jpg", "name": "H14　伸手玩偶　V4　种子 42 和 123", "score": ""}, {"path": "boards/H15-v5-2026-123.jpg", "name": "H15　侧面举臂　V5　种子 2026 和 123", "score": ""}, {"path": "boards/N10-v5-42-123.jpg", "name": "N10　五灯支架　V5　种子 42 和 123", "score": ""}], "time": [{"path": "trajectory.png", "name": "不同去噪步的局部注意力", "score": ""}], "coverage": [{"path": "coverage.png", "name": "六件物体的红框查询点", "score": ""}], "effect": [{"path": "effect.png", "name": "同一次去噪中眼部注意力的变化", "score": ""}], "parts": [{"path": "toys.jpg", "name": "玩偶　·　同机位三种子", "score": ""}, {"path": "parts.jpg", "name": "其他类别　·　同机位三种子", "score": ""}, {"path": "chair.png", "name": "椅背　·　前后机位三种子", "score": ""}]}, get=id=>document.getElementById(id);
+const labels={rgb:'A 无引导　·　F 固定深度　·　C 几何对应，未检查遮挡　·　O 共视约束　·　GT 仅供核对。红框标出同一局部区域。',
+parts:'同一物体、同一机位的三个种子。局部放大用于核对变化，遮挡与部件朝向请结合完整六视图判断。',
+map:'红框为固定引导 F 的查询区域。带青框的样例另标出参考图的眼部。每张图内两个种子共用色阶。注意力分布不能单独证明因果。',
+coverage:'青色实点表示 O 直接干预的查询位置。分母含框内的背景点，不能据此判断修复成功率。',
+effect:'三组重放。右图比较同一去噪轨迹、同一层调节前后的注意力，左图对照不同方法的最终结果。',
+time:'按去噪步查看局部注意力。分组依据来自历史固定引导结果。'};
+const tabs=[...document.querySelectorAll('[data-set]')], groups=[...document.querySelectorAll('[data-group]')];
+const pos=Object.fromEntries(Object.keys(sets).map(key=>[key,0]));let mode;
+function zoom(flag){
+ get('frame').classList.toggle('full',flag);get('zoom').setAttribute('aria-pressed',String(flag));
+ get('zoom').textContent=flag?'适应宽度':'原尺寸';
+}
+function show(index){
+ const list=sets[mode], n=list.length;pos[mode]=(index+n)%n;const row=list[pos[mode]];
+ get('choice').value=String(pos[mode]);get('count').textContent=(pos[mode]+1)+' / '+n;
+ get('plot').src=row.path;get('plot').alt=row.name;get('open').href=row.path;
+ get('scores').textContent=row.score;get('frame').scrollTo(0,0);
+}
+function choose(key){
+ if(!key){get('controls').style.display='none';get('frame').hidden=true;get('caption').textContent='图像待回传。';return}
+ mode=key;const list=sets[key];tabs.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.set===mode)));
+ get('choice').replaceChildren();list.forEach((r,i)=>get('choice').add(new Option(r.name,String(i))));
+ for(const id of ['prev','next','choice'])get(id).disabled=list.length<2;
+ get('caption').textContent=labels[mode];zoom(false);show(pos[mode]);
+}
+tabs.forEach(b=>b.onclick=()=>choose(b.dataset.set));
+groups.forEach(b=>b.onclick=()=>groups.forEach(t=>{
+ const active=t===b;t.setAttribute('aria-pressed',String(active));get('stat-'+t.dataset.group).hidden=!active;
+}));
+get('choice').onchange=()=>show(Number(get('choice').value));
+get('prev').onclick=()=>show(pos[mode]-1);get('next').onclick=()=>show(pos[mode]+1);
+get('zoom').onclick=()=>zoom(!get('frame').classList.contains('full'));
+document.addEventListener('keydown',e=>{
+ if(!mode||e.altKey||e.ctrlKey||e.metaKey||e.target.tagName==='SELECT'||get('frame').classList.contains('full'))return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();show(pos[mode]+(e.key==='ArrowLeft'?-1:1))}
+});
+choose(Object.keys(sets).find(k=>sets[k].length))
+})();
+</script></body></html>

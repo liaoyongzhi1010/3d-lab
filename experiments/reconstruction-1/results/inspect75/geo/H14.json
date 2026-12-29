@@ -1,0 +1,36 @@
+{
+  "id": "H14",
+  "field": "f231461a3424cbec890e8c6ae1328fdd76fd167350d7d37009263a09236fb005",
+  "depth": "e920854f9c4bbccf296c9a0edf7f3e31d8c4ef37187dc168360f56fb4201ffb4",
+  "reference": "0ace7caf801035595756ff482e307f512e5b5b3a519ae33bddb38e1ddd955211",
+  "input": "2f69ccac6ca80287809c0da4e6c93f965fb0743885234054b52fd5c603fbedbb",
+  "source_iou": 0.9733878201933619,
+  "reference_offset": [
+    -70,
+    -79
+  ],
+  "reference_side": 528,
+  "foreground_identical": true,
+  "replay_depth_mae8": 2.1158853996894322e-05,
+  "source_enabled": true,
+  "20": {
+    "visible": 204,
+    "occluded": 577,
+    "outside": 0,
+    "unknown": 414,
+    "query_count": 239,
+    "any_neighbor": 159,
+    "reference_visible": 74,
+    "reference_occluded": 88
+  },
+  "40": {
+    "visible": 921,
+    "occluded": 2581,
+    "outside": 0,
+    "unknown": 1458,
+    "query_count": 992,
+    "any_neighbor": 692,
+    "reference_visible": 315,
+    "reference_occluded": 413
+  }
+}

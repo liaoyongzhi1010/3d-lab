@@ -1,0 +1,57 @@
+{
+ "id": "X162",
+ "seed": 42,
+ "rgb": "5e071986aca84f66d41454864669ec49f6de9fdc05eb3e9c1731aa03e1826443",
+ "depth": "a82776370996216c03321751e9f51597106f582c9cd7fae717d5cdb63b03707e",
+ "reference": "96a56a3a566d6657293b559ed4ed7794572d4014a35be29fe6adfea3eb538a62",
+ "device": "NVIDIA RTX A6000",
+ "t": 16.913003623485565,
+ "peak_mib": 7174.0,
+ "steps": 36,
+ "strength": 0.75,
+ "probe_steps": [
+  3,
+  7,
+  11,
+  15,
+  19,
+  23,
+  27,
+  31,
+  35
+ ],
+ "middle": [
+  11,
+  15,
+  19,
+  23
+ ],
+ "layer": [
+  "down_blocks.1.attentions.0.transformer_blocks.0.attn1",
+  "down_blocks.1.attentions.1.transformer_blocks.0.attn1",
+  "up_blocks.2.attentions.0.transformer_blocks.0.attn1",
+  "up_blocks.2.attentions.1.transformer_blocks.0.attn1",
+  "up_blocks.2.attentions.2.transformer_blocks.0.attn1"
+ ],
+ "maximum": 0,
+ "mae": 0.0,
+ "shape": [
+  [
+   2,
+   2400,
+   640
+  ],
+  [
+   2,
+   3424,
+   640
+  ],
+  0.125
+ ],
+ "script": "414e633aea12d9a27e18f784021d37e0d54c0244aa9a78fbdf5e566db83f243b",
+ "sha": {
+  "v3.npz": "aff55d88200d258b70a52865d539743e2198535b146d5b4a7e594e1672c4ed71",
+  "v2.npz": "2bb8a834f020641f28152924145d21c8c679b8e7daa4a800359a242a07b12a4c",
+  "v5.npz": "481c4b5512872dfbda32f04b89f7ce79ed595fc2f43a934ec7630145b6e5e1ef"
+ }
+}

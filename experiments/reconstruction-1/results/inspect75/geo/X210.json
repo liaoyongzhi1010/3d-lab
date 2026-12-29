@@ -1,0 +1,36 @@
+{
+  "id": "X210",
+  "field": "9a1c05a4510e916effe208d7c699f02780281a26d62a735e665cdf782815a59f",
+  "depth": "0448aae9a99dcbd65fc4015d83bbc7a32f0e28a871f287349eb64030e57bd23d",
+  "reference": "17f69103e5edfdc62dc202bd76fa3c9a430ba67dd4792ffd5f3ae2985858b093",
+  "input": "f9bcf231b4663b02f0b846f8a271af4598afe722867bd010a7fc223d1f6f6085",
+  "source_iou": 0.9734977862112587,
+  "reference_offset": [
+    -37,
+    -43
+  ],
+  "reference_side": 554,
+  "foreground_identical": true,
+  "replay_depth_mae8": 1.9531249563442543e-05,
+  "source_enabled": true,
+  "20": {
+    "visible": 354,
+    "occluded": 933,
+    "outside": 0,
+    "unknown": 498,
+    "query_count": 357,
+    "any_neighbor": 250,
+    "reference_visible": 108,
+    "reference_occluded": 161
+  },
+  "40": {
+    "visible": 1556,
+    "occluded": 3912,
+    "outside": 0,
+    "unknown": 1822,
+    "query_count": 1458,
+    "any_neighbor": 1073,
+    "reference_visible": 429,
+    "reference_occluded": 679
+  }
+}
