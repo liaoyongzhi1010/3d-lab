@@ -1,0 +1,52 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第三章 · 六组补充重建对照</title><style>
+body{margin:0;color:#163146;background:#f1f5f7;font:16px/1.72 system-ui,"PingFang SC",sans-serif}
+main{margin:auto;max-width:1410px;padding:1.5rem 3%}h1{margin:.4em 0;font-size:clamp(24px,3.3vw,38px)}
+a{color:#165685}nav{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}nav a{padding:6px 13px;background:white;border:1px solid #cad8e2;border-radius:7px;text-decoration:none}
+nav a.active{background:#155d62;color:white}article{padding:1rem 2%;background:white;border-radius:12px;margin:1rem 0}
+article img{width:100%;height:auto}p{margin:8px 0}h2{margin:5px 0;font-size:21px}
+.wrap{overflow:auto}table{border-collapse:collapse;width:100%;white-space:nowrap;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid #e0e7ed}
+th{color:#215873}small{color:#475e70}tr.sel{background:#e8f5f3}
+</style><main><small>第三章　/　36　·　FreeSplatter-O</small>
+<h1>从生成六视图到最终 3DGS</h1>
+<p>两组重建共用同一个后端。A 为无引导的 Zero123++，F 使用 TGS 预测的六张深度图，控制强度为 0.75。红框标出同一机位的对应位置。点击图片可查看原尺寸。</p>
+<nav><a href="#boat">快艇局部</a><a href="#s0">玩具快艇</a><a href="#s1">玩具马</a><a href="#s2">球头立柱</a><a href="#s3">举手玩偶</a><a href="#s4">六柱衣架</a><a href="#s5">玩具消防车</a><a href="#all">全部展开</a></nav>
+    <article id="boat"><h2>快艇的船底和人偶出现重复</h2><p>比较生成视图 V2 和 V4，再看新机位 N4 和 N6。船体与人偶的间距仍未完全恢复。</p><a href="boat.png"><img src="boat.png" alt="快艇局部对照"></a></article><article id="s0"><h2>1　玩具快艇　Q04　·　种子 42</h2>
+        <p>船底重复，红色躯干多出一份。双瓣轮廓收为单船，人偶仍贴着船身。</p><a href="plates/transfer-Q04-42.jpg"><img loading="lazy" src="plates/transfer-Q04-42.jpg" alt="玩具快艇 生成和重建完整对照"></a>
+        <div class="wrap"><table><thead><tr><th>输入 / 种子</th><th>生成 MEt3R ↓</th><th>重建 IoU ↑</th><th>重建 LPIPS ↓</th><th>重建两项均改善</th></tr></thead><tbody><tr class="sel"><td>原方向 · 42</td>
+            <td>0.4915 → 0.4679</td><td>0.4043 → 0.6901</td><td>0.3296 → 0.1683</td><td>是</td></tr><tr class=""><td>转 90° · 42</td>
+            <td>0.3380 → 0.2865</td><td>0.7134 → 0.7404</td><td>0.1660 → 0.1535</td><td>是</td></tr></tbody></table></div><small>浅绿色行为图示条件。数值按 A → F 排列，重建分数是六个新机位的均值。</small></article><article id="s1"><h2>2　玩具马　X214　·　种子 123</h2>
+        <p>后腿缩短，马蹄悬空。后腿向下延伸，左右腿仍有重叠。</p><a href="plates/X214-123.jpg"><img loading="lazy" src="plates/X214-123.jpg" alt="玩具马 生成和重建完整对照"></a>
+        <div class="wrap"><table><thead><tr><th>输入 / 种子</th><th>生成 MEt3R ↓</th><th>重建 IoU ↑</th><th>重建 LPIPS ↓</th><th>重建两项均改善</th></tr></thead><tbody><tr class=""><td>开发集 · 42</td>
+            <td>0.2748 → 0.2071</td><td>0.2267 → 0.6198</td><td>0.3846 → 0.1327</td><td>是</td></tr><tr class="sel"><td>开发集 · 123</td>
+            <td>0.2995 → 0.2247</td><td>0.1585 → 0.6111</td><td>0.4075 → 0.1316</td><td>是</td></tr><tr class=""><td>开发集 · 2026</td>
+            <td>0.3098 → 0.2039</td><td>0.2640 → 0.5945</td><td>0.3539 → 0.1383</td><td>是</td></tr></tbody></table></div><small>浅绿色行为图示条件。数值按 A → F 排列，重建分数是六个新机位的均值。</small></article><article id="s2"><h2>3　球头立柱　X106　·　种子 2026</h2>
+        <p>柱间出现细横线。横线减弱，柱间空隙仍然偏窄。</p><a href="plates/X106-2026.jpg"><img loading="lazy" src="plates/X106-2026.jpg" alt="球头立柱 生成和重建完整对照"></a>
+        <div class="wrap"><table><thead><tr><th>输入 / 种子</th><th>生成 MEt3R ↓</th><th>重建 IoU ↑</th><th>重建 LPIPS ↓</th><th>重建两项均改善</th></tr></thead><tbody><tr class=""><td>开发集 · 42</td>
+            <td>0.4207 → 0.2921</td><td>0.3734 → 0.6770</td><td>0.3958 → 0.1378</td><td>是</td></tr><tr class=""><td>开发集 · 123</td>
+            <td>0.4198 → 0.2908</td><td>0.3847 → 0.5419</td><td>0.3869 → 0.2461</td><td>是</td></tr><tr class="sel"><td>开发集 · 2026</td>
+            <td>0.3268 → 0.2726</td><td>0.4047 → 0.7184</td><td>0.3589 → 0.1076</td><td>是</td></tr></tbody></table></div><small>浅绿色行为图示条件。数值按 A → F 排列，重建分数是六个新机位的均值。</small></article><article id="s3"><h2>4　举手玩偶　H05　·　种子 2026</h2>
+        <p>输入中抬起的手臂下垂。抬手姿态恢复，手臂偏粗且贴头。</p><a href="plates/H05-2026.jpg"><img loading="lazy" src="plates/H05-2026.jpg" alt="举手玩偶 生成和重建完整对照"></a>
+        <div class="wrap"><table><thead><tr><th>输入 / 种子</th><th>生成 MEt3R ↓</th><th>重建 IoU ↑</th><th>重建 LPIPS ↓</th><th>重建两项均改善</th></tr></thead><tbody><tr class=""><td>开发集 · 42</td>
+            <td>0.2507 → 0.2187</td><td>0.5731 → 0.6570</td><td>0.2331 → 0.1744</td><td>是</td></tr><tr class=""><td>开发集 · 123</td>
+            <td>0.2517 → 0.2181</td><td>0.3726 → 0.3483</td><td>0.3364 → 0.3445</td><td>否</td></tr><tr class="sel"><td>开发集 · 2026</td>
+            <td>0.2134 → 0.1992</td><td>0.5570 → 0.6356</td><td>0.2315 → 0.1818</td><td>是</td></tr></tbody></table></div><small>浅绿色行为图示条件。数值按 A → F 排列，重建分数是六个新机位的均值。</small></article><article id="s4"><h2>5　六柱衣架　N12　·　种子 2026</h2>
+        <p>窄底座向外凸出。底座收窄，顶端球体间距仍偏小。</p><a href="plates/N12-2026.jpg"><img loading="lazy" src="plates/N12-2026.jpg" alt="六柱衣架 生成和重建完整对照"></a>
+        <div class="wrap"><table><thead><tr><th>输入 / 种子</th><th>生成 MEt3R ↓</th><th>重建 IoU ↑</th><th>重建 LPIPS ↓</th><th>重建两项均改善</th></tr></thead><tbody><tr class=""><td>开发集 · 42</td>
+            <td>0.3486 → 0.3396</td><td>0.4194 → 0.7215</td><td>0.3356 → 0.1003</td><td>是</td></tr><tr class=""><td>开发集 · 123</td>
+            <td>0.3721 → 0.2475</td><td>0.4215 → 0.6818</td><td>0.3323 → 0.1369</td><td>是</td></tr><tr class="sel"><td>开发集 · 2026</td>
+            <td>0.3464 → 0.2789</td><td>0.4517 → 0.7270</td><td>0.2987 → 0.0915</td><td>是</td></tr></tbody></table></div><small>浅绿色行为图示条件。数值按 A → F 排列，重建分数是六个新机位的均值。</small></article><article id="s5"><h2>6　玩具消防车　Q05　·　种子 42</h2>
+        <p>底盘向外伸出多余横杆。横杆消失，车轮和车厢仍不完整。</p><a href="plates/side-Q05-42.jpg"><img loading="lazy" src="plates/side-Q05-42.jpg" alt="玩具消防车 生成和重建完整对照"></a>
+        <div class="wrap"><table><thead><tr><th>输入 / 种子</th><th>生成 MEt3R ↓</th><th>重建 IoU ↑</th><th>重建 LPIPS ↓</th><th>重建两项均改善</th></tr></thead><tbody><tr class=""><td>原方向 · 42</td>
+            <td>0.3609 → 0.2891</td><td>0.4436 → 0.6498</td><td>0.3739 → 0.2440</td><td>是</td></tr><tr class="sel"><td>转 90° · 42</td>
+            <td>0.2642 → 0.2908</td><td>0.4545 → 0.7042</td><td>0.3873 → 0.2725</td><td>是</td></tr></tbody></table></div><small>浅绿色行为图示条件。数值按 A → F 排列，重建分数是六个新机位的均值。</small></article><p>展示样本按结果选取，完整开发集含 26 件物体。两件新增扫描物体只有种子 42 的两个输入方向。局部改善不保证每个机位结构完全正确。</p>
+<p><a href="audit.csv">16 组复核数据</a>　<a href="selection.csv">样本与标注</a>　<a href="structure.png">重建局部一</a>　<a href="more.png">重建局部二</a>　<a href="README.md">复现说明</a></p>
+<script>
+function show(){
+const hash=location.hash||'#boat';
+for(const a of document.querySelectorAll('nav a'))a.classList.toggle('active',a.hash===hash);
+for(const a of document.querySelectorAll('article'))a.hidden=hash!=='#all'&&hash!=='#'+a.id;
+scrollTo(0,0)}
+onhashchange=show;show()
+</script></main></html>
