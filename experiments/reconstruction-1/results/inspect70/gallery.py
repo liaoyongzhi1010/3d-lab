@@ -14,7 +14,7 @@ text="""<!doctype html><html lang="zh-CN"><meta charset="UTF-8"><meta name="view
 <nav><button id="prev" aria-label="上一个">←</button><select id="pick" aria-label="物体"></select><button id="next" aria-label="下一个">→</button><button id="active">六视图与三种子</button><button id="depth">四组深度实验</button><a id="open" target="_blank">放大原图</a></nav>
 <section><aside><h2 id="head"></h2><div id="data"></div><hr><b>看图说明</b><p id="note"></p><p class="sub" id="memo"></p><hr><p class="sub">红框用于定位。先排除正常遮挡，再确认能否由同一个静止物体解释。同一处形状在六幅图里都还原错，属于共同偏差。</p></aside>
 <figure><a id="view" target="_blank"><img id="plate" alt="TGS 六视图对照"></a></figure></section>
-<footer><a href="paired.csv">26 件配对数据</a><a href="data-summary.csv">几何指标和区间</a><a href="depth-views.csv">逐机位深度误差</a><a href="README.md">实验说明</a></footer></main>
+<footer><a href="TGS-pipeline.png">当前流程图</a><a href="paired.csv">26 件配对数据</a><a href="data-summary.csv">几何指标和区间</a><a href="depth-views.csv">逐机位深度误差</a><a href="README.md">实验说明</a></footer></main>
 <script>
 const rows=__DATA__, el=s=>document.getElementById(s),pick=el('pick');
 let mode='af', index=rows.findIndex(r=>r.id==='H05');
