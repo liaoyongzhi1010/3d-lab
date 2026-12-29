@@ -2,6 +2,12 @@
 
 [离线六视图图册](index.html) · [条件和复现步骤](PROTOCOL.md) · [26 个输入和种子](plan.json) · [配对结果](data/matched.csv) · [逐视角检查](data/views.csv) · [三种子错误传递](data/transfer.csv)
 
+![当前流程与待验证的工作点](current-pipeline.png)
+
+[下载矢量版](current-pipeline.svg) · [绘图源码](current.cjs)
+
+图中的 H14 来自已有的单图实验。前端 TGS 生成初始高斯并渲染深度，后端 FreeSplatter-O 从六张分割后的生成图独立估计最终高斯。橙色虚线标出待验证的三维几何校正位置。本轮诊断只评估到六视图，图中最终 3DGS 对应 F 组，未向 D、O 组外推。
+
 ![只依赖单图的实际推理](single-only.jpg)
 
 左侧 A 只用一张图。右侧 F 从同一张图用 TGS 生成三维高斯，渲染六张深度，再用固定强度引导生成。图册默认只显示这两个实际可用的条件。切换到真值诊断才显示依赖 GT 几何的实验。
