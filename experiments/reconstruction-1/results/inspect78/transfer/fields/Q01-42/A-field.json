@@ -1,0 +1,48 @@
+{
+  "id": "Q01",
+  "seed": 42,
+  "arm": "A",
+  "source": "48a927c0578456dec0894d10158942d2d515365c1aa666ded9b15b2c63a78eba",
+  "mask": "u2net",
+  "mask_sha": "b94aad5bd17f58792c968bc39244338c6f562c111f4f6387a39b8343bd164150",
+  "angles": [
+    [
+      90,
+      0
+    ],
+    [
+      270,
+      0
+    ],
+    [
+      115,
+      12
+    ],
+    [
+      190,
+      15
+    ],
+    [
+      305,
+      0
+    ],
+    [
+      40,
+      0
+    ]
+  ],
+  "model": "DA3-GIANT-1.1",
+  "checkpoint": "1e47a08338ca73a6d6a21d37fd060b26b993b672bc6ddf6295fe474df2592001",
+  "script": "7ae165ee53c4ea9e168f2dad3792f2841d4a69d4e8b1653fbeb0346fba2ebb99",
+  "resolution": 504,
+  "mode": "unposed",
+  "splats": 255924,
+  "scale": 3.1176841292367636,
+  "raw_scale": 3.1176841292367636,
+  "poses_mean_error_deg": 12.907980215858244,
+  "ply": "6e6163851c9e953fd789dc257a49d60be87a70ce0b0dc90776f05dcf9deda570",
+  "render": "f705ac36e820d1607ebc4148f119c1b6bc0a90031a4143fc7b7326ee26cd3144",
+  "alpha": "a5d3494c0d1de7e43821615dadaabd123c6ece6c8ca05bc15ec2a8156460437d",
+  "peak_mib": 13238.0,
+  "seconds": 2.388
+}

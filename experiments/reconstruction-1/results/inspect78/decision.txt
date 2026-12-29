@@ -1,0 +1,1 @@
+保留 F 与 FreeSplatter-O 作为第三章主流程。DA3 加机位条件的 PSNR 较高，轮廓 IoU 接近，LPIPS 较差。逐组看，DA3 加条件的 78 组中有 16 组两项都优于 FreeSplatter-O，43 组两项都退步。精选图单独展示，全量统计保留全部结果。
