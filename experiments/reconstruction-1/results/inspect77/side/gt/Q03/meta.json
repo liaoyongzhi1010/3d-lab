@@ -1,0 +1,90 @@
+{
+  "id": "Q03",
+  "camera_az_el": [
+    90,
+    0
+  ],
+  "input": "520395bada933ebd24ce8a6f65a377d2a793beb95f8f36f7ea12891d02c28f15",
+  "gt": "7cf0fa6635cf20e1914a9e52dfb813073de15b02685bdf0824a021f6245951c5",
+  "gt_mask": "083820f07ae20e06e4021d3ec32bf143f891cc6ba52e5f5caa1a32332a4497c8",
+  "background": 127,
+  "script": "7f95010f07fa1ef61920b2f87d94077e75ca46ac587455cbee7f58e4d24dc3b5",
+  "camera_frame": "angles relative to input, world_angles in GSO coordinates",
+  "asset": {
+    "source": "GSO",
+    "spec": "Threshold_Porcelain_Coffee_Mug_All_Over_Bead_White",
+    "code": "54bd420851250ee607ad4d443c459f8b3ce14048f29f3e0eaa0318a7e9129e27",
+    "mesh_sha256": "54687d579123bd57cb0b3ea939f5bf2b98188dfa26a045dc65c7898beb5e3540",
+    "texture_sha256": "bab4363b4e86e3352718ef1c3849a632fa06f83528bb408f4b533ceb01b3bc25"
+  },
+  "angles": [
+    [
+      90,
+      0
+    ],
+    [
+      270,
+      0
+    ],
+    [
+      115,
+      12
+    ],
+    [
+      190,
+      15
+    ],
+    [
+      305,
+      0
+    ],
+    [
+      40,
+      0
+    ]
+  ],
+  "world_angles": [
+    [
+      180,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      205,
+      12
+    ],
+    [
+      280,
+      15
+    ],
+    [
+      35,
+      0
+    ],
+    [
+      130,
+      0
+    ]
+  ],
+  "radius": 2.0,
+  "fov": 47.1,
+  "size": 320,
+  "source_verified": true,
+  "verified_standard_views": 6,
+  "verified_novel_views": 6,
+  "check": "direct azimuth vs relative extrinsics @ Rz(-90)",
+  "pixels": [
+    21854,
+    29433,
+    21861,
+    26459,
+    28708,
+    25505
+  ],
+  "rgb": "cb3f8e81036a3088eaccab3454960148a3640e7f0240d2e78f489854e5a49104",
+  "mask": "4f31ba7b07ecb4330d2413a4ed2a407e664b6f026dee4263aa4d680ef7ed2cac",
+  "helper": "5ab735acdb7208eb9badcdbb2da6113480204f89e112f9fe77831216d0e427eb"
+}

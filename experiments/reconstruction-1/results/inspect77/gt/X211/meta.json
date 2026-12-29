@@ -1,0 +1,56 @@
+{
+  "id": "X211",
+  "asset": {
+    "source": "GSO",
+    "spec": "Air_Hogs_Wind_Flyers_Set_Airplane_Red",
+    "code": "54bd420851250ee607ad4d443c459f8b3ce14048f29f3e0eaa0318a7e9129e27",
+    "mesh_sha256": "fe85bd1220f40353c1b74034f98dbb6a4bf5dbbbac224a4bdd605cdd8ab51911",
+    "texture_sha256": "572c3b819a05cfa7f012edfb9a593b8a77a0e514a0ad7f19100c8ec2a08a2627"
+  },
+  "script": "5ab735acdb7208eb9badcdbb2da6113480204f89e112f9fe77831216d0e427eb",
+  "angles": [
+    [
+      90,
+      0
+    ],
+    [
+      270,
+      0
+    ],
+    [
+      115,
+      12
+    ],
+    [
+      190,
+      15
+    ],
+    [
+      305,
+      0
+    ],
+    [
+      40,
+      0
+    ]
+  ],
+  "radius": 2.0,
+  "fov": 47.1,
+  "size": 320,
+  "background": 127,
+  "input": "ec69dd09b1b23781070723a60415a0c51e740fb2708b0048b6044890099ee80b",
+  "gt": "6c77c276573a23d1ac9d9ae6f33a447628bc65d44a2db41933713dc4bd5ddde9",
+  "gt_mask": "32f951f3ccfed458ba87a6c47dc0b8b84b3ab6864d4b73b34bac7bc9f6db62c7",
+  "source_verified": true,
+  "verified_standard_views": 6,
+  "pixels": [
+    3017,
+    3567,
+    5649,
+    4967,
+    4345,
+    4319
+  ],
+  "rgb": "473e9c3958430a2ca8263b5123053fb075088344fd3b69fbd7ff8d5a7bf95c54",
+  "mask": "52e0b1272e49fbf158371e44605ce0ba89eac717cd26e4b70298623833fe5668"
+}

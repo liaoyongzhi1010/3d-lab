@@ -1,0 +1,54 @@
+{
+  "id": "Q02",
+  "object_id": "Olive_Kids_Birdie_Sidekick_Backpack",
+  "focus": "straps, rear surface and front pocket",
+  "revision": "ee2e4626a191aaea219749b67ff50b07878a9ff3",
+  "dataset": "hugging-3d/gso-objects",
+  "license": "cc-by-4.0",
+  "files": {
+    "metadata.json": "b4bd13809782f8cf417d1b1ec94cdef77b11ccb8f9deb44bfb186afede8e7c19",
+    "model.mtl": "857543aabcc8a25b1c200b087d6bbe7395cd865666930960fa0f0aec421ea6aa",
+    "model.obj": "3a51db25cb95378bb4312f1d7a0f56f1799784af4d4d742f1cbc83b6cde62dfa",
+    "texture.png": "2858c8a5b3c4904c91ea87bc48f1ab6593c87c03e7412089d2bab27ba9cf7468"
+  },
+  "split": "holdout77",
+  "selection": "8910b63fa9b2f0bd2c9db6fa6ea3f1f9d2fa34c8a123bfc399691ba3c7748d5b",
+  "input": "f7e20107d9c958c821cfc0e566b1c2a759102a0678010a6d1c59141ca256d132",
+  "reference": "3d7a5664de13b3892a860e94b7a9f0e10ed824cf1e2ef11a3ee77d39c1c54f08",
+  "gt": "a06706198446eb7cd4a0411af394a92d5826f6c403ffb364129fe55eff86448d",
+  "gt_mask": "62ebf681aa4da50e467dc30423f2eb068342824b6d21752553e6e9f5b6e137de",
+  "camera_az_el": [
+    0,
+    0
+  ],
+  "angles": [
+    [
+      30,
+      30
+    ],
+    [
+      90,
+      -20
+    ],
+    [
+      150,
+      30
+    ],
+    [
+      210,
+      -20
+    ],
+    [
+      270,
+      30
+    ],
+    [
+      330,
+      -20
+    ]
+  ],
+  "foreground": 0.65,
+  "background": 127,
+  "novel_meta": "26247837769cadf2cee61eb688025bc0bb5b5a7ef3bbc79ac5e184517a9f2a03",
+  "script": "c19e0619700b256eb17ffdd42e156b1803de466917318d3ed440b91cc9c390ed"
+}

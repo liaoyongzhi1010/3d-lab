@@ -1,0 +1,56 @@
+{
+  "id": "X212",
+  "asset": {
+    "source": "GSO",
+    "spec": "Animal_Planet_Foam_2Headed_Dragon",
+    "code": "54bd420851250ee607ad4d443c459f8b3ce14048f29f3e0eaa0318a7e9129e27",
+    "mesh_sha256": "7285eb5fe3a047b6fbf86ef45874a0612b582dc95d5bb0da9a06a2399b3fa5d9",
+    "texture_sha256": "a9fcecd7b2bcedb72cd3261853d5dadfc9c7c22d9eae00b22dd7cea655f1b4de"
+  },
+  "script": "5ab735acdb7208eb9badcdbb2da6113480204f89e112f9fe77831216d0e427eb",
+  "angles": [
+    [
+      90,
+      0
+    ],
+    [
+      270,
+      0
+    ],
+    [
+      115,
+      12
+    ],
+    [
+      190,
+      15
+    ],
+    [
+      305,
+      0
+    ],
+    [
+      40,
+      0
+    ]
+  ],
+  "radius": 2.0,
+  "fov": 47.1,
+  "size": 320,
+  "background": 127,
+  "input": "ce9c208c14c79dc33fe89a64eac0f7c432ff8e68206b147a2f751c5e82359e2b",
+  "gt": "7d5ccfcc571f2af660a11e7b0725f6440d059998a2e166fe2d8e49677b6c9228",
+  "gt_mask": "8065209009f44d9a915eb16d5058f2be77cd4df2195d5139286710bfbb42d53f",
+  "source_verified": true,
+  "verified_standard_views": 6,
+  "pixels": [
+    3341,
+    4207,
+    4810,
+    7454,
+    6353,
+    6338
+  ],
+  "rgb": "c8625c963c6eb4093ae623b9be09c63bcb231ae642bb79ced97ddd3c5f870a42",
+  "mask": "29db08d9b66e1185b304c83fde9d3ed7355a426249ed827c46c96174da6527af"
+}

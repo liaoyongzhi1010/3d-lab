@@ -1,0 +1,81 @@
+{
+  "id": "Q03",
+  "camera_az_el": [
+    90,
+    0
+  ],
+  "input": "520395bada933ebd24ce8a6f65a377d2a793beb95f8f36f7ea12891d02c28f15",
+  "gt": "7cf0fa6635cf20e1914a9e52dfb813073de15b02685bdf0824a021f6245951c5",
+  "gt_mask": "083820f07ae20e06e4021d3ec32bf143f891cc6ba52e5f5caa1a32332a4497c8",
+  "background": 127,
+  "script": "7f95010f07fa1ef61920b2f87d94077e75ca46ac587455cbee7f58e4d24dc3b5",
+  "camera_frame": "angles relative to input, world_angles in GSO coordinates",
+  "object_id": "Threshold_Porcelain_Coffee_Mug_All_Over_Bead_White",
+  "focus": "side handle and opening",
+  "revision": "ee2e4626a191aaea219749b67ff50b07878a9ff3",
+  "dataset": "hugging-3d/gso-objects",
+  "license": "cc-by-4.0",
+  "files": {
+    "metadata.json": "359252838e8089e4a369c10769fe0ece7089b7f7a806b53daff92385a87471ad",
+    "model.mtl": "857543aabcc8a25b1c200b087d6bbe7395cd865666930960fa0f0aec421ea6aa",
+    "model.obj": "54687d579123bd57cb0b3ea939f5bf2b98188dfa26a045dc65c7898beb5e3540",
+    "texture.png": "bab4363b4e86e3352718ef1c3849a632fa06f83528bb408f4b533ceb01b3bc25"
+  },
+  "split": "side77",
+  "selection": "6f8088861a86a8c9649c1ad96e11e0ed1328b65582cd1d6363991227ffb71188",
+  "reference": "422d408861f0cb01eba4b7b04ec232511e2025d14d76f3315e7ae99eb55eeb1e",
+  "angles": [
+    [
+      30,
+      30
+    ],
+    [
+      90,
+      -20
+    ],
+    [
+      150,
+      30
+    ],
+    [
+      210,
+      -20
+    ],
+    [
+      270,
+      30
+    ],
+    [
+      330,
+      -20
+    ]
+  ],
+  "world_angles": [
+    [
+      120,
+      30
+    ],
+    [
+      180,
+      -20
+    ],
+    [
+      240,
+      30
+    ],
+    [
+      300,
+      -20
+    ],
+    [
+      0,
+      30
+    ],
+    [
+      60,
+      -20
+    ]
+  ],
+  "foreground": 0.65,
+  "novel_meta": "3c475d5a95de5723b605f9565f511e26e72925526728de20bdce246560a8e90e"
+}

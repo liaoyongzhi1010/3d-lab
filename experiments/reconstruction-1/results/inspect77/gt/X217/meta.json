@@ -1,0 +1,56 @@
+{
+  "id": "X217",
+  "asset": {
+    "source": "GSO",
+    "spec": "Pony_C_Clamp_1440",
+    "code": "54bd420851250ee607ad4d443c459f8b3ce14048f29f3e0eaa0318a7e9129e27",
+    "mesh_sha256": "ba9230f0401d2e8e1499d17c8739a0522c442bf8e0aded989fb081c474a06c42",
+    "texture_sha256": "394ce475c8477f8dc2f28c90dbb0f2d90509b9b3d2afa5a3b7f8fb154151e2a5"
+  },
+  "script": "5ab735acdb7208eb9badcdbb2da6113480204f89e112f9fe77831216d0e427eb",
+  "angles": [
+    [
+      90,
+      0
+    ],
+    [
+      270,
+      0
+    ],
+    [
+      115,
+      12
+    ],
+    [
+      190,
+      15
+    ],
+    [
+      305,
+      0
+    ],
+    [
+      40,
+      0
+    ]
+  ],
+  "radius": 2.0,
+  "fov": 47.1,
+  "size": 320,
+  "background": 127,
+  "input": "666f49e8e4fc2aacfd3227206426e28cca9ccbbf7008dae5b7ead769846df976",
+  "gt": "9794f77d3efe995ce3e6576ef63e511e8b17fcc7986aeab42c3d63374d2c0d85",
+  "gt_mask": "1a671aea19ebecba279aa6ccef3c6352d3ef059b3e00d2560cef426e98eb279a",
+  "source_verified": true,
+  "verified_standard_views": 6,
+  "pixels": [
+    3259,
+    3510,
+    4652,
+    5494,
+    3169,
+    3255
+  ],
+  "rgb": "2d4c625686e17e8dd48175aacb9cde209519b6b93ad5065736027dea6482c839",
+  "mask": "32b7087cce987848bfd3df5ad00794518de2f9ed53edbf47764d95558d48bfa4"
+}

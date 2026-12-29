@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "Q03",
+    "seed": 42,
+    "arm": "A",
+    "sha": "77fe02bf7787338a33012b1be47d979f00dbaa75a26322c983003abdf8b36d8d",
+    "gt": "7cf0fa6635cf20e1914a9e52dfb813073de15b02685bdf0824a021f6245951c5",
+    "gt_mask": "083820f07ae20e06e4021d3ec32bf143f891cc6ba52e5f5caa1a32332a4497c8",
+    "generation": "68cb68470eb527bddbe28ed2b0cd3b9d256337d957acbc6573ccfa7c50dad2c9",
+    "script": "4a66b6e545a94c735e56016e1b6efd72e216cd45d8894a39fe88380aa27acd31",
+    "asset": "d1011cf9ba24420ec575987fa39b527630c07bc370da1934486b7112225dfda3",
+    "object_id": "Threshold_Porcelain_Coffee_Mug_All_Over_Bead_White"
+  },
+  "protocol": {
+    "met3r": "MASt3R, DINO16, FeatUp, cosine, 256x256, directed V1->V2 through V6->V1",
+    "lpips": "AlexNet v0.1, 320x320, RGB vs matched target, range [-1,1]",
+    "iou": "real37_eval.mask(RGB) vs gt-mask.png > 0, 320x320",
+    "overlap": "MEt3R pair overlap fraction, diagnostic",
+    "err1": "real37_eval.agreement, 1 px dilation",
+    "err3": "real37_eval.agreement, 3 px dilation",
+    "aggregation": "six observations per object and arm, equal object weight, delta = F - A"
+  },
+  "helpers": {
+    "eval46": "589989a046aa735ce01fb69e07756201a47b1d8302cfe89cdbaea7ab412aa37a",
+    "mv41_base": "9849e8b5fc12d462ab292255ce948ec6715e5a874ee2f3a7878daec47d8e66aa",
+    "real37_eval": "ae9b02d9f4419f579042d5cec0e2baac87e60523830054cd3f63b5f3dd46edc2"
+  },
+  "metrics": "69f205c16f6c792949890bc52f0cfa7a3f7c10ffdb8df00f92fc338a3c7bd885",
+  "device": "NVIDIA RTX A6000",
+  "torch": "2.4.0+cu121",
+  "seconds": 4.732626646757126
+}

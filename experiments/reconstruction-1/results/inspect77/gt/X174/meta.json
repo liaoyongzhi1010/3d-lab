@@ -1,0 +1,56 @@
+{
+  "id": "X174",
+  "asset": {
+    "source": "GSO",
+    "spec": "Melissa_Doug_Cart_Turtle_Block",
+    "code": "54bd420851250ee607ad4d443c459f8b3ce14048f29f3e0eaa0318a7e9129e27",
+    "mesh_sha256": "69afa01d50b5ae0d9471afaa3104d05f24f7e64f01a971e7f815896c22b1f8fe",
+    "texture_sha256": "b898df4663cddfaf31706a0d5550ff99c899a8e83020eebdc3771ef14c162ff4"
+  },
+  "script": "5ab735acdb7208eb9badcdbb2da6113480204f89e112f9fe77831216d0e427eb",
+  "angles": [
+    [
+      90,
+      0
+    ],
+    [
+      270,
+      0
+    ],
+    [
+      115,
+      12
+    ],
+    [
+      190,
+      15
+    ],
+    [
+      305,
+      0
+    ],
+    [
+      40,
+      0
+    ]
+  ],
+  "radius": 2.0,
+  "fov": 47.1,
+  "size": 320,
+  "background": 127,
+  "input": "d0c95fa22ff8903dc0f9de4d592f7441fd67c0047d08c79d59cc23e5d5248360",
+  "gt": "870236ba5c75a77ca5d3fe47403eb32ac45f999153479180103f0a1fbee15340",
+  "gt_mask": "49bf85650e6579f25de7cbcc5312cb0aa51a3691b4341f80919332d298792598",
+  "source_verified": true,
+  "verified_standard_views": 6,
+  "pixels": [
+    6526,
+    5461,
+    9339,
+    9840,
+    5619,
+    6400
+  ],
+  "rgb": "b8433b7e215bb23ae4822c656b68346cc12554639e881aa87fb1f13e56b77dbd",
+  "mask": "162ad4fddc45a137803f972d5f7b615e4cef5e4dedfa88dcc01930919a9b393b"
+}

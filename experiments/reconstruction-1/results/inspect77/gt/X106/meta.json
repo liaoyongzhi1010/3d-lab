@@ -1,0 +1,54 @@
+{
+  "id": "X106",
+  "asset": {
+    "source": "visible31",
+    "spec": 98,
+    "code": "5588934c5f8bf393144c60188c22ecc332c378c54b0cebf8c20cc82c14dc0944"
+  },
+  "script": "5ab735acdb7208eb9badcdbb2da6113480204f89e112f9fe77831216d0e427eb",
+  "angles": [
+    [
+      90,
+      0
+    ],
+    [
+      270,
+      0
+    ],
+    [
+      115,
+      12
+    ],
+    [
+      190,
+      15
+    ],
+    [
+      305,
+      0
+    ],
+    [
+      40,
+      0
+    ]
+  ],
+  "radius": 2.0,
+  "fov": 47.1,
+  "size": 320,
+  "background": 127,
+  "input": "0bc9ddf34b57e6beeeda2f0f0ecc6b8a10a5dbf82059620d1367a0825026105d",
+  "gt": "201fa592ffe313d65bc2a80699699f654be5cc77cd7707a217f6457213fb9e2d",
+  "gt_mask": "8f8ffc3783d5aef7e757deb500fe0afec59ed7fb401c7af748d63a5c650dfac1",
+  "source_verified": true,
+  "verified_standard_views": 6,
+  "pixels": [
+    12095,
+    12095,
+    12927,
+    13133,
+    10653,
+    12077
+  ],
+  "rgb": "9e856fa32124d6d46588f66caa82dc1081eae99212d3f7607c65ded746be51a5",
+  "mask": "6100d29df2751c8ecba2e63bfc632d80b471e31820f345d1621b11fa1aa091b0"
+}

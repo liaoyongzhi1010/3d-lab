@@ -1,0 +1,113 @@
+{
+  "ids": [
+    "Q01",
+    "Q02",
+    "Q03",
+    "Q04",
+    "Q05",
+    "Q06"
+  ],
+  "seed": 42,
+  "protocol": {
+    "met3r": "MASt3R, DINO16, FeatUp, cosine, 256x256, directed V1->V2 through V6->V1",
+    "lpips": "AlexNet v0.1, 320x320, RGB vs matched target, range [-1,1]",
+    "iou": "real37_eval.mask(RGB) vs gt-mask.png > 0, 320x320",
+    "overlap": "MEt3R pair overlap fraction, diagnostic",
+    "err1": "real37_eval.agreement, 1 px dilation",
+    "err3": "real37_eval.agreement, 3 px dilation",
+    "aggregation": "six observations per object and arm, equal object weight, delta = F - A"
+  },
+  "files": {
+    "summary.csv": "6cdcbc8100a1f1de5a32705ae4e9938aaa2f1d69f23145edec6df88dc315489e",
+    "pairs.csv": "53f7c68b4ee66b5d5259eb35736a44760c25d5761cdbc5664c13802d3f128c6e",
+    "views.csv": "a963def312ad3b348462095d362dc508c47b02b7327d4e2d33f29b8b48514660"
+  },
+  "records": [
+    {
+      "id": "Q01",
+      "arm": "A",
+      "path": "front/scored/Q01-42-A",
+      "metadata": "0b3b5215a94b8edd893a5e0b7525a47d3a7a16cac8064e882f1c80e22f0c0992",
+      "metrics": "7093ca595cfd3deab88513ecef9a86b07af9e085a7b81a9f5126417e472b13ed"
+    },
+    {
+      "id": "Q01",
+      "arm": "F",
+      "path": "front/scored/Q01-42-F",
+      "metadata": "16df93364481609df16dae732118de83f2b4ea50d20c97c4c3150f49017bb2af",
+      "metrics": "284f5a882b7501cf419e5ae44bbe39a57f2c7b54832727539937bba97d2f379a"
+    },
+    {
+      "id": "Q02",
+      "arm": "A",
+      "path": "front/scored/Q02-42-A",
+      "metadata": "10fe81088f0934c4b4e5a69d97403a00ead0e4f3caad56f77dea8693896162c5",
+      "metrics": "3d3583ac7daf9e6550c60c852dc582ba6128bf85a0c2711e3d973cf98e535dc6"
+    },
+    {
+      "id": "Q02",
+      "arm": "F",
+      "path": "front/scored/Q02-42-F",
+      "metadata": "8507bdbc6ea84976c8f0dfdda3ee981970e7f3158711434a5d5941420e873fc9",
+      "metrics": "3ae9e1931e3255093c5539b1985119b2899cb26d88d5df4d357d357b5000bd9b"
+    },
+    {
+      "id": "Q03",
+      "arm": "A",
+      "path": "front/scored/Q03-42-A",
+      "metadata": "501aa9513af53e336499d7fffe6bbdc41e2eb1b4330eca8b64422964389d515a",
+      "metrics": "69f205c16f6c792949890bc52f0cfa7a3f7c10ffdb8df00f92fc338a3c7bd885"
+    },
+    {
+      "id": "Q03",
+      "arm": "F",
+      "path": "front/scored/Q03-42-F",
+      "metadata": "d1ffe0c1cab3f5df95f5105681000309a09251f459a07893699a294174489234",
+      "metrics": "976c66b98a3bb3e420b20404c5018704dce746a1586bd4c1fb037fd045b50bb5"
+    },
+    {
+      "id": "Q04",
+      "arm": "A",
+      "path": "front/scored/Q04-42-A",
+      "metadata": "9c8b118803f6fd1e3e89fee8cd6a77f80427d1bd23ac204ebc210347c55b327d",
+      "metrics": "60ead538f4474ffcf2a18819042bf75a974191c3b2839554d8628089ed40cd22"
+    },
+    {
+      "id": "Q04",
+      "arm": "F",
+      "path": "front/scored/Q04-42-F",
+      "metadata": "0f1865b52d7b728d080452f2ce268a368c3bbe9ad180c934f5048faa0094a44f",
+      "metrics": "e221574c83fd9e0148cc17aa8723b3220468618b7690a63a18319c9aaafeaf8c"
+    },
+    {
+      "id": "Q05",
+      "arm": "A",
+      "path": "front/scored/Q05-42-A",
+      "metadata": "67562f40e1607a73b2afa56ee0cbaec86a850afd374bb0a18b00ab31a798faa6",
+      "metrics": "a1c9efffb8eff8fde0bf7897f36c6615dee6a5632c03444f8bae53b7ada8a175"
+    },
+    {
+      "id": "Q05",
+      "arm": "F",
+      "path": "front/scored/Q05-42-F",
+      "metadata": "c7ef122da6f139d377ce9a5e39dd7b13c6d0ebd53db7ef5b58850113206f7e68",
+      "metrics": "fa751571ec6a21ce493507c0426c54dc5bdedd25bfdfea0f633da5c96ca443e7"
+    },
+    {
+      "id": "Q06",
+      "arm": "A",
+      "path": "front/scored/Q06-42-A",
+      "metadata": "bf4b22bc864b28c4f59d2437d410a4a5563954bcfc3270901ce361260d469bf2",
+      "metrics": "fb180e04a54bce4159acd7646135eea2f0073913bbfd80d8d0139db6f62a627f"
+    },
+    {
+      "id": "Q06",
+      "arm": "F",
+      "path": "front/scored/Q06-42-F",
+      "metadata": "a5bed7d7bf661ce1763b991f2d8e97d5e01f13b4c8129c14006ac1a8bc42b1e8",
+      "metrics": "9fe01c27b27457217b3a9cea8975c0f85b78146fe0d5b36de6c98cd96a5ba1ca"
+    }
+  ],
+  "script": "4a66b6e545a94c735e56016e1b6efd72e216cd45d8894a39fe88380aa27acd31",
+  "both_lower": 3
+}

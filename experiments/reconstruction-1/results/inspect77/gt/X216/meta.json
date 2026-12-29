@@ -1,0 +1,56 @@
+{
+  "id": "X216",
+  "asset": {
+    "source": "GSO",
+    "spec": "Diamond_Visions_Scissors_Red",
+    "code": "54bd420851250ee607ad4d443c459f8b3ce14048f29f3e0eaa0318a7e9129e27",
+    "mesh_sha256": "92e95276507d831097968bdb4c27e584e04ef9ad28113d179d0b5882c15b41f7",
+    "texture_sha256": "883d0ab0dff225bbbd149fb7cbddbe12541500d489e03afe2685e7660c1c8e0c"
+  },
+  "script": "5ab735acdb7208eb9badcdbb2da6113480204f89e112f9fe77831216d0e427eb",
+  "angles": [
+    [
+      90,
+      0
+    ],
+    [
+      270,
+      0
+    ],
+    [
+      115,
+      12
+    ],
+    [
+      190,
+      15
+    ],
+    [
+      305,
+      0
+    ],
+    [
+      40,
+      0
+    ]
+  ],
+  "radius": 2.0,
+  "fov": 47.1,
+  "size": 320,
+  "background": 127,
+  "input": "7bf8a45ccaf86a569c62fa561a386fc2f64607aac862cb0052d8e1d278b2d11d",
+  "gt": "b0c869fa7b6038625b76e90691ca6fd12c89aff905cc44eb7c86539a8abb4987",
+  "gt_mask": "40ab18bbb092bdd16576c672ef9205bffe8eba182c7fdbda60b393071156cea8",
+  "source_verified": true,
+  "verified_standard_views": 6,
+  "pixels": [
+    1130,
+    642,
+    2477,
+    2684,
+    1167,
+    1385
+  ],
+  "rgb": "35b092d6bab20b619f9f2b6d63207597ab9525c29c22e2ecd5d5718e1a0fd569",
+  "mask": "83f72cfd9c45da176a93cfd8ae8022b267d2cdfcefe47a501d28038194ff45fc"
+}

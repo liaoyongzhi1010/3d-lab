@@ -1,0 +1,81 @@
+{
+  "id": "Q05",
+  "camera_az_el": [
+    90,
+    0
+  ],
+  "input": "3e512834fb402df5a8b118e8751caa82d1671c289055516e1c18ab2d46b64bfb",
+  "gt": "4a0a98b7acfde1e0c92edc17673005f8d0c4cf76b15f2e6d63873acc8215d080",
+  "gt_mask": "31898a0e72111ec8a26e306af02a6b00910b949995cc6b97fa3a691f7031ee5a",
+  "background": 127,
+  "script": "7f95010f07fa1ef61920b2f87d94077e75ca46ac587455cbee7f58e4d24dc3b5",
+  "camera_frame": "angles relative to input, world_angles in GSO coordinates",
+  "object_id": "MINI_FIRE_ENGINE",
+  "focus": "cab, rear equipment and attachments",
+  "revision": "ee2e4626a191aaea219749b67ff50b07878a9ff3",
+  "dataset": "hugging-3d/gso-objects",
+  "license": "cc-by-4.0",
+  "files": {
+    "metadata.json": "6a727253aff250bfa6f9903fb436afc6273ae359493f949f7a62580038a3d466",
+    "model.mtl": "857543aabcc8a25b1c200b087d6bbe7395cd865666930960fa0f0aec421ea6aa",
+    "model.obj": "928c9b9f3726e94631ff50a09b361d73fa5d7970058518c1e504ad94c5be51e6",
+    "texture.png": "b478f3f12ef215528bb8b4dc39207209a2e5836d994dbd530a99f754e3753290"
+  },
+  "split": "side77",
+  "selection": "6f8088861a86a8c9649c1ad96e11e0ed1328b65582cd1d6363991227ffb71188",
+  "reference": "20cf8fcfde38f3a47206cd91086196db1da6c070170122ac27fffc030443cf06",
+  "angles": [
+    [
+      30,
+      30
+    ],
+    [
+      90,
+      -20
+    ],
+    [
+      150,
+      30
+    ],
+    [
+      210,
+      -20
+    ],
+    [
+      270,
+      30
+    ],
+    [
+      330,
+      -20
+    ]
+  ],
+  "world_angles": [
+    [
+      120,
+      30
+    ],
+    [
+      180,
+      -20
+    ],
+    [
+      240,
+      30
+    ],
+    [
+      300,
+      -20
+    ],
+    [
+      0,
+      30
+    ],
+    [
+      60,
+      -20
+    ]
+  ],
+  "foreground": 0.65,
+  "novel_meta": "bd5c1762a64165a960c60a06d61f4ccbc9ca85472f4d3492b09f8dac1070a8f8"
+}

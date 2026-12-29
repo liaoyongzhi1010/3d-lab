@@ -1,0 +1,58 @@
+{
+  "id": "H04",
+  "asset": {
+    "source": "ch42_shapes",
+    "spec": [
+      "robot",
+      1,
+      45
+    ],
+    "code": "7734cb1b27ca0176c8ca801e816e6c3a6e3671edb10ada6fd47bd670c33033a6"
+  },
+  "script": "5ab735acdb7208eb9badcdbb2da6113480204f89e112f9fe77831216d0e427eb",
+  "angles": [
+    [
+      90,
+      0
+    ],
+    [
+      270,
+      0
+    ],
+    [
+      115,
+      12
+    ],
+    [
+      190,
+      15
+    ],
+    [
+      305,
+      0
+    ],
+    [
+      40,
+      0
+    ]
+  ],
+  "radius": 2.0,
+  "fov": 47.1,
+  "size": 320,
+  "background": 127,
+  "input": "d06c63b59aae306bef3da906ac53e6403aeb4990d6e927028ae7a00837f08c49",
+  "gt": "1b3125b21fb809c2db29a3f7b545faf268a613032fbf2e5a7274ccbc9f36c90c",
+  "gt_mask": "af54046bd9d47c02f726d2f21b79165bdd7cbd161e3560a848cb80c254ac0c2b",
+  "source_verified": true,
+  "verified_standard_views": 6,
+  "pixels": [
+    13122,
+    12180,
+    9953,
+    13043,
+    8656,
+    12267
+  ],
+  "rgb": "2507d71905b1b39af2f7119dd77f97dbeb6bf1bff89ed37593a07de30b67eda8",
+  "mask": "d3d610a146cc30ca98c2c35c4e50c37c3b07277f0029a788d5a74888fc0eafa0"
+}

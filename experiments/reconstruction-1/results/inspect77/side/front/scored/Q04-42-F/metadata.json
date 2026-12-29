@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "Q04",
+    "seed": 42,
+    "arm": "F",
+    "sha": "d2a3987721108b5402c573fce1f70345293f7c35b7d40b325af9ac438abafc0d",
+    "gt": "a6bea407dadc21b61319de4a1f343c217048593a4de04e5714ec3e63d6fc43db",
+    "gt_mask": "0b87a254867efb87e432de9a8795c5f6a8a0a7288978b13858a402084af07656",
+    "generation": "55089eac870b52bc04c9511abbc16cc8f1b325486ead541f6a35e15f520d5a21",
+    "script": "4a66b6e545a94c735e56016e1b6efd72e216cd45d8894a39fe88380aa27acd31",
+    "asset": "f826f3ca18805d8881a0c38ac27a849783526125cf46f37b2cc0111893d2be8e",
+    "object_id": "SPEED_BOAT"
+  },
+  "protocol": {
+    "met3r": "MASt3R, DINO16, FeatUp, cosine, 256x256, directed V1->V2 through V6->V1",
+    "lpips": "AlexNet v0.1, 320x320, RGB vs matched target, range [-1,1]",
+    "iou": "real37_eval.mask(RGB) vs gt-mask.png > 0, 320x320",
+    "overlap": "MEt3R pair overlap fraction, diagnostic",
+    "err1": "real37_eval.agreement, 1 px dilation",
+    "err3": "real37_eval.agreement, 3 px dilation",
+    "aggregation": "six observations per object and arm, equal object weight, delta = F - A"
+  },
+  "helpers": {
+    "eval46": "589989a046aa735ce01fb69e07756201a47b1d8302cfe89cdbaea7ab412aa37a",
+    "mv41_base": "9849e8b5fc12d462ab292255ce948ec6715e5a874ee2f3a7878daec47d8e66aa",
+    "real37_eval": "ae9b02d9f4419f579042d5cec0e2baac87e60523830054cd3f63b5f3dd46edc2"
+  },
+  "metrics": "e221574c83fd9e0148cc17aa8723b3220468618b7690a63a18319c9aaafeaf8c",
+  "device": "NVIDIA RTX A6000",
+  "torch": "2.4.0+cu121",
+  "seconds": 3.916433811187744
+}

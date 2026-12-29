@@ -1,0 +1,56 @@
+{
+  "id": "X210",
+  "asset": {
+    "source": "GSO",
+    "spec": "3D_Dollhouse_TablePurple",
+    "code": "54bd420851250ee607ad4d443c459f8b3ce14048f29f3e0eaa0318a7e9129e27",
+    "mesh_sha256": "8ac88d19b6436eb8c138ad28d843e4cb901f9f6c1efcfcf174195ca2457c711a",
+    "texture_sha256": "19217e77f817d294216328f896499423f7552162478f8d7e04da88cacbbec789"
+  },
+  "script": "5ab735acdb7208eb9badcdbb2da6113480204f89e112f9fe77831216d0e427eb",
+  "angles": [
+    [
+      90,
+      0
+    ],
+    [
+      270,
+      0
+    ],
+    [
+      115,
+      12
+    ],
+    [
+      190,
+      15
+    ],
+    [
+      305,
+      0
+    ],
+    [
+      40,
+      0
+    ]
+  ],
+  "radius": 2.0,
+  "fov": 47.1,
+  "size": 320,
+  "background": 127,
+  "input": "f9bcf231b4663b02f0b846f8a271af4598afe722867bd010a7fc223d1f6f6085",
+  "gt": "0f39e433a5a5d3e9688a651a145cf2c47b9256d27c65e894fe76e54ad0732e3d",
+  "gt_mask": "3827bd6194db6968e240dc51e6d04161afa2fadf9857ac83920f7a36b13576ae",
+  "source_verified": true,
+  "verified_standard_views": 6,
+  "pixels": [
+    16903,
+    17349,
+    16368,
+    14136,
+    16911,
+    15381
+  ],
+  "rgb": "5d4d01b47b0de216076d4c800efbbc4d6b578c4e3bb096949f62c768c51563f3",
+  "mask": "aed2d61726b8620032b3ae7698720608bf87818861028a275aa638730ade7183"
+}

@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "Q05",
+    "seed": 42,
+    "arm": "A",
+    "sha": "806b718a149b9e7e895439473526b3e4cc088ab08133684cea666e3c3298f0f8",
+    "gt": "a9bc68f16bc5041da8836342a32ca170ec1e9f542b6a7bc8e2a4fb7239d80e72",
+    "gt_mask": "aa5ab85e833c03d3a16cf4af5604f9bca84e1dce622591b4ae9522261f1fb9d9",
+    "generation": "a3f41c1ea2cfdbaef75d9cd73edc8a0fcb2a771d98afb2d8ed34a6e9ab66ae66",
+    "script": "4a66b6e545a94c735e56016e1b6efd72e216cd45d8894a39fe88380aa27acd31",
+    "asset": "cbf000a01fd9041b60b519dae5668759f249f3c3c5975affc696c32d4564c00d",
+    "object_id": "MINI_FIRE_ENGINE"
+  },
+  "protocol": {
+    "met3r": "MASt3R, DINO16, FeatUp, cosine, 256x256, directed V1->V2 through V6->V1",
+    "lpips": "AlexNet v0.1, 320x320, RGB vs matched target, range [-1,1]",
+    "iou": "real37_eval.mask(RGB) vs gt-mask.png > 0, 320x320",
+    "overlap": "MEt3R pair overlap fraction, diagnostic",
+    "err1": "real37_eval.agreement, 1 px dilation",
+    "err3": "real37_eval.agreement, 3 px dilation",
+    "aggregation": "six observations per object and arm, equal object weight, delta = F - A"
+  },
+  "helpers": {
+    "eval46": "589989a046aa735ce01fb69e07756201a47b1d8302cfe89cdbaea7ab412aa37a",
+    "mv41_base": "9849e8b5fc12d462ab292255ce948ec6715e5a874ee2f3a7878daec47d8e66aa",
+    "real37_eval": "ae9b02d9f4419f579042d5cec0e2baac87e60523830054cd3f63b5f3dd46edc2"
+  },
+  "metrics": "18415c44a4d75a68f5b6e50e16bec18053b3e7a7d1c5fb5a04042304426cf4e0",
+  "device": "NVIDIA RTX A6000",
+  "torch": "2.4.0+cu121",
+  "seconds": 3.3109014108777046
+}

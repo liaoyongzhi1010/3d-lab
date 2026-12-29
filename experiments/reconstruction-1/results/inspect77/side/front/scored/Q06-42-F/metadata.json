@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "Q06",
+    "seed": 42,
+    "arm": "F",
+    "sha": "34a5b5d6e9245f4ec33be01207035ac5efdd867ea78d399466dcfaf659277a0e",
+    "gt": "7b371c09ed685ea10ef900b0ba935badbdf12785f13276767b74867689a5d389",
+    "gt_mask": "03bed85fe75d32e2be8b2e6d6484f90e270566610583af1695bab91f64b0ec26",
+    "generation": "5be2809251397438dfeb5aa324e8a098c9efa426cfedda8b5e77bf8ed951ca82",
+    "script": "4a66b6e545a94c735e56016e1b6efd72e216cd45d8894a39fe88380aa27acd31",
+    "asset": "31a1c77ee7fe828ee0e03dd90240ee762b86fe739f3e293b3950e86435fafe2f",
+    "object_id": "Cole_Hardware_Hammer_Black"
+  },
+  "protocol": {
+    "met3r": "MASt3R, DINO16, FeatUp, cosine, 256x256, directed V1->V2 through V6->V1",
+    "lpips": "AlexNet v0.1, 320x320, RGB vs matched target, range [-1,1]",
+    "iou": "real37_eval.mask(RGB) vs gt-mask.png > 0, 320x320",
+    "overlap": "MEt3R pair overlap fraction, diagnostic",
+    "err1": "real37_eval.agreement, 1 px dilation",
+    "err3": "real37_eval.agreement, 3 px dilation",
+    "aggregation": "six observations per object and arm, equal object weight, delta = F - A"
+  },
+  "helpers": {
+    "eval46": "589989a046aa735ce01fb69e07756201a47b1d8302cfe89cdbaea7ab412aa37a",
+    "mv41_base": "9849e8b5fc12d462ab292255ce948ec6715e5a874ee2f3a7878daec47d8e66aa",
+    "real37_eval": "ae9b02d9f4419f579042d5cec0e2baac87e60523830054cd3f63b5f3dd46edc2"
+  },
+  "metrics": "9fe01c27b27457217b3a9cea8975c0f85b78146fe0d5b36de6c98cd96a5ba1ca",
+  "device": "NVIDIA RTX A6000",
+  "torch": "2.4.0+cu121",
+  "seconds": 3.886133685708046
+}

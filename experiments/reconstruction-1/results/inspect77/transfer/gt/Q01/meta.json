@@ -1,0 +1,56 @@
+{
+  "id": "Q01",
+  "asset": {
+    "source": "GSO",
+    "spec": "Schleich_Lion_Action_Figure",
+    "code": "54bd420851250ee607ad4d443c459f8b3ce14048f29f3e0eaa0318a7e9129e27",
+    "mesh_sha256": "5a50423bce5531e9c638ad814e775ac8301a0131e65fb4cd5db0bd301c390f23",
+    "texture_sha256": "27bf1f326618081773a92efc0a3938bea99c51e3cb85739e3da008048dc221a6"
+  },
+  "script": "5ab735acdb7208eb9badcdbb2da6113480204f89e112f9fe77831216d0e427eb",
+  "angles": [
+    [
+      90,
+      0
+    ],
+    [
+      270,
+      0
+    ],
+    [
+      115,
+      12
+    ],
+    [
+      190,
+      15
+    ],
+    [
+      305,
+      0
+    ],
+    [
+      40,
+      0
+    ]
+  ],
+  "radius": 2.0,
+  "fov": 47.1,
+  "size": 320,
+  "background": 127,
+  "input": "bc6efee9446b9456d51e4b8e419854a73d4087ee193806fff465360dbff8654e",
+  "gt": "1666ec32e250fa1cc4c522f37bd4748ebbe3f6975011dd797f06d212d5d383f8",
+  "gt_mask": "c205dfc7da4284a06a12d1ee632231dff1bc3244a56a9c8f6570516ec88632ac",
+  "source_verified": true,
+  "verified_standard_views": 6,
+  "pixels": [
+    10959,
+    11107,
+    10719,
+    7187,
+    9476,
+    9136
+  ],
+  "rgb": "e79241f0e6cf2550e41b3d521eef7462cc9c94a20cc6792afa20ac90930936ef",
+  "mask": "c8e5e6fdbbaa42fb11ecd15aa242899fc546aca554688f9ed2fef2218cb57577"
+}

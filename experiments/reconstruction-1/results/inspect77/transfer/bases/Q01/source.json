@@ -1,0 +1,54 @@
+{
+  "id": "Q01",
+  "object_id": "Schleich_Lion_Action_Figure",
+  "focus": "limbs, tail and head direction",
+  "revision": "ee2e4626a191aaea219749b67ff50b07878a9ff3",
+  "dataset": "hugging-3d/gso-objects",
+  "license": "cc-by-4.0",
+  "files": {
+    "metadata.json": "daf124045e7e1a8d42c12e5482823f8d872f0679dadae3a82cba35403ff044a6",
+    "model.mtl": "857543aabcc8a25b1c200b087d6bbe7395cd865666930960fa0f0aec421ea6aa",
+    "model.obj": "5a50423bce5531e9c638ad814e775ac8301a0131e65fb4cd5db0bd301c390f23",
+    "texture.png": "27bf1f326618081773a92efc0a3938bea99c51e3cb85739e3da008048dc221a6"
+  },
+  "split": "holdout77",
+  "selection": "8910b63fa9b2f0bd2c9db6fa6ea3f1f9d2fa34c8a123bfc399691ba3c7748d5b",
+  "input": "bc6efee9446b9456d51e4b8e419854a73d4087ee193806fff465360dbff8654e",
+  "reference": "f67abbd3d69f971bb96e94e6a0cf12512d8e3f5557a8ec3b91e1d8ba8d31203a",
+  "gt": "1666ec32e250fa1cc4c522f37bd4748ebbe3f6975011dd797f06d212d5d383f8",
+  "gt_mask": "c205dfc7da4284a06a12d1ee632231dff1bc3244a56a9c8f6570516ec88632ac",
+  "camera_az_el": [
+    0,
+    0
+  ],
+  "angles": [
+    [
+      30,
+      30
+    ],
+    [
+      90,
+      -20
+    ],
+    [
+      150,
+      30
+    ],
+    [
+      210,
+      -20
+    ],
+    [
+      270,
+      30
+    ],
+    [
+      330,
+      -20
+    ]
+  ],
+  "foreground": 0.65,
+  "background": 127,
+  "novel_meta": "23d959751b9981b39b116fb60d4c1d4045c194277b4dcaddfa2826935879a041",
+  "script": "c19e0619700b256eb17ffdd42e156b1803de466917318d3ed440b91cc9c390ed"
+}

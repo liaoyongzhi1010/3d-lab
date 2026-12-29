@@ -1,0 +1,56 @@
+{
+  "id": "Q04",
+  "asset": {
+    "source": "GSO",
+    "spec": "SPEED_BOAT",
+    "code": "54bd420851250ee607ad4d443c459f8b3ce14048f29f3e0eaa0318a7e9129e27",
+    "mesh_sha256": "715994bddf4fa21300c7cf2d5f0ebaeb022525d4796ad78dc29ef294daae9f89",
+    "texture_sha256": "fcd13de018f3d2a3ebf7397460a47c1fda833f71b0c75b1b5d63682d6f38e9f7"
+  },
+  "script": "5ab735acdb7208eb9badcdbb2da6113480204f89e112f9fe77831216d0e427eb",
+  "angles": [
+    [
+      90,
+      0
+    ],
+    [
+      270,
+      0
+    ],
+    [
+      115,
+      12
+    ],
+    [
+      190,
+      15
+    ],
+    [
+      305,
+      0
+    ],
+    [
+      40,
+      0
+    ]
+  ],
+  "radius": 2.0,
+  "fov": 47.1,
+  "size": 320,
+  "background": 127,
+  "input": "a6f2bb5b00c39432f1fe3810da4f1f8e020fb52af50849682c76e6ef3d28d8b3",
+  "gt": "8f9322d4f42430cd6b99cdaa39ff186120346eb8cbffc1047b2c3aa5ec018d5b",
+  "gt_mask": "7af94aad34711f0f825564c21c694ccf25bea1c7d9ced7c737f7e1fe421282b7",
+  "source_verified": true,
+  "verified_standard_views": 6,
+  "pixels": [
+    10200,
+    10720,
+    11724,
+    14264,
+    11876,
+    11834
+  ],
+  "rgb": "26ebc36c9618c9e6cbde88482234a8b5bc0b23a787574daea2571c6f28b5b2b8",
+  "mask": "9b1e1ccb86b4be3ae26a5daa85ad3c222437098b8c9aca0d5bda581a8684f654"
+}

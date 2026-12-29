@@ -1,0 +1,90 @@
+{
+  "id": "Q02",
+  "camera_az_el": [
+    90,
+    0
+  ],
+  "input": "ed05c1ae8ae8af5d9fe3c4763cceb0985dc3f1a7b97e5577d10b0b5226578e0d",
+  "gt": "aba7a9b96f09acaea71fc27c04dfbdac98e33098c08fb09558322fab4829aaa0",
+  "gt_mask": "f488f4ab417860039824e4ec7b2278c1f0d7016030653bbb0cf163a9bb3a627a",
+  "background": 127,
+  "script": "7f95010f07fa1ef61920b2f87d94077e75ca46ac587455cbee7f58e4d24dc3b5",
+  "camera_frame": "angles relative to input, world_angles in GSO coordinates",
+  "asset": {
+    "source": "GSO",
+    "spec": "Olive_Kids_Birdie_Sidekick_Backpack",
+    "code": "54bd420851250ee607ad4d443c459f8b3ce14048f29f3e0eaa0318a7e9129e27",
+    "mesh_sha256": "3a51db25cb95378bb4312f1d7a0f56f1799784af4d4d742f1cbc83b6cde62dfa",
+    "texture_sha256": "2858c8a5b3c4904c91ea87bc48f1ab6593c87c03e7412089d2bab27ba9cf7468"
+  },
+  "angles": [
+    [
+      90,
+      0
+    ],
+    [
+      270,
+      0
+    ],
+    [
+      115,
+      12
+    ],
+    [
+      190,
+      15
+    ],
+    [
+      305,
+      0
+    ],
+    [
+      40,
+      0
+    ]
+  ],
+  "world_angles": [
+    [
+      180,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      205,
+      12
+    ],
+    [
+      280,
+      15
+    ],
+    [
+      35,
+      0
+    ],
+    [
+      130,
+      0
+    ]
+  ],
+  "radius": 2.0,
+  "fov": 47.1,
+  "size": 320,
+  "source_verified": true,
+  "verified_standard_views": 6,
+  "verified_novel_views": 6,
+  "check": "direct azimuth vs relative extrinsics @ Rz(-90)",
+  "pixels": [
+    23899,
+    23878,
+    26521,
+    25100,
+    26347,
+    28762
+  ],
+  "rgb": "09a096261cf96236b0d4500a65c338bd43c7483d7a4d7e5cd8efcc6898a99d28",
+  "mask": "f0885b29915bb8cb1dba75108f3788df2509c7e70d29bfa6652e8a674f04de11",
+  "helper": "5ab735acdb7208eb9badcdbb2da6113480204f89e112f9fe77831216d0e427eb"
+}

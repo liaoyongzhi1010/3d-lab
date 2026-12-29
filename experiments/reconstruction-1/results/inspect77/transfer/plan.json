@@ -1,0 +1,86 @@
+[
+ {
+  "id": "Q01",
+  "seed": 42,
+  "reference": "f67abbd3d69f971bb96e94e6a0cf12512d8e3f5557a8ec3b91e1d8ba8d31203a",
+  "depth": "23b28c64b3921709328d25f280b8870bb82322bd87dedf3a4923b0d0ffa9ebdf",
+  "A": [
+   "runs/Q01-42/A.png",
+   "48a927c0578456dec0894d10158942d2d515365c1aa666ded9b15b2c63a78eba"
+  ],
+  "F": [
+   "runs/Q01-42/F.png",
+   "d42a1d216e5d764f69a61a6ac98d673d4cb1697b7b7f8b5cdf7b0d42ef0e873d"
+  ]
+ },
+ {
+  "id": "Q02",
+  "seed": 42,
+  "reference": "3d7a5664de13b3892a860e94b7a9f0e10ed824cf1e2ef11a3ee77d39c1c54f08",
+  "depth": "b3682df3dd0e750d7f9e1fddce05e07a4a74eebef9f7dcf71defda4afd967d51",
+  "A": [
+   "runs/Q02-42/A.png",
+   "b60edb91fb43c2535bb75549bb8d7f2d921030f891b3f0f53ecb8e054f303f23"
+  ],
+  "F": [
+   "runs/Q02-42/F.png",
+   "43d0027971412f9595a2e3a576239212cadec0682468805154af18605d6418f2"
+  ]
+ },
+ {
+  "id": "Q03",
+  "seed": 42,
+  "reference": "acc8dd350f553f3f3e1a35ed261b45b4d6f06bb05d01f510ba8182dbb2ae6168",
+  "depth": "e3e258980f54a25453c768bec2037936500de8f2af4ef6848c3b0f4a2abdd333",
+  "A": [
+   "runs/Q03-42/A.png",
+   "6c55e3fc5f904a2d67c4de00dfd815f4b937dda8852be17df8ad008f8b537ec3"
+  ],
+  "F": [
+   "runs/Q03-42/F.png",
+   "ffac52b294bfab576bd4dad2a8ed71e5d4313f976e493beadf0b5434cfda6985"
+  ]
+ },
+ {
+  "id": "Q04",
+  "seed": 42,
+  "reference": "d822d84eff5c8bc5f553ab3a5f2eac2257705882b3777cb178adc4ea6c69b0ec",
+  "depth": "63e63a5505098b940a4cc026fa8128acead108edfa34bd53ca38cf56fe90a442",
+  "A": [
+   "runs/Q04-42/A.png",
+   "23b6de4cc19f39640c3dcd153afe42587bcd4baf15328d63efb8e0cbdee3d3f1"
+  ],
+  "F": [
+   "runs/Q04-42/F.png",
+   "77f7f21986a0378dece8750486614a090484c629c28f8e6d5e6096581f414ca0"
+  ]
+ },
+ {
+  "id": "Q05",
+  "seed": 42,
+  "reference": "f9522748c31584cff6be73e8f5e60c0578cfb1e11bb2e5d6b22ef14c25821a76",
+  "depth": "00613c7cce28990b271af5be56fcf6ae4cf1ee35b2b399cbcefbc89ac7832370",
+  "A": [
+   "runs/Q05-42/A.png",
+   "806b718a149b9e7e895439473526b3e4cc088ab08133684cea666e3c3298f0f8"
+  ],
+  "F": [
+   "runs/Q05-42/F.png",
+   "90f0096034141d2372d309e1f544d8226938b4579d226c5d79be35bf8d21c85c"
+  ]
+ },
+ {
+  "id": "Q06",
+  "seed": 42,
+  "reference": "7ee281910a98739dd399f911905be6d6158ce32dea23541fd51f0ecb2d4d599a",
+  "depth": "3b8b3fc4869c51f4c2e7391067a6b13e6b4bafd8c2c50a62cd0b2e8358364243",
+  "A": [
+   "runs/Q06-42/A.png",
+   "919d045e3fd1c43f10f19003f29f93c79b281128256f65da287454f16b09b646"
+  ],
+  "F": [
+   "runs/Q06-42/F.png",
+   "a05cd495cd944f46aecbdf002d6aeec412fc3a566ff12d1492c4af836ffddf2b"
+  ]
+ }
+]

@@ -1,0 +1,90 @@
+{
+  "id": "Q04",
+  "camera_az_el": [
+    90,
+    0
+  ],
+  "input": "21fb4f23b2405dfb9b8a2d924c4cb07a5ff4cf424c079e376ab5cb6a2f8ad04f",
+  "gt": "a6bea407dadc21b61319de4a1f343c217048593a4de04e5714ec3e63d6fc43db",
+  "gt_mask": "0b87a254867efb87e432de9a8795c5f6a8a0a7288978b13858a402084af07656",
+  "background": 127,
+  "script": "7f95010f07fa1ef61920b2f87d94077e75ca46ac587455cbee7f58e4d24dc3b5",
+  "camera_frame": "angles relative to input, world_angles in GSO coordinates",
+  "asset": {
+    "source": "GSO",
+    "spec": "SPEED_BOAT",
+    "code": "54bd420851250ee607ad4d443c459f8b3ce14048f29f3e0eaa0318a7e9129e27",
+    "mesh_sha256": "715994bddf4fa21300c7cf2d5f0ebaeb022525d4796ad78dc29ef294daae9f89",
+    "texture_sha256": "fcd13de018f3d2a3ebf7397460a47c1fda833f71b0c75b1b5d63682d6f38e9f7"
+  },
+  "angles": [
+    [
+      90,
+      0
+    ],
+    [
+      270,
+      0
+    ],
+    [
+      115,
+      12
+    ],
+    [
+      190,
+      15
+    ],
+    [
+      305,
+      0
+    ],
+    [
+      40,
+      0
+    ]
+  ],
+  "world_angles": [
+    [
+      180,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      205,
+      12
+    ],
+    [
+      280,
+      15
+    ],
+    [
+      35,
+      0
+    ],
+    [
+      130,
+      0
+    ]
+  ],
+  "radius": 2.0,
+  "fov": 47.1,
+  "size": 320,
+  "source_verified": true,
+  "verified_standard_views": 6,
+  "verified_novel_views": 6,
+  "check": "direct azimuth vs relative extrinsics @ Rz(-90)",
+  "pixels": [
+    12802,
+    10242,
+    13402,
+    12046,
+    11731,
+    11997
+  ],
+  "rgb": "4ab48c018458aa7b0fd7ba80dc7d845203a4f4515bcb41bda86c388385ab5a4e",
+  "mask": "12e26f7e49c141e5128cde9a938151ab6d2f11d1cef1d349118f7e14666f0cd4",
+  "helper": "5ab735acdb7208eb9badcdbb2da6113480204f89e112f9fe77831216d0e427eb"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "Q01",
+  "seed": 42,
+  "script": "931080392fb232f5782b69abfdcdaeda2a154a0d35b14026747e06cdbd3b9d73",
+  "input": "bc6efee9446b9456d51e4b8e419854a73d4087ee193806fff465360dbff8654e",
+  "arm": "A",
+  "steps": 36,
+  "reference": "f67abbd3d69f971bb96e94e6a0cf12512d8e3f5557a8ec3b91e1d8ba8d31203a",
+  "depth": null,
+  "scale": null,
+  "rgb": "48a927c0578456dec0894d10158942d2d515365c1aa666ded9b15b2c63a78eba",
+  "device": "NVIDIA RTX A6000",
+  "seconds": 13.839,
+  "peakMiB": 6438
+}

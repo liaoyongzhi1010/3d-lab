@@ -1,0 +1,56 @@
+{
+  "id": "X206",
+  "asset": {
+    "source": "GSO",
+    "spec": "TURBOPROP_AIRPLANE_WITH_PILOT",
+    "code": "54bd420851250ee607ad4d443c459f8b3ce14048f29f3e0eaa0318a7e9129e27",
+    "mesh_sha256": "fb1ef89de890f673e5d55e83f87120bd55e5d13d0ea229b30003bd0d56833156",
+    "texture_sha256": "a9bda1c37cb7f59eeb39cba3f3c9aada6132bc004f9b80e96fe4c183d2dc1584"
+  },
+  "script": "5ab735acdb7208eb9badcdbb2da6113480204f89e112f9fe77831216d0e427eb",
+  "angles": [
+    [
+      90,
+      0
+    ],
+    [
+      270,
+      0
+    ],
+    [
+      115,
+      12
+    ],
+    [
+      190,
+      15
+    ],
+    [
+      305,
+      0
+    ],
+    [
+      40,
+      0
+    ]
+  ],
+  "radius": 2.0,
+  "fov": 47.1,
+  "size": 320,
+  "background": 127,
+  "input": "ade4ee8b77a497af7ffdd3cb32eb13d96ad405150d4edb9d1af2e48a6a8463b3",
+  "gt": "abebe6f39e2145e21ae3ae6f001f118530dbd96d271a86d6ea22233d43ad20bb",
+  "gt_mask": "c2e6f769d8fa98f67c860722f268d2388b592008a5f83e562f1d1385980b1bcc",
+  "source_verified": true,
+  "verified_standard_views": 6,
+  "pixels": [
+    15661,
+    18046,
+    15604,
+    17786,
+    16300,
+    14470
+  ],
+  "rgb": "cf75bd16ef35ef0f859e4e33904371adc6914970f533c256edc5bedb9923bc49",
+  "mask": "17a5c6e92cc4a6829d24878f46fb016ad17efa30ae8c6d25a7ba65184f881879"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "Q06",
+  "camera_az_el": [
+    90,
+    0
+  ],
+  "input": "e576808a3a8f89184db438139bd432540edb93156a5fbd4633492d213f92dc3c",
+  "gt": "7b371c09ed685ea10ef900b0ba935badbdf12785f13276767b74867689a5d389",
+  "gt_mask": "03bed85fe75d32e2be8b2e6d6484f90e270566610583af1695bab91f64b0ec26",
+  "background": 127,
+  "script": "7f95010f07fa1ef61920b2f87d94077e75ca46ac587455cbee7f58e4d24dc3b5",
+  "camera_frame": "angles relative to input, world_angles in GSO coordinates",
+  "object_id": "Cole_Hardware_Hammer_Black",
+  "focus": "tool head, shaft and attachment",
+  "revision": "ee2e4626a191aaea219749b67ff50b07878a9ff3",
+  "dataset": "hugging-3d/gso-objects",
+  "license": "cc-by-4.0",
+  "files": {
+    "metadata.json": "ea6aefcdaa4884c25f6171247be43a3ba9f1c7a4002e89315313335ccf562f20",
+    "model.mtl": "857543aabcc8a25b1c200b087d6bbe7395cd865666930960fa0f0aec421ea6aa",
+    "model.obj": "34d0468921a8e86a50a45c1a02470489ed250424962844533d2bad3c6f83972d",
+    "texture.png": "96e01eb662cbd0f23b3620c2e159a21a7a63eb8f1169a1693ec7e91ed282773d"
+  },
+  "split": "side77",
+  "selection": "6f8088861a86a8c9649c1ad96e11e0ed1328b65582cd1d6363991227ffb71188",
+  "reference": "151d5c1bba17511fe7c6421f59de30befcfbcbc68bd1c79e7fcacaac33692fdf",
+  "angles": [
+    [
+      30,
+      30
+    ],
+    [
+      90,
+      -20
+    ],
+    [
+      150,
+      30
+    ],
+    [
+      210,
+      -20
+    ],
+    [
+      270,
+      30
+    ],
+    [
+      330,
+      -20
+    ]
+  ],
+  "world_angles": [
+    [
+      120,
+      30
+    ],
+    [
+      180,
+      -20
+    ],
+    [
+      240,
+      30
+    ],
+    [
+      300,
+      -20
+    ],
+    [
+      0,
+      30
+    ],
+    [
+      60,
+      -20
+    ]
+  ],
+  "foreground": 0.65,
+  "novel_meta": "ad6e54b4a33116504f99870cd709a73a1b47a12553230677602f3a723ab31bdd"
+}

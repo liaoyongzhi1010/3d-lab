@@ -1,0 +1,56 @@
+{
+  "id": "Q06",
+  "asset": {
+    "source": "GSO",
+    "spec": "Cole_Hardware_Hammer_Black",
+    "code": "54bd420851250ee607ad4d443c459f8b3ce14048f29f3e0eaa0318a7e9129e27",
+    "mesh_sha256": "34d0468921a8e86a50a45c1a02470489ed250424962844533d2bad3c6f83972d",
+    "texture_sha256": "96e01eb662cbd0f23b3620c2e159a21a7a63eb8f1169a1693ec7e91ed282773d"
+  },
+  "script": "5ab735acdb7208eb9badcdbb2da6113480204f89e112f9fe77831216d0e427eb",
+  "angles": [
+    [
+      90,
+      0
+    ],
+    [
+      270,
+      0
+    ],
+    [
+      115,
+      12
+    ],
+    [
+      190,
+      15
+    ],
+    [
+      305,
+      0
+    ],
+    [
+      40,
+      0
+    ]
+  ],
+  "radius": 2.0,
+  "fov": 47.1,
+  "size": 320,
+  "background": 127,
+  "input": "470c84091d25865bea28f0714613c1fadcbecff3c5531f0427981b46716693ce",
+  "gt": "10ceb9661c25e812747082e661a074abbea9489baf96773ae8b49374cef9c470",
+  "gt_mask": "f7788d97d1cac24482a0ea920a65d35a2c4429fb886b555d2496cef3b0f03b58",
+  "source_verified": true,
+  "verified_standard_views": 6,
+  "pixels": [
+    4733,
+    4732,
+    4345,
+    2675,
+    4823,
+    4660
+  ],
+  "rgb": "bccfd23958a3f62137c2a7b22a1020c6f01176a559f34673a82ae11dfddf7eec",
+  "mask": "9714dc034ac41db9c020f2f176385d6bdd6a4f3c3867597440ae3a3de9bb0e92"
+}

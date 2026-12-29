@@ -1,0 +1,54 @@
+{
+  "id": "Q05",
+  "object_id": "MINI_FIRE_ENGINE",
+  "focus": "cab, rear equipment and attachments",
+  "revision": "ee2e4626a191aaea219749b67ff50b07878a9ff3",
+  "dataset": "hugging-3d/gso-objects",
+  "license": "cc-by-4.0",
+  "files": {
+    "metadata.json": "6a727253aff250bfa6f9903fb436afc6273ae359493f949f7a62580038a3d466",
+    "model.mtl": "857543aabcc8a25b1c200b087d6bbe7395cd865666930960fa0f0aec421ea6aa",
+    "model.obj": "928c9b9f3726e94631ff50a09b361d73fa5d7970058518c1e504ad94c5be51e6",
+    "texture.png": "b478f3f12ef215528bb8b4dc39207209a2e5836d994dbd530a99f754e3753290"
+  },
+  "split": "holdout77",
+  "selection": "8910b63fa9b2f0bd2c9db6fa6ea3f1f9d2fa34c8a123bfc399691ba3c7748d5b",
+  "input": "4431b70bcda0fefde3c32462137c0b4f12d3c79446be7f5340e27a56a3872bbc",
+  "reference": "f9522748c31584cff6be73e8f5e60c0578cfb1e11bb2e5d6b22ef14c25821a76",
+  "gt": "a9bc68f16bc5041da8836342a32ca170ec1e9f542b6a7bc8e2a4fb7239d80e72",
+  "gt_mask": "aa5ab85e833c03d3a16cf4af5604f9bca84e1dce622591b4ae9522261f1fb9d9",
+  "camera_az_el": [
+    0,
+    0
+  ],
+  "angles": [
+    [
+      30,
+      30
+    ],
+    [
+      90,
+      -20
+    ],
+    [
+      150,
+      30
+    ],
+    [
+      210,
+      -20
+    ],
+    [
+      270,
+      30
+    ],
+    [
+      330,
+      -20
+    ]
+  ],
+  "foreground": 0.65,
+  "background": 127,
+  "novel_meta": "aed0bf294e7f44f7921f702f594368dcc3963682d28d5b403a55e1b0a6768cab",
+  "script": "c19e0619700b256eb17ffdd42e156b1803de466917318d3ed440b91cc9c390ed"
+}

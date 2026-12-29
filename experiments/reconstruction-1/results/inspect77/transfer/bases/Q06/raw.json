@@ -1,0 +1,49 @@
+{
+  "id": "Q06",
+  "seed": 42,
+  "script": "931080392fb232f5782b69abfdcdaeda2a154a0d35b14026747e06cdbd3b9d73",
+  "input": "470c84091d25865bea28f0714613c1fadcbecff3c5531f0427981b46716693ce",
+  "mode": "luminance",
+  "alpha_cutoff": 0.5,
+  "angles": [
+    [
+      30,
+      30
+    ],
+    [
+      90,
+      -20
+    ],
+    [
+      150,
+      30
+    ],
+    [
+      210,
+      -20
+    ],
+    [
+      270,
+      30
+    ],
+    [
+      330,
+      -20
+    ]
+  ],
+  "n": 16384,
+  "area": [
+    4874,
+    5623,
+    4981,
+    4513,
+    5617,
+    5303
+  ],
+  "depth": "3b8b3fc4869c51f4c2e7391067a6b13e6b4bafd8c2c50a62cd0b2e8358364243",
+  "gs": "c734e919eda9006fa9a6db9a19b0e0c7d4a3516179f34c5c350d46f051859656",
+  "rays": "9e117a2b09600c2148163dc5d16ddd0f42d2cc4b6894d099ce2c8f1305e8a975",
+  "helper": "99bd9ee2e4c3a192f7632b15ea655aa9e7dfdbbfbab48e3e8eaeaa11e3d505b6",
+  "device": "NVIDIA RTX A6000",
+  "seconds": 0.896
+}

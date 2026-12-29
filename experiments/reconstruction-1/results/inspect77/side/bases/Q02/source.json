@@ -1,0 +1,81 @@
+{
+  "id": "Q02",
+  "camera_az_el": [
+    90,
+    0
+  ],
+  "input": "ed05c1ae8ae8af5d9fe3c4763cceb0985dc3f1a7b97e5577d10b0b5226578e0d",
+  "gt": "aba7a9b96f09acaea71fc27c04dfbdac98e33098c08fb09558322fab4829aaa0",
+  "gt_mask": "f488f4ab417860039824e4ec7b2278c1f0d7016030653bbb0cf163a9bb3a627a",
+  "background": 127,
+  "script": "7f95010f07fa1ef61920b2f87d94077e75ca46ac587455cbee7f58e4d24dc3b5",
+  "camera_frame": "angles relative to input, world_angles in GSO coordinates",
+  "object_id": "Olive_Kids_Birdie_Sidekick_Backpack",
+  "focus": "straps, rear surface and front pocket",
+  "revision": "ee2e4626a191aaea219749b67ff50b07878a9ff3",
+  "dataset": "hugging-3d/gso-objects",
+  "license": "cc-by-4.0",
+  "files": {
+    "metadata.json": "b4bd13809782f8cf417d1b1ec94cdef77b11ccb8f9deb44bfb186afede8e7c19",
+    "model.mtl": "857543aabcc8a25b1c200b087d6bbe7395cd865666930960fa0f0aec421ea6aa",
+    "model.obj": "3a51db25cb95378bb4312f1d7a0f56f1799784af4d4d742f1cbc83b6cde62dfa",
+    "texture.png": "2858c8a5b3c4904c91ea87bc48f1ab6593c87c03e7412089d2bab27ba9cf7468"
+  },
+  "split": "side77",
+  "selection": "6f8088861a86a8c9649c1ad96e11e0ed1328b65582cd1d6363991227ffb71188",
+  "reference": "31b7e234002ad73c7157f5e0b2dfa7de5b453270a7df4ffaaad6746c47f22d9a",
+  "angles": [
+    [
+      30,
+      30
+    ],
+    [
+      90,
+      -20
+    ],
+    [
+      150,
+      30
+    ],
+    [
+      210,
+      -20
+    ],
+    [
+      270,
+      30
+    ],
+    [
+      330,
+      -20
+    ]
+  ],
+  "world_angles": [
+    [
+      120,
+      30
+    ],
+    [
+      180,
+      -20
+    ],
+    [
+      240,
+      30
+    ],
+    [
+      300,
+      -20
+    ],
+    [
+      0,
+      30
+    ],
+    [
+      60,
+      -20
+    ]
+  ],
+  "foreground": 0.65,
+  "novel_meta": "6b12f8a8e445944b866f6094816d56eea83ed8cef769b9047d6597870f832b9f"
+}

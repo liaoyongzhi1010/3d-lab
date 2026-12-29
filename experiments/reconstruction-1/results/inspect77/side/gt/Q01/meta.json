@@ -1,0 +1,90 @@
+{
+  "id": "Q01",
+  "camera_az_el": [
+    90,
+    0
+  ],
+  "input": "14760fb1981f34ca2e91172ed0f13c314dcd012ad765f9aa8a1214c18db587d6",
+  "gt": "500f3be0889b70092c656a4c342e984d781f05c54d19ddc5570b5c37a7066668",
+  "gt_mask": "6d12a2cb5d602e0c1b0260f6acf90fa97fe5158a3ad5065927687cba37eafb56",
+  "background": 127,
+  "script": "7f95010f07fa1ef61920b2f87d94077e75ca46ac587455cbee7f58e4d24dc3b5",
+  "camera_frame": "angles relative to input, world_angles in GSO coordinates",
+  "asset": {
+    "source": "GSO",
+    "spec": "Schleich_Lion_Action_Figure",
+    "code": "54bd420851250ee607ad4d443c459f8b3ce14048f29f3e0eaa0318a7e9129e27",
+    "mesh_sha256": "5a50423bce5531e9c638ad814e775ac8301a0131e65fb4cd5db0bd301c390f23",
+    "texture_sha256": "27bf1f326618081773a92efc0a3938bea99c51e3cb85739e3da008048dc221a6"
+  },
+  "angles": [
+    [
+      90,
+      0
+    ],
+    [
+      270,
+      0
+    ],
+    [
+      115,
+      12
+    ],
+    [
+      190,
+      15
+    ],
+    [
+      305,
+      0
+    ],
+    [
+      40,
+      0
+    ]
+  ],
+  "world_angles": [
+    [
+      180,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      205,
+      12
+    ],
+    [
+      280,
+      15
+    ],
+    [
+      35,
+      0
+    ],
+    [
+      130,
+      0
+    ]
+  ],
+  "radius": 2.0,
+  "fov": 47.1,
+  "size": 320,
+  "source_verified": true,
+  "verified_standard_views": 6,
+  "verified_novel_views": 6,
+  "check": "direct azimuth vs relative extrinsics @ Rz(-90)",
+  "pixels": [
+    7913,
+    6012,
+    8756,
+    10711,
+    8746,
+    10481
+  ],
+  "rgb": "96864846315a3ed3c1418748b99de2f0d36c425bd3895d89e501ffbd3682e039",
+  "mask": "d39eb3a29e83080b56420082be51f9f8da374c3035b933fbdf272d5b02b4e8d4",
+  "helper": "5ab735acdb7208eb9badcdbb2da6113480204f89e112f9fe77831216d0e427eb"
+}

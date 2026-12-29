@@ -1,0 +1,36 @@
+{
+  "source": "b277bf14c12d1fdcf42076f1c279bee7faabb817f2b24ab8267c0dfbd9834e03",
+  "mask": "u2net",
+  "arm": "A",
+  "angles": [
+    [
+      90,
+      0
+    ],
+    [
+      270,
+      0
+    ],
+    [
+      115,
+      12
+    ],
+    [
+      190,
+      15
+    ],
+    [
+      305,
+      0
+    ],
+    [
+      40,
+      0
+    ]
+  ],
+  "splats": 476254,
+  "scale": 0.7384951316540773,
+  "ply": "0f059740ece0a2fbab85438ff9d4c7df24a7c6e6ebb83a739564a14fb9484e30",
+  "poses_mean_error_deg": 32.26311206610037,
+  "render": "2107a25355fa8b30c118b30a8111971b9ce29ac1f149d7f0f55dad4bb0d56318"
+}

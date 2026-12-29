@@ -1,0 +1,58 @@
+{
+  "id": "H19",
+  "asset": {
+    "source": "ch42_shapes",
+    "spec": [
+      "salute",
+      1,
+      -71
+    ],
+    "code": "7734cb1b27ca0176c8ca801e816e6c3a6e3671edb10ada6fd47bd670c33033a6"
+  },
+  "script": "5ab735acdb7208eb9badcdbb2da6113480204f89e112f9fe77831216d0e427eb",
+  "angles": [
+    [
+      90,
+      0
+    ],
+    [
+      270,
+      0
+    ],
+    [
+      115,
+      12
+    ],
+    [
+      190,
+      15
+    ],
+    [
+      305,
+      0
+    ],
+    [
+      40,
+      0
+    ]
+  ],
+  "radius": 2.0,
+  "fov": 47.1,
+  "size": 320,
+  "background": 127,
+  "input": "33376430949a13023405ccc6a510b5ee9b4924a52e50d5122a8b2c648186026f",
+  "gt": "043162229f9d7021f7b255e396faa7fe41a21a3b710e987d6a0fade3bda0754b",
+  "gt_mask": "6456c2ba16961614c308e35074fee9b76d7207ae6f1d77d6eaf6a8837f7a1aae",
+  "source_verified": true,
+  "verified_standard_views": 6,
+  "pixels": [
+    12857,
+    12745,
+    12152,
+    9057,
+    13071,
+    11344
+  ],
+  "rgb": "4031433c8126fda1b31887aa2c3203e147976c2ea65670deaded7b1e8d515853",
+  "mask": "16991dd9578a42794548a219d4625d86fb75edb0abb83cdc2d813c02addf3c6d"
+}

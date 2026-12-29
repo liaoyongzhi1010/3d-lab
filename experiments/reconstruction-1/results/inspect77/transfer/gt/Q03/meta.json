@@ -1,0 +1,56 @@
+{
+  "id": "Q03",
+  "asset": {
+    "source": "GSO",
+    "spec": "Threshold_Porcelain_Coffee_Mug_All_Over_Bead_White",
+    "code": "54bd420851250ee607ad4d443c459f8b3ce14048f29f3e0eaa0318a7e9129e27",
+    "mesh_sha256": "54687d579123bd57cb0b3ea939f5bf2b98188dfa26a045dc65c7898beb5e3540",
+    "texture_sha256": "bab4363b4e86e3352718ef1c3849a632fa06f83528bb408f4b533ceb01b3bc25"
+  },
+  "script": "5ab735acdb7208eb9badcdbb2da6113480204f89e112f9fe77831216d0e427eb",
+  "angles": [
+    [
+      90,
+      0
+    ],
+    [
+      270,
+      0
+    ],
+    [
+      115,
+      12
+    ],
+    [
+      190,
+      15
+    ],
+    [
+      305,
+      0
+    ],
+    [
+      40,
+      0
+    ]
+  ],
+  "radius": 2.0,
+  "fov": 47.1,
+  "size": 320,
+  "background": 127,
+  "input": "0dabcceb3fb1b2cc0d32246a987b59a335e992113720f3eccd89cfa82edb7e8d",
+  "gt": "a009d7aa922ad738450917c700296d0bb0ae7a8f3eeb249a87194c27eede6c54",
+  "gt_mask": "9127db9f0fb23988f5347171df8119681b0fb55225cf0f6e4769ccb508e89213",
+  "source_verified": true,
+  "verified_standard_views": 6,
+  "pixels": [
+    27375,
+    27551,
+    24755,
+    20774,
+    29056,
+    28531
+  ],
+  "rgb": "42a007b21342e99b89161b3a84fea77af307a2429da7373cd9994e2142a1ab2c",
+  "mask": "7a247dc5fb2081335c6ccd24597fa536574310ed30ec806b2b5a6ad269c97691"
+}

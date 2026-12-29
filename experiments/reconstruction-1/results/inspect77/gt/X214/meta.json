@@ -1,0 +1,56 @@
+{
+  "id": "X214",
+  "asset": {
+    "source": "GSO",
+    "spec": "Breyer_Horse_Of_The_Year_2015",
+    "code": "54bd420851250ee607ad4d443c459f8b3ce14048f29f3e0eaa0318a7e9129e27",
+    "mesh_sha256": "b2858a5254b94c54a132edd3874ff8fccf0e55aabaf9105b460c79884ad3cf43",
+    "texture_sha256": "de00eefd7a88ff7d01467abe15581aebce98a52e6031fbed43af2cd83d5ae57c"
+  },
+  "script": "5ab735acdb7208eb9badcdbb2da6113480204f89e112f9fe77831216d0e427eb",
+  "angles": [
+    [
+      90,
+      0
+    ],
+    [
+      270,
+      0
+    ],
+    [
+      115,
+      12
+    ],
+    [
+      190,
+      15
+    ],
+    [
+      305,
+      0
+    ],
+    [
+      40,
+      0
+    ]
+  ],
+  "radius": 2.0,
+  "fov": 47.1,
+  "size": 320,
+  "background": 127,
+  "input": "c9163dae6a976a237ac0e0bcc3cf435d6803166454116d2ee7407aab95fed0a0",
+  "gt": "740a8db61a68d9cb1f94c1a0ecb93720c3c61858e50c893872ac7354a086c955",
+  "gt_mask": "658fb8f6d389bb389a7e62d3eaf4b295a60224ccc54650e60621a71b7221a5f5",
+  "source_verified": true,
+  "verified_standard_views": 6,
+  "pixels": [
+    9707,
+    9801,
+    9466,
+    4437,
+    8991,
+    7235
+  ],
+  "rgb": "9d468300f4e20f28888ce9fe7c8cb2f402686ad0694bd8911a96de79d725ab28",
+  "mask": "4e11347a856fef879802755373d27d2ab0a0f313c1c0a3b90a27e023f546dfab"
+}

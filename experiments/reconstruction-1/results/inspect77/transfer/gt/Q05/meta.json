@@ -1,0 +1,56 @@
+{
+  "id": "Q05",
+  "asset": {
+    "source": "GSO",
+    "spec": "MINI_FIRE_ENGINE",
+    "code": "54bd420851250ee607ad4d443c459f8b3ce14048f29f3e0eaa0318a7e9129e27",
+    "mesh_sha256": "928c9b9f3726e94631ff50a09b361d73fa5d7970058518c1e504ad94c5be51e6",
+    "texture_sha256": "b478f3f12ef215528bb8b4dc39207209a2e5836d994dbd530a99f754e3753290"
+  },
+  "script": "5ab735acdb7208eb9badcdbb2da6113480204f89e112f9fe77831216d0e427eb",
+  "angles": [
+    [
+      90,
+      0
+    ],
+    [
+      270,
+      0
+    ],
+    [
+      115,
+      12
+    ],
+    [
+      190,
+      15
+    ],
+    [
+      305,
+      0
+    ],
+    [
+      40,
+      0
+    ]
+  ],
+  "radius": 2.0,
+  "fov": 47.1,
+  "size": 320,
+  "background": 127,
+  "input": "4431b70bcda0fefde3c32462137c0b4f12d3c79446be7f5340e27a56a3872bbc",
+  "gt": "a9bc68f16bc5041da8836342a32ca170ec1e9f542b6a7bc8e2a4fb7239d80e72",
+  "gt_mask": "aa5ab85e833c03d3a16cf4af5604f9bca84e1dce622591b4ae9522261f1fb9d9",
+  "source_verified": true,
+  "verified_standard_views": 6,
+  "pixels": [
+    13289,
+    14048,
+    18470,
+    23440,
+    19157,
+    21015
+  ],
+  "rgb": "96dad0958a4750727e77ed2b2aea037fd9e12e34fc35a793921beedd238a0bb9",
+  "mask": "ff98985ff38e583ed6df1047924939e051f3b85ec8b3cef92104a98ea7f42624"
+}

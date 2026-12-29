@@ -1,0 +1,90 @@
+{
+  "id": "Q06",
+  "camera_az_el": [
+    90,
+    0
+  ],
+  "input": "e576808a3a8f89184db438139bd432540edb93156a5fbd4633492d213f92dc3c",
+  "gt": "7b371c09ed685ea10ef900b0ba935badbdf12785f13276767b74867689a5d389",
+  "gt_mask": "03bed85fe75d32e2be8b2e6d6484f90e270566610583af1695bab91f64b0ec26",
+  "background": 127,
+  "script": "7f95010f07fa1ef61920b2f87d94077e75ca46ac587455cbee7f58e4d24dc3b5",
+  "camera_frame": "angles relative to input, world_angles in GSO coordinates",
+  "asset": {
+    "source": "GSO",
+    "spec": "Cole_Hardware_Hammer_Black",
+    "code": "54bd420851250ee607ad4d443c459f8b3ce14048f29f3e0eaa0318a7e9129e27",
+    "mesh_sha256": "34d0468921a8e86a50a45c1a02470489ed250424962844533d2bad3c6f83972d",
+    "texture_sha256": "96e01eb662cbd0f23b3620c2e159a21a7a63eb8f1169a1693ec7e91ed282773d"
+  },
+  "angles": [
+    [
+      90,
+      0
+    ],
+    [
+      270,
+      0
+    ],
+    [
+      115,
+      12
+    ],
+    [
+      190,
+      15
+    ],
+    [
+      305,
+      0
+    ],
+    [
+      40,
+      0
+    ]
+  ],
+  "world_angles": [
+    [
+      180,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      205,
+      12
+    ],
+    [
+      280,
+      15
+    ],
+    [
+      35,
+      0
+    ],
+    [
+      130,
+      0
+    ]
+  ],
+  "radius": 2.0,
+  "fov": 47.1,
+  "size": 320,
+  "source_verified": true,
+  "verified_standard_views": 6,
+  "verified_novel_views": 6,
+  "check": "direct azimuth vs relative extrinsics @ Rz(-90)",
+  "pixels": [
+    1849,
+    3741,
+    3136,
+    4803,
+    4577,
+    3968
+  ],
+  "rgb": "7bcf88cc3372b76ac7889c38ba90c839f829d0ebcf9d25049c4fcb121389f690",
+  "mask": "b3c7142d83c36c459579db4aebe93990f03edea09328f04597d5d71d830d96ae",
+  "helper": "5ab735acdb7208eb9badcdbb2da6113480204f89e112f9fe77831216d0e427eb"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "Q04",
+  "camera_az_el": [
+    90,
+    0
+  ],
+  "input": "21fb4f23b2405dfb9b8a2d924c4cb07a5ff4cf424c079e376ab5cb6a2f8ad04f",
+  "gt": "a6bea407dadc21b61319de4a1f343c217048593a4de04e5714ec3e63d6fc43db",
+  "gt_mask": "0b87a254867efb87e432de9a8795c5f6a8a0a7288978b13858a402084af07656",
+  "background": 127,
+  "script": "7f95010f07fa1ef61920b2f87d94077e75ca46ac587455cbee7f58e4d24dc3b5",
+  "camera_frame": "angles relative to input, world_angles in GSO coordinates",
+  "object_id": "SPEED_BOAT",
+  "focus": "bow and stern orientation",
+  "revision": "ee2e4626a191aaea219749b67ff50b07878a9ff3",
+  "dataset": "hugging-3d/gso-objects",
+  "license": "cc-by-4.0",
+  "files": {
+    "metadata.json": "cb0ee417d9f92d6c1a44df1dc9aa356baaed59f0d623554909fce77847606b93",
+    "model.mtl": "857543aabcc8a25b1c200b087d6bbe7395cd865666930960fa0f0aec421ea6aa",
+    "model.obj": "715994bddf4fa21300c7cf2d5f0ebaeb022525d4796ad78dc29ef294daae9f89",
+    "texture.png": "fcd13de018f3d2a3ebf7397460a47c1fda833f71b0c75b1b5d63682d6f38e9f7"
+  },
+  "split": "side77",
+  "selection": "6f8088861a86a8c9649c1ad96e11e0ed1328b65582cd1d6363991227ffb71188",
+  "reference": "173b1728f7cbf560ca603c0fa9d5d9e6365d6eaf6e12a6143f8e32e40e97d310",
+  "angles": [
+    [
+      30,
+      30
+    ],
+    [
+      90,
+      -20
+    ],
+    [
+      150,
+      30
+    ],
+    [
+      210,
+      -20
+    ],
+    [
+      270,
+      30
+    ],
+    [
+      330,
+      -20
+    ]
+  ],
+  "world_angles": [
+    [
+      120,
+      30
+    ],
+    [
+      180,
+      -20
+    ],
+    [
+      240,
+      30
+    ],
+    [
+      300,
+      -20
+    ],
+    [
+      0,
+      30
+    ],
+    [
+      60,
+      -20
+    ]
+  ],
+  "foreground": 0.65,
+  "novel_meta": "ba53cfeb8d3da03a1451e532727efd95d11681247f3ea8f0001981070e48a2c8"
+}

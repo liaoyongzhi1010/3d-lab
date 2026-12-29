@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "Q01",
+    "seed": 42,
+    "arm": "A",
+    "sha": "48a927c0578456dec0894d10158942d2d515365c1aa666ded9b15b2c63a78eba",
+    "gt": "1666ec32e250fa1cc4c522f37bd4748ebbe3f6975011dd797f06d212d5d383f8",
+    "gt_mask": "c205dfc7da4284a06a12d1ee632231dff1bc3244a56a9c8f6570516ec88632ac",
+    "generation": "ee733d03e93e255ec1143c92140f6501393e0612f8fa3e24b5e35859c8017eae",
+    "script": "4a66b6e545a94c735e56016e1b6efd72e216cd45d8894a39fe88380aa27acd31",
+    "asset": "474a96eed2320b4200f7bf5289213679c8dfefffd253f1a2592983c22eb55fe8",
+    "object_id": "Schleich_Lion_Action_Figure"
+  },
+  "protocol": {
+    "met3r": "MASt3R, DINO16, FeatUp, cosine, 256x256, directed V1->V2 through V6->V1",
+    "lpips": "AlexNet v0.1, 320x320, RGB vs matched target, range [-1,1]",
+    "iou": "real37_eval.mask(RGB) vs gt-mask.png > 0, 320x320",
+    "overlap": "MEt3R pair overlap fraction, diagnostic",
+    "err1": "real37_eval.agreement, 1 px dilation",
+    "err3": "real37_eval.agreement, 3 px dilation",
+    "aggregation": "six observations per object and arm, equal object weight, delta = F - A"
+  },
+  "helpers": {
+    "eval46": "589989a046aa735ce01fb69e07756201a47b1d8302cfe89cdbaea7ab412aa37a",
+    "mv41_base": "9849e8b5fc12d462ab292255ce948ec6715e5a874ee2f3a7878daec47d8e66aa",
+    "real37_eval": "ae9b02d9f4419f579042d5cec0e2baac87e60523830054cd3f63b5f3dd46edc2"
+  },
+  "metrics": "c7249270ec7dec38194f5174cad232e8f45df48441e1c0e5993fb39340ccb152",
+  "device": "NVIDIA RTX A6000",
+  "torch": "2.4.0+cu121",
+  "seconds": 5.2697244212031364
+}

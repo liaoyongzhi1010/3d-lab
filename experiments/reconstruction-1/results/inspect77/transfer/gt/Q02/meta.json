@@ -1,0 +1,56 @@
+{
+  "id": "Q02",
+  "asset": {
+    "source": "GSO",
+    "spec": "Olive_Kids_Birdie_Sidekick_Backpack",
+    "code": "54bd420851250ee607ad4d443c459f8b3ce14048f29f3e0eaa0318a7e9129e27",
+    "mesh_sha256": "3a51db25cb95378bb4312f1d7a0f56f1799784af4d4d742f1cbc83b6cde62dfa",
+    "texture_sha256": "2858c8a5b3c4904c91ea87bc48f1ab6593c87c03e7412089d2bab27ba9cf7468"
+  },
+  "script": "5ab735acdb7208eb9badcdbb2da6113480204f89e112f9fe77831216d0e427eb",
+  "angles": [
+    [
+      90,
+      0
+    ],
+    [
+      270,
+      0
+    ],
+    [
+      115,
+      12
+    ],
+    [
+      190,
+      15
+    ],
+    [
+      305,
+      0
+    ],
+    [
+      40,
+      0
+    ]
+  ],
+  "radius": 2.0,
+  "fov": 47.1,
+  "size": 320,
+  "background": 127,
+  "input": "f7e20107d9c958c821cfc0e566b1c2a759102a0678010a6d1c59141ca256d132",
+  "gt": "a06706198446eb7cd4a0411af394a92d5826f6c403ffb364129fe55eff86448d",
+  "gt_mask": "62ebf681aa4da50e467dc30423f2eb068342824b6d21752553e6e9f5b6e137de",
+  "source_verified": true,
+  "verified_standard_views": 6,
+  "pixels": [
+    28423,
+    25145,
+    28834,
+    25222,
+    27632,
+    26561
+  ],
+  "rgb": "3ee5d7ada87352ef874792791500097127888668e45b28cc9602abc9815cb3e8",
+  "mask": "59fbc81af4615ec951fc79fa2c2460f036021f48058a83634d7aad68a1fc47f7"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "Q04",
+  "object_id": "SPEED_BOAT",
+  "focus": "bow and stern orientation",
+  "revision": "ee2e4626a191aaea219749b67ff50b07878a9ff3",
+  "dataset": "hugging-3d/gso-objects",
+  "license": "cc-by-4.0",
+  "files": {
+    "metadata.json": "cb0ee417d9f92d6c1a44df1dc9aa356baaed59f0d623554909fce77847606b93",
+    "model.mtl": "857543aabcc8a25b1c200b087d6bbe7395cd865666930960fa0f0aec421ea6aa",
+    "model.obj": "715994bddf4fa21300c7cf2d5f0ebaeb022525d4796ad78dc29ef294daae9f89",
+    "texture.png": "fcd13de018f3d2a3ebf7397460a47c1fda833f71b0c75b1b5d63682d6f38e9f7"
+  },
+  "split": "holdout77",
+  "selection": "8910b63fa9b2f0bd2c9db6fa6ea3f1f9d2fa34c8a123bfc399691ba3c7748d5b",
+  "input": "a6f2bb5b00c39432f1fe3810da4f1f8e020fb52af50849682c76e6ef3d28d8b3",
+  "reference": "d822d84eff5c8bc5f553ab3a5f2eac2257705882b3777cb178adc4ea6c69b0ec",
+  "gt": "8f9322d4f42430cd6b99cdaa39ff186120346eb8cbffc1047b2c3aa5ec018d5b",
+  "gt_mask": "7af94aad34711f0f825564c21c694ccf25bea1c7d9ced7c737f7e1fe421282b7",
+  "camera_az_el": [
+    0,
+    0
+  ],
+  "angles": [
+    [
+      30,
+      30
+    ],
+    [
+      90,
+      -20
+    ],
+    [
+      150,
+      30
+    ],
+    [
+      210,
+      -20
+    ],
+    [
+      270,
+      30
+    ],
+    [
+      330,
+      -20
+    ]
+  ],
+  "foreground": 0.65,
+  "background": 127,
+  "novel_meta": "1428deec2113e1ed7d4e881c9cae19a7cb399a1a757a3424c986a7d14060ce99",
+  "script": "c19e0619700b256eb17ffdd42e156b1803de466917318d3ed440b91cc9c390ed"
+}
