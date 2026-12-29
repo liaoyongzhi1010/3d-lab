@@ -1,0 +1,15 @@
+{
+ "id": "X080",
+ "arm": "O",
+ "seed": 42,
+ "reference": "47b45eddfd026bc347de44a62a428dbcb62f0e45cf6c8b7e05a5dd962722049b",
+ "depth": "247c4a414361e051915009d73bbaa1aab943b0389d04a7c9491ece69bb6c9b57",
+ "rgb": "d4ceab4cdeac91519fb0acd1a6ccf6bbe4784a8534aac6fcfe66c6293722933e",
+ "steps": 36,
+ "scale": 0.75,
+ "script": "411930ce38e16f4b808cd1f3171607dedcf345793699d5e07d5f4827de9c621b",
+ "device": "NVIDIA RTX A6000",
+ "F_sha": "6106c24971a5767d037caefecd77b9f4215ffa5622b73f3f63dd76ac157110bf",
+ "seconds": 15.66,
+ "peakMiB": 7160
+}

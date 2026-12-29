@@ -3,10 +3,10 @@
 *{box-sizing:border-box}body{margin:0;background:#f5f6fa;color:#172d41;font-family:system-ui,"PingFang SC",sans-serif;font-size:14px}main{max-width:1580px;margin:auto;padding:24px 30px}header,.controls,.item,.modes,.links,footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between}h1{font-size:27px;margin:3px 0 8px;letter-spacing:.02em}.muted,small{color:#596c7d;font-size:12px;line-height:1.6}.k{color:#087968;font-weight:700;font-size:13px}.controls{position:sticky;top:0;z-index:3;padding:11px 0;background:#f5f6fa;border-bottom:1px solid #d4dce4}button,select{font:inherit;font-weight:550;cursor:pointer;padding:8px 13px;border:1px solid #ccd7e1;color:#152f43;background:white;border-radius:8px}button:hover,select:focus,button:focus-visible{border-color:#0b7c71}.on{color:#fff;background:#115f5a;border-color:#115f5a}.modes{margin-left:auto;gap:5px}label{cursor:pointer}input{accent-color:#08776f}a{color:#026b63;text-decoration:none}a:hover{text-decoration:underline}.links{padding-top:5px}.info{display:grid;grid-template-columns:114px 1fr 1.3fr;gap:20px;align-items:center;background:white;margin:14px 0;border:1px solid #e1e6ec;border-radius:12px;padding:10px 16px}.info img{width:108px;vertical-align:middle;border-radius:6px;background:#808080}h2{font-size:19px;margin:2px 0}.info p{line-height:1.5;margin:5px 0;color:#465b6d;font-size:13px}table{width:100%;font-size:12px;border-collapse:collapse;text-align:right;font-variant-numeric:tabular-nums}td,th{padding:4px 6px;border-bottom:1px solid #e9eef3}th{color:#596c7d}td:first-child,th:first-child{text-align:left}tr:last-child td{border:0}.scroller{overflow-x:auto}.row{display:grid;grid-template-columns:132px repeat(6,minmax(0,1fr));gap:5px;min-width:860px;margin-bottom:5px;align-items:stretch}.view{aspect-ratio:1;position:relative;overflow:hidden;cursor:zoom-in;padding:0;border:0;background:#808080;border-radius:4px}.view img{display:block;position:absolute;width:200%;height:300%;max-width:none}.depth{background:#27384c}.cap{padding:7px;align-self:center;text-align:center;font-weight:650}.name{display:flex;flex-direction:column;justify-content:center;gap:4px;padding:12px 4px 12px 12px;border-left:4px solid var(--tone,#96a6b7);border-radius:4px;background:white;color:var(--tone,#253b50)}.name a{font-size:15px;color:inherit;font-weight:650}.name small{display:block}.mark{position:absolute;outline:2px dashed #ff3434;pointer-events:none}.zoom .mark{outline-width:3px}.off .mark{display:none}.zoom{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:8px;max-height:80vh;overflow-y:auto}.zoom .view{cursor:default;width:100%}.zoom .name{min-height:65px}dialog{width:min(1450px,95vw);border:0;border-radius:15px;padding:18px}dialog::backdrop{background:#10293fbd}.close{float:right}.zt{margin:6px 0 20px;font-size:18px}footer{border-top:1px solid #d4dce4;margin-top:16px;padding:14px 0;justify-content:space-between}.progress{font-weight:650;padding:7px 12px;border-radius:7px;background:#e1f3ee;color:#075b50}.nav{display:flex;gap:3px}#pending{color:#91561a}#warn{font-size:12px;color:#895520}
 @media(max-width:960px){.info{grid-template-columns:94px 1fr}.info img{width:92px}table{grid-column:1/-1}.modes{margin-left:0}main{padding:12px}.controls{gap:7px}.row{grid-template-columns:112px repeat(6,minmax(0,1fr))}h1{font-size:21px}}
 </style>
-<main><header><div><div class=k>第三章　/　深度条件诊断</div><h1>换成真实深度，六视图还有冲突吗？</h1></div><div class=progress id=progress></div></header>
+<main><header><div><div class=k>第三章　/　单图生成六视图</div><h1>同一张输入图，几何引导能改善什么？</h1></div><div class=progress id=progress></div></header>
 <div class=controls><div class=nav><button id=prev title="上一个物体">←</button><select id=pick aria-label="物体"></select><button id=next title="下一个物体">→</button></div>
 <select id=seed aria-label="随机种子"></select>
-<div class=modes><button data-mode=rgb>生成对照</button><button data-mode=depth>深度条件</button><button data-mode=all>全部</button></div>
+<div class=modes><button data-mode=single>实际单图推理</button><button data-mode=rgb>真值诊断</button><button data-mode=depth>深度对照</button><button data-mode=all>全部</button></div>
 <label><input type=checkbox checked id=box>红框</label></div>
 <div class=info><a id=source target=_blank><img id=input alt="原始输入"></a><div><h2 id=what></h2><p>输入图在左侧。点击任一视图放大同机位各组。左右键切换物体，红框仅标观察位置。</p><div id=pending></div><div id=warn></div></div><table><thead><tr><th>组别</th><th>MEt3R ↓</th><th>LPIPS ↓</th><th>IoU ↑</th><th>无支持率 ↓</th></tr></thead><tbody id=metrics></tbody></table></div>
 <div class=scroller><div id=grid></div></div>
@@ -14,10 +14,10 @@
 <dialog id=modal><button id=dismiss class=close>关闭</button><h2 class=zt id=modalTitle></h2><div class=zoom id=zoom></div></dialog>
 <script>
 const {samples,boxes}=__DATA__, el=k=>document.getElementById(k);
-const names=[...new Set(samples.map(x=>x.id))],first=samples.find(x=>x.id==='H19' && x.paths.O)||samples.find(x=>x.paths.O)||samples[0];
+const names=[...new Set(samples.map(x=>x.id))],first=samples.find(x=>x.id==='H05' && x.paths.F)||samples.find(x=>x.paths.O)||samples[0];
 el('pick').innerHTML=names.map(id=>'<option value="'+id+'">'+id+'  '+samples.find(x=>x.id===id).label+'</option>').join('');
 const tags={A:['A　无引导','单张彩色输入','#455d76'],F:['F　固定引导','TGS 深度','#184678'],D:['D　局部替换','保留 F 轮廓','#6c499b'],O:['O　真值引导','GT 轮廓和深度','#00766c'],GT:['GT　参照','同机位真实渲染','#374451'],tgs:['F　预测深度','TGS','#184678'],dd:['D　交集深度','保留 F 编码范围','#6c499b'],od:['O　真实深度','完整 GT 条件','#00766c']};
-let item=first, mode='rgb', paths={}, rows=[];
+let item=first, mode='single', paths={}, rows=[];
 function select(i,seed){el('pick').value=names[(i+names.length)%names.length];let a=samples.filter(x=>x.id===el('pick').value);el('seed').innerHTML=a.map(x=>'<option value="'+x.seed+'">种子 '+x.seed+'</option>').join('');if(a.some(x=>x.seed==seed))el('seed').value=seed;draw()}
 function card(k,v,button=true){let box=boxes[item.id]?.[v+1],mark=box?'<span class=mark style="left:'+box[0]/3.2+'%;top:'+box[1]/3.2+'%;width:'+box[2]/3.2+'%;height:'+box[3]/3.2+'%"></span>':'',tag=button?'button':'div';return '<'+tag+' class="view '+(k===k.toLowerCase()?'depth':'')+'" data-v="'+v+'"><img src="'+paths[k]+'" alt="'+k+' V'+(v+1)+'" style="left:'+(-100*(v%2))+'%;top:'+(-100*Math.floor(v/2))+'%">'+mark+'</'+tag+'>'}
 function title(k){const [a,b,c]=tags[k];return '<div class=name style="--tone:'+c+'"><a target=_blank href="'+paths[k]+'">'+a+'</a><small>'+b+'</small></div>'}
@@ -25,11 +25,12 @@ function draw(){
 item=samples.find(x=>x.id===el('pick').value&&x.seed==el('seed').value);let id=item.id,b='archive/inspect65/bases/'+id+'/',c='conditions/'+id+'/';
 paths={...item.paths,tgs:b+'raw.png',dd:c+'D.png',od:c+'O.png',GT:b+'GT.png'};
 el('input').src=el('source').href=b+'input.png';el('what').textContent=item.label+'  ·  '+id;
-el('warn').textContent='D 组真值深度超出编码范围的比例为 '+item.clip.toFixed(1)+'%';
+el('progress').textContent=mode=='single'?'A / F　78 对 · 26 个物体':progressText;
+el('warn').textContent=mode=='single'?'A 和 F 共用同一张原图。F 的六张深度来自 TGS 预测，GT 只用于评价。':'仅用于诊断。D 组真值深度超出编码范围的比例为 '+item.clip.toFixed(1)+'%';
 const rgb=['A','F','D','O','GT'].filter(k=>paths[k]),dep=['tgs','dd','od'];
-rows=mode=='all'?[...dep,...rgb]:mode=='rgb'?rgb:dep;
-el('pending').textContent=['D','O'].filter(k=>!paths[k]).map(k=>k+' 待生成').join('　');
-el('metrics').innerHTML=['A','F','D','O'].map(k=>'<tr><td>'+k+'</td>'+['met3r','lpips','iou','err3'].map(f=>'<td>'+(item.score[k]?(f=='err3'?(100*item.score[k][f]).toFixed(3)+'%':item.score[k][f].toFixed(4)):'—')+'</td>').join('')+'</tr>').join('');
+rows=mode=='single'?['A','tgs','F']:mode=='all'?[...dep,...rgb]:mode=='rgb'?rgb:dep;
+el('pending').textContent=mode=='single'?'':['D','O'].filter(k=>!paths[k]).map(k=>k+' 待生成').join('　');
+el('metrics').innerHTML=(mode=='single'?['A','F']:['A','F','D','O']).map(k=>'<tr><td>'+k+'</td>'+['met3r','lpips','iou','err3'].map(f=>'<td>'+(item.score[k]?(f=='err3'?(100*item.score[k][f]).toFixed(3)+'%':item.score[k][f].toFixed(4)):'—')+'</td>').join('')+'</tr>').join('');
 el('grid').innerHTML='<div class=row><div class=cap>六台相机</div>'+Array.from({length:6},(_,v)=>'<div class=cap>V'+(v+1)+' <small>'+(30+60*v)+'°　'+(v%2?'-20':'+30')+'°</small></div>').join('')+'</div>'+rows.map(k=>'<div class=row>'+title(k)+Array.from({length:6},(_,v)=>card(k,v)).join('')+'</div>').join('');
 document.querySelectorAll('[data-mode]').forEach(x=>x.classList.toggle('on',x.dataset.mode===mode));
 document.querySelectorAll('button.view').forEach(x=>x.onclick=()=>{let v=+x.dataset.v;el('modalTitle').textContent=item.id+'　V'+(v+1)+'　·　种子 '+item.seed;el('zoom').innerHTML=rows.map(k=>'<div>'+title(k)+card(k,v,false)+'</div>').join('');el('modal').showModal()});
@@ -38,6 +39,6 @@ el('dismiss').onclick=()=>el('modal').close();
 el('pick').onchange=()=>select(names.indexOf(el('pick').value),item.seed);el('seed').onchange=draw;el('box').onchange=()=>document.body.classList.toggle('off',!el('box').checked);
 document.querySelectorAll('[data-mode]').forEach(x=>x.onclick=()=>{mode=x.dataset.mode;draw()});el('prev').onclick=()=>select(names.indexOf(item.id)-1,item.seed);el('next').onclick=()=>select(names.indexOf(item.id)+1,item.seed);
 document.addEventListener('keydown',e=>{if(el('modal').open||e.target.tagName=='SELECT')return;if(e.key=='ArrowLeft')el('prev').click();if(e.key=='ArrowRight')el('next').click()});
-el('progress').textContent='O  '+samples.filter(x=>x.paths.O).length+' / 78　　D  '+samples.filter(x=>x.paths.D).length+' / 78';
+const progressText='仅作诊断　O  '+samples.filter(x=>x.paths.O).length+' / 78　　D  '+samples.filter(x=>x.paths.D).length+' / 78';
 select(names.indexOf(item.id),item.seed)
 </script></html>
