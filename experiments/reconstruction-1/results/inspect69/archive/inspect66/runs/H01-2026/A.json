@@ -1,0 +1,11 @@
+{
+ "id": "H01",
+ "arm": "A",
+ "seed": 2026,
+ "reference": "9b1439189f00fa313367e87e9478892f07d61c2bfb87df327c203aba30f0ea0b",
+ "rgb": "7dfc71af09cad769e7e61318a7fe924c706c17d737caf3b30fdbf25b1a3dc4f1",
+ "steps": 36,
+ "script": "be32b6b8fd381c338232732e16123ab0cfbcd7c7b0618403664f3896236fab23",
+ "device": "NVIDIA RTX A6000",
+ "seconds": 10.51
+}

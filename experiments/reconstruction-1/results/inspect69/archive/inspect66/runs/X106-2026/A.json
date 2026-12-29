@@ -1,0 +1,15 @@
+{
+ "device": "NVIDIA RTX A6000",
+ "trace": [],
+ "arm": "A",
+ "id": "X106",
+ "seed": 2026,
+ "steps": 36,
+ "rgb": "d5c9c9b13730da634f0dc2f3b68d05b1949da96ec26501ef17a673236fa5b072",
+ "input": "0bc9ddf34b57e6beeeda2f0f0ecc6b8a10a5dbf82059620d1367a0825026105d",
+ "reference": "5b2e6f742e515d9959207c85b7a1f20ee3722cdd412a9830d3d7659dfb895728",
+ "depth": null,
+ "strength": null,
+ "origin": "../inspect64/runs/X106-2026/A.json",
+ "scale": 0
+}

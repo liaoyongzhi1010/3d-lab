@@ -1,0 +1,17 @@
+{
+  "case": "H01",
+  "arm": "F",
+  "input": "64f7e9f01e38959dfe3afe27a6e02eae5c21b6cc78fcba2a0b0cb84a59269365",
+  "reference": "9b1439189f00fa313367e87e9478892f07d61c2bfb87df327c203aba30f0ea0b",
+  "depth": "613fe61b355bd49e78c72cd56b59cd7450a9a0a7d54e9907de1ef2e00bac7d53",
+  "weights": "d75723308844240250777de81efec3b7fa2427a841134e928d8cad95871b835d",
+  "seed": 42,
+  "steps": 36,
+  "base": 0.75,
+  "delta": 0.0,
+  "device": "NVIDIA RTX A6000",
+  "rgb": "37bdab933bf1e465ee2c58dcf118d2bc042dee897e4fe8d43fd45bb178346f80",
+  "seconds": 14.51108530908823,
+  "forward_hooks": 0,
+  "residuals": []
+}

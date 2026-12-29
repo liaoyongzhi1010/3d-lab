@@ -1,0 +1,16 @@
+{
+ "id": "H04",
+ "arm": "F",
+ "seed": 123,
+ "reference": "f9d68c41743a20a59c406b2d499cbc6a38d4b6fbfc0ea74de82c03ef22040f5a",
+ "depth": "b0049b7cdfb7da9de284614bc93fb3346a75241d46e736ff21894bd859c271e3",
+ "rgb": "b889debcaf7b6be7cfaa43b63f2a94731b273a4bcae7c9eb6b2210d531a7332d",
+ "steps": 36,
+ "scale": 0.75,
+ "script": "6427b132a26ca989f372d508d55e4733320cc9f8e3c8ba2387d57a599cbfceef",
+ "device": "NVIDIA RTX A6000",
+ "map": null,
+ "seconds": 18.29,
+ "trace": [],
+ "peakMiB": 7164
+}

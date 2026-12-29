@@ -1,0 +1,16 @@
+{
+ "id": "X210",
+ "arm": "F",
+ "seed": 2026,
+ "reference": "17f69103e5edfdc62dc202bd76fa3c9a430ba67dd4792ffd5f3ae2985858b093",
+ "depth": "0448aae9a99dcbd65fc4015d83bbc7a32f0e28a871f287349eb64030e57bd23d",
+ "rgb": "fa070ffb2fdc811c054039e0c6f61407cb8c9354c3f7433ff6b4bc7f98d79667",
+ "steps": 36,
+ "scale": 0.75,
+ "script": "6427b132a26ca989f372d508d55e4733320cc9f8e3c8ba2387d57a599cbfceef",
+ "device": "NVIDIA RTX A6000",
+ "map": null,
+ "seconds": 19.28,
+ "trace": [],
+ "peakMiB": 7160
+}

@@ -1,0 +1,11 @@
+{
+ "id": "X211",
+ "arm": "A",
+ "seed": 123,
+ "reference": "9d40fa3725d3a45a239b428fe892cac7712823870a3e926411c830fca1255bd1",
+ "rgb": "d7e17c47b101a7bfbb56c050d06e7c4185c3dac60d3064e5b8345b7377cb23c5",
+ "steps": 36,
+ "script": "be32b6b8fd381c338232732e16123ab0cfbcd7c7b0618403664f3896236fab23",
+ "device": "NVIDIA RTX A6000",
+ "seconds": 14.17
+}

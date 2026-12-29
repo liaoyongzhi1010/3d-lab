@@ -1,0 +1,11 @@
+{
+ "id": "N12",
+ "arm": "A",
+ "seed": 2026,
+ "reference": "bc784ef38adb16a1fc62407bf0d124ed3e4e47dedad899b66b25abcdd628689f",
+ "rgb": "f542495e6c05643c629d046120520b4e7b5bab816fd7771509a7829a85cb8d47",
+ "steps": 36,
+ "script": "be32b6b8fd381c338232732e16123ab0cfbcd7c7b0618403664f3896236fab23",
+ "device": "NVIDIA RTX A6000",
+ "seconds": 11.74
+}

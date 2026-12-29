@@ -1,0 +1,19 @@
+{
+  "id": "X211",
+  "arm": "F",
+  "seed": 42,
+  "steps": 36,
+  "depth": "021884fb6c91f5661580d9dacc9db8a540704834746a95757833090686bb1e0e",
+  "reference": "9d40fa3725d3a45a239b428fe892cac7712823870a3e926411c830fca1255bd1",
+  "input": "ec69dd09b1b23781070723a60415a0c51e740fb2708b0048b6044890099ee80b",
+  "weights": "faa9adb1e32a9e1da530a1c4162e0c5af083e9d2ad5d847b3bd488687cda43c0",
+  "device": "NVIDIA RTX A6000",
+  "amp": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rgb": "fb327a677531d090ae6070ebcd6e2794e2b911a71d0cfe5a4b2735364172454e",
+  "seconds": 9.349352091550827,
+  "trace": []
+}

@@ -1,0 +1,150 @@
+{
+  "id": "X211",
+  "diagnostic_only": true,
+  "script": "8c2ff290b1b14aab1da09cbe05b7b54f343e7ad0d78c0260ec8953b79c338a28",
+  "input": "ec69dd09b1b23781070723a60415a0c51e740fb2708b0048b6044890099ee80b",
+  "reference": "9d40fa3725d3a45a239b428fe892cac7712823870a3e926411c830fca1255bd1",
+  "raw": "faa9adb1e32a9e1da530a1c4162e0c5af083e9d2ad5d847b3bd488687cda43c0",
+  "depth": "021884fb6c91f5661580d9dacc9db8a540704834746a95757833090686bb1e0e",
+  "gt": "8ab2f28638096d636e5e7b2a78964f93fb1ed82e56810ba8e44dfa2f055266cd",
+  "gt_source": "datasets/pilot-v1/thin/Air_Hogs_Wind_Flyers_Set_Airplane_Red/gt.npz",
+  "gt_original": "8ab2f28638096d636e5e7b2a78964f93fb1ed82e56810ba8e44dfa2f055266cd",
+  "gt_format": "depth+mask",
+  "gt_mask": "32f951f3ccfed458ba87a6c47dc0b8b84b3ab6864d4b73b34bac7bc9f6db62c7",
+  "cameras_checked": true,
+  "angles_deg": [
+    [
+      30,
+      30
+    ],
+    [
+      90,
+      -20
+    ],
+    [
+      150,
+      30
+    ],
+    [
+      210,
+      -20
+    ],
+    [
+      270,
+      30
+    ],
+    [
+      330,
+      -20
+    ]
+  ],
+  "O": "1951155d1f6d1f134c7f306b403d1e214f1d1561f39b31468b05cb53e4000798",
+  "D": "2404f399012d34a56921a6c58243825fe1c14fe5774f2efba0fcdd6e8b7e1b5b",
+  "D_policy": "Replace only F and GT intersection Z, retain F bounds and alpha",
+  "common": 30325,
+  "clipped": 282,
+  "views": [
+    {
+      "view": 1,
+      "F_range": [
+        1.7000060081481934,
+        2.3460021018981934
+      ],
+      "O_range": [
+        1.65963613986969,
+        2.4218103885650635
+      ],
+      "F_fg": 6904,
+      "GT_fg": 8118,
+      "common": 6118,
+      "clipped": 104,
+      "clip_fraction": 0.016999019287348805,
+      "D_changed": 5955
+    },
+    {
+      "view": 2,
+      "F_range": [
+        1.5500810146331787,
+        2.3702311515808105
+      ],
+      "O_range": [
+        1.5372633934020996,
+        2.4762885570526123
+      ],
+      "F_fg": 3750,
+      "GT_fg": 2983,
+      "common": 2203,
+      "clipped": 59,
+      "clip_fraction": 0.026781661370857923,
+      "D_changed": 2156
+    },
+    {
+      "view": 3,
+      "F_range": [
+        1.633002758026123,
+        2.4020206928253174
+      ],
+      "O_range": [
+        1.6306381225585938,
+        2.4442977905273438
+      ],
+      "F_fg": 6909,
+      "GT_fg": 7827,
+      "common": 6132,
+      "clipped": 8,
+      "clip_fraction": 0.001304631441617743,
+      "D_changed": 5801
+    },
+    {
+      "view": 4,
+      "F_range": [
+        1.5841008424758911,
+        2.305715560913086
+      ],
+      "O_range": [
+        1.5146561861038208,
+        2.3623743057250977
+      ],
+      "F_fg": 6252,
+      "GT_fg": 7270,
+      "common": 5797,
+      "clipped": 89,
+      "clip_fraction": 0.015352768673451785,
+      "D_changed": 5672
+    },
+    {
+      "view": 5,
+      "F_range": [
+        1.5550923347473145,
+        2.3938791751861572
+      ],
+      "O_range": [
+        1.536402940750122,
+        2.3984975814819336
+      ],
+      "F_fg": 6099,
+      "GT_fg": 5463,
+      "common": 4347,
+      "clipped": 20,
+      "clip_fraction": 0.004600874166091558,
+      "D_changed": 4277
+    },
+    {
+      "view": 6,
+      "F_range": [
+        1.5476536750793457,
+        2.3801229000091553
+      ],
+      "O_range": [
+        1.4851125478744507,
+        2.3838982582092285
+      ],
+      "F_fg": 6104,
+      "GT_fg": 7247,
+      "common": 5728,
+      "clipped": 2,
+      "clip_fraction": 0.00034916201117318437,
+      "D_changed": 5549
+    }
+  ]
+}

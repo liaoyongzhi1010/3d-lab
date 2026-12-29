@@ -1,0 +1,150 @@
+{
+  "id": "H13",
+  "diagnostic_only": true,
+  "script": "8c2ff290b1b14aab1da09cbe05b7b54f343e7ad0d78c0260ec8953b79c338a28",
+  "input": "43f170857799dbdeffb783f9f7c1e4bae3a2dd115723a97b5550e603a7904a8f",
+  "reference": "cfd1268517c2975cf49e7538d25f96f57654e5f206f71f5c9f15cd5f751a075b",
+  "raw": "bec110e4acb2526738dc2f4911989a3f33b83b454efabb639b5cacca7cbfb59b",
+  "depth": "5e5b9fb3c51d7d97394ec283b4e45b02e403825102c442ada67b0dc2eaedd463",
+  "gt": "dac0cb7165d7e0c8be5a25e34add57111806f2ff205855df8673659fb3979c87",
+  "gt_source": "results/pilot-v1/report/final42/H13/truth.npz",
+  "gt_original": "dac0cb7165d7e0c8be5a25e34add57111806f2ff205855df8673659fb3979c87",
+  "gt_format": "depth+mask",
+  "gt_mask": "1738acbe7d791ce05111f4649887901703d5362e2fa0f49da20acf69052d80e0",
+  "cameras_checked": false,
+  "angles_deg": [
+    [
+      30,
+      30
+    ],
+    [
+      90,
+      -20
+    ],
+    [
+      150,
+      30
+    ],
+    [
+      210,
+      -20
+    ],
+    [
+      270,
+      30
+    ],
+    [
+      330,
+      -20
+    ]
+  ],
+  "O": "2a1e0d7945a7bffa7b99c2319034bc3460db2f39cbf39a37e5844f392f415b9e",
+  "D": "4397979352b7d37f3c32226ed1089dce7dc2819ae53a283da6469f43b396c3d1",
+  "D_policy": "Replace only F and GT intersection Z, retain F bounds and alpha",
+  "common": 58175,
+  "clipped": 2365,
+  "views": [
+    {
+      "view": 1,
+      "F_range": [
+        1.7119969129562378,
+        2.2682249546051025
+      ],
+      "O_range": [
+        1.7084399461746216,
+        2.3044238090515137
+      ],
+      "F_fg": 13336,
+      "GT_fg": 12230,
+      "common": 11180,
+      "clipped": 81,
+      "clip_fraction": 0.0072450805008944545,
+      "D_changed": 10846
+    },
+    {
+      "view": 2,
+      "F_range": [
+        1.6522576808929443,
+        2.072699546813965
+      ],
+      "O_range": [
+        1.6447997093200684,
+        2.0647518634796143
+      ],
+      "F_fg": 14189,
+      "GT_fg": 12816,
+      "common": 10794,
+      "clipped": 23,
+      "clip_fraction": 0.0021308134148601073,
+      "D_changed": 10491
+    },
+    {
+      "view": 3,
+      "F_range": [
+        1.4540048837661743,
+        2.336913585662842
+      ],
+      "O_range": [
+        1.3381496667861938,
+        2.3423688411712646
+      ],
+      "F_fg": 7934,
+      "GT_fg": 8095,
+      "common": 7467,
+      "clipped": 1444,
+      "clip_fraction": 0.19338422391857507,
+      "D_changed": 7300
+    },
+    {
+      "view": 4,
+      "F_range": [
+        1.6560122966766357,
+        2.184203863143921
+      ],
+      "O_range": [
+        1.6858341693878174,
+        2.108988046646118
+      ],
+      "F_fg": 13654,
+      "GT_fg": 12744,
+      "common": 11361,
+      "clipped": 0,
+      "clip_fraction": 0.0,
+      "D_changed": 11269
+    },
+    {
+      "view": 5,
+      "F_range": [
+        1.7280832529067993,
+        2.2666451930999756
+      ],
+      "O_range": [
+        1.7112492322921753,
+        2.34580397605896
+      ],
+      "F_fg": 12924,
+      "GT_fg": 11884,
+      "common": 9911,
+      "clipped": 817,
+      "clip_fraction": 0.08243365957017455,
+      "D_changed": 9687
+    },
+    {
+      "view": 6,
+      "F_range": [
+        1.5585037469863892,
+        2.0977208614349365
+      ],
+      "O_range": [
+        1.6305382251739502,
+        2.1181461811065674
+      ],
+      "F_fg": 8154,
+      "GT_fg": 7946,
+      "common": 7462,
+      "clipped": 0,
+      "clip_fraction": 0.0,
+      "D_changed": 7372
+    }
+  ]
+}

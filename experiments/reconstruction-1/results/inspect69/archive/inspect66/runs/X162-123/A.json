@@ -1,0 +1,14 @@
+{
+ "arm": "A",
+ "seed": 123,
+ "steps": 36,
+ "device": "NVIDIA RTX A6000",
+ "scale": 0,
+ "reference": "96a56a3a566d6657293b559ed4ed7794572d4014a35be29fe6adfea3eb538a62",
+ "depth": null,
+ "rgb": "16288a914b938242fc6e7e1f5dad3cb7acc6c72d9474a7ad7e4b294c9ae48cb4",
+ "trace": [],
+ "seconds": 13.3,
+ "peakMiB": 6446,
+ "origin": "../inspect64/runs/X162-123/A.json"
+}

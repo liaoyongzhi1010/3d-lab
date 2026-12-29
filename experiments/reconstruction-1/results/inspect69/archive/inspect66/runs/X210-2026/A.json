@@ -1,0 +1,11 @@
+{
+ "id": "X210",
+ "arm": "A",
+ "seed": 2026,
+ "reference": "17f69103e5edfdc62dc202bd76fa3c9a430ba67dd4792ffd5f3ae2985858b093",
+ "rgb": "7af4670aeed16ad4e9bccbb1235b77eb5b1b2d79c4ba7a4a807ac47d9e09e312",
+ "steps": 36,
+ "script": "be32b6b8fd381c338232732e16123ab0cfbcd7c7b0618403664f3896236fab23",
+ "device": "NVIDIA RTX A6000",
+ "seconds": 10.53
+}

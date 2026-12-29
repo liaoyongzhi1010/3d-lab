@@ -1,0 +1,16 @@
+{
+ "id": "X206",
+ "arm": "F",
+ "seed": 2026,
+ "reference": "adfe1051957bd60b3b5f868cd2ae201111f5cea94348d1646add24601ee6a4da",
+ "depth": "df645ec9ed0b0fb59f22dac000e2ebf78632c66fe363fc068034e5ce2395ccd6",
+ "rgb": "27f02850cf7c7f288336fe32346abe4b258ace064e14f0d083ee5d19c572b0cc",
+ "steps": 36,
+ "scale": 0.75,
+ "script": "6427b132a26ca989f372d508d55e4733320cc9f8e3c8ba2387d57a599cbfceef",
+ "device": "NVIDIA RTX A6000",
+ "map": null,
+ "seconds": 14.91,
+ "trace": [],
+ "peakMiB": 7160
+}

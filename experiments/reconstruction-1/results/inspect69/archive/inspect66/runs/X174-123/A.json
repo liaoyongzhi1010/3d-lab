@@ -1,0 +1,11 @@
+{
+ "id": "X174",
+ "arm": "A",
+ "seed": 123,
+ "reference": "42db9ed054c058ce36c01c4c453fea87689744d479399d9f1fbb8aa67ae12d22",
+ "rgb": "416527f1abfae255c85ba9354899c24b906146057abe719fa517d2fb589d2b0a",
+ "steps": 36,
+ "script": "be32b6b8fd381c338232732e16123ab0cfbcd7c7b0618403664f3896236fab23",
+ "device": "NVIDIA RTX A6000",
+ "seconds": 12.4
+}

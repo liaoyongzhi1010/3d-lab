@@ -1,0 +1,288 @@
+[
+ {
+  "id": "N24",
+  "label": "五齿工具",
+  "seed": 42,
+  "seeds": [
+   42,
+   123,
+   2026
+  ],
+  "focus": true
+ },
+ {
+  "id": "H19",
+  "label": "背面生眼",
+  "seed": 42,
+  "seeds": [
+   42,
+   123,
+   2026
+  ],
+  "focus": true
+ },
+ {
+  "id": "X212",
+  "label": "双头龙玩具",
+  "seed": 42,
+  "seeds": [
+   42,
+   123,
+   2026
+  ],
+  "focus": true
+ },
+ {
+  "id": "N18",
+  "label": "七柱长椅",
+  "seed": 42,
+  "seeds": [
+   42,
+   123,
+   2026
+  ],
+  "focus": true
+ },
+ {
+  "id": "X217",
+  "label": "C 形夹",
+  "seed": 42,
+  "seeds": [
+   42,
+   123,
+   2026
+  ],
+  "focus": true
+ },
+ {
+  "id": "X162",
+  "label": "恐龙",
+  "seed": 42,
+  "seeds": [
+   42,
+   123,
+   2026
+  ],
+  "focus": true
+ },
+ {
+  "id": "X174",
+  "label": "乌龟玩具车",
+  "seed": 2718,
+  "seeds": [
+   2718,
+   123,
+   2026
+  ],
+  "focus": true
+ },
+ {
+  "id": "N04",
+  "label": "五柱长椅",
+  "seed": 42,
+  "seeds": [
+   42,
+   123,
+   2026
+  ],
+  "focus": true
+ },
+ {
+  "id": "N15",
+  "label": "三齿工具",
+  "seed": 42,
+  "seeds": [
+   42,
+   123,
+   2026
+  ],
+  "focus": true
+ },
+ {
+  "id": "H05",
+  "label": "举手玩偶",
+  "seed": 42,
+  "seeds": [
+   42,
+   123,
+   2026
+  ],
+  "focus": false
+ },
+ {
+  "id": "X082",
+  "label": "六柱椅背",
+  "seed": 42,
+  "seeds": [
+   42,
+   123,
+   2026
+  ],
+  "focus": false
+ },
+ {
+  "id": "X214",
+  "label": "玩具马",
+  "seed": 2026,
+  "seeds": [
+   2026,
+   123,
+   42
+  ],
+  "focus": false
+ },
+ {
+  "id": "X080",
+  "label": "四柱椅背",
+  "seed": 42,
+  "seeds": [
+   42,
+   123,
+   2026
+  ],
+  "focus": false
+ },
+ {
+  "id": "X106",
+  "label": "球头立柱",
+  "seed": 42,
+  "seeds": [
+   42,
+   123,
+   2026
+  ],
+  "focus": false
+ },
+ {
+  "id": "X206",
+  "label": "螺旋桨飞机",
+  "seed": 42,
+  "seeds": [
+   42,
+   123,
+   2026
+  ],
+  "focus": false
+ },
+ {
+  "id": "H01",
+  "label": "正面挥手",
+  "seed": 42,
+  "seeds": [
+   42,
+   123,
+   2026
+  ],
+  "focus": false
+ },
+ {
+  "id": "H13",
+  "label": "举臂玩偶",
+  "seed": 42,
+  "seeds": [
+   42,
+   123,
+   2026
+  ],
+  "focus": false
+ },
+ {
+  "id": "H14",
+  "label": "伸手玩偶",
+  "seed": 42,
+  "seeds": [
+   42,
+   123,
+   2026
+  ],
+  "focus": false
+ },
+ {
+  "id": "H15",
+  "label": "侧面举臂",
+  "seed": 42,
+  "seeds": [
+   42,
+   123,
+   2026
+  ],
+  "focus": false
+ },
+ {
+  "id": "X210",
+  "label": "玩具小桌",
+  "seed": 42,
+  "seeds": [
+   42,
+   123,
+   2026
+  ],
+  "focus": false
+ },
+ {
+  "id": "X211",
+  "label": "红色飞机",
+  "seed": 42,
+  "seeds": [
+   42,
+   123,
+   2026
+  ],
+  "focus": false
+ },
+ {
+  "id": "X216",
+  "label": "剪刀",
+  "seed": 42,
+  "seeds": [
+   42,
+   123,
+   2026
+  ],
+  "focus": false
+ },
+ {
+  "id": "N10",
+  "label": "五灯支架",
+  "seed": 42,
+  "seeds": [
+   42,
+   123,
+   2026
+  ],
+  "focus": false
+ },
+ {
+  "id": "N12",
+  "label": "六柱衣架",
+  "seed": 42,
+  "seeds": [
+   42,
+   123,
+   2026
+  ],
+  "focus": false
+ },
+ {
+  "id": "H02",
+  "label": "小狗",
+  "seed": 42,
+  "seeds": [
+   42,
+   123,
+   2026
+  ],
+  "focus": false
+ },
+ {
+  "id": "H04",
+  "label": "机器人",
+  "seed": 42,
+  "seeds": [
+   42,
+   123,
+   2026
+  ],
+  "focus": false
+ }
+]
